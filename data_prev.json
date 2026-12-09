@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T05:16:59Z",
+  "lastUpdated": "2026-12-09T05:31:57Z",
   "marketStatus": "pre-market",
   "totalStocks": 503,
   "topPick": {
@@ -17150,6 +17150,14 @@
       "etfReturn1m": -0.16,
       "etfReturn3m": 3.58
     },
+    "Financials": {
+      "avgScore": 51.9,
+      "topStock": "CBOE",
+      "stockCount": 77,
+      "etf": "XLF",
+      "etfReturn1m": -2.79,
+      "etfReturn3m": -0.53
+    },
     "Information Technology": {
       "avgScore": 50.2,
       "topStock": "ACN",
@@ -17157,22 +17165,6 @@
       "etf": "XLK",
       "etfReturn1m": -6.63,
       "etfReturn3m": -13.76
-    },
-    "Communication Services": {
-      "avgScore": 52.1,
-      "topStock": "CHTR",
-      "stockCount": 22,
-      "etf": "XLC",
-      "etfReturn1m": 4.11,
-      "etfReturn3m": 0.57
-    },
-    "Consumer Discretionary": {
-      "avgScore": 50.0,
-      "topStock": "HAS",
-      "stockCount": 48,
-      "etf": "XLY",
-      "etfReturn1m": -3.16,
-      "etfReturn3m": 4.9
     },
     "Consumer Staples": {
       "avgScore": null,
@@ -17182,13 +17174,21 @@
       "etfReturn1m": 1.2,
       "etfReturn3m": 11.43
     },
-    "Financials": {
-      "avgScore": 51.9,
-      "topStock": "CBOE",
-      "stockCount": 77,
-      "etf": "XLF",
-      "etfReturn1m": -2.79,
-      "etfReturn3m": -0.53
+    "Consumer Discretionary": {
+      "avgScore": 50.0,
+      "topStock": "HAS",
+      "stockCount": 48,
+      "etf": "XLY",
+      "etfReturn1m": -3.16,
+      "etfReturn3m": 4.9
+    },
+    "Communication Services": {
+      "avgScore": 52.1,
+      "topStock": "CHTR",
+      "stockCount": 22,
+      "etf": "XLC",
+      "etfReturn1m": 4.11,
+      "etfReturn3m": 0.57
     },
     "Industrials": {
       "avgScore": 50.8,
@@ -17206,6 +17206,14 @@
       "etfReturn1m": -3.42,
       "etfReturn3m": 1.19
     },
+    "Health Care": {
+      "avgScore": 52.8,
+      "topStock": "REGN",
+      "stockCount": 59,
+      "etf": "XLV",
+      "etfReturn1m": -1.72,
+      "etfReturn3m": 12.16
+    },
     "Real Estate": {
       "avgScore": 46.3,
       "topStock": "HST",
@@ -17221,14 +17229,6 @@
       "etf": "XLE",
       "etfReturn1m": 1.16,
       "etfReturn3m": -2.92
-    },
-    "Health Care": {
-      "avgScore": 52.8,
-      "topStock": "REGN",
-      "stockCount": 59,
-      "etf": "XLV",
-      "etfReturn1m": -1.72,
-      "etfReturn3m": 12.16
     }
   }
 }
