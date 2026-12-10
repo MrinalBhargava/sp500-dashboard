@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T10:42:32Z",
+  "lastUpdated": "2026-12-10T10:57:32Z",
   "marketStatus": "pre-market",
   "totalStocks": 503,
   "topPick": {
@@ -17142,6 +17142,30 @@
     }
   ],
   "sectors": {
+    "Industrials": {
+      "avgScore": 50.6,
+      "topStock": "SWK",
+      "stockCount": 83,
+      "etf": "XLI",
+      "etfReturn1m": -0.09,
+      "etfReturn3m": -1.94
+    },
+    "Health Care": {
+      "avgScore": 52.9,
+      "topStock": "GEHC",
+      "stockCount": 59,
+      "etf": "XLV",
+      "etfReturn1m": -2.68,
+      "etfReturn3m": 11.58
+    },
+    "Energy": {
+      "avgScore": 54.8,
+      "topStock": "APA",
+      "stockCount": 21,
+      "etf": "XLE",
+      "etfReturn1m": 0.98,
+      "etfReturn3m": -2.99
+    },
     "Utilities": {
       "avgScore": 47.6,
       "topStock": "AWK",
@@ -17157,6 +17181,22 @@
       "etf": "XLF",
       "etfReturn1m": -3.59,
       "etfReturn3m": -1.49
+    },
+    "Communication Services": {
+      "avgScore": 52.3,
+      "topStock": "CHTR",
+      "stockCount": 22,
+      "etf": "XLC",
+      "etfReturn1m": 3.32,
+      "etfReturn3m": -0.79
+    },
+    "Information Technology": {
+      "avgScore": 49.9,
+      "topStock": "ACN",
+      "stockCount": 76,
+      "etf": "XLK",
+      "etfReturn1m": -4.76,
+      "etfReturn3m": -14.18
     },
     "Consumer Discretionary": {
       "avgScore": 50.3,
@@ -17182,14 +17222,6 @@
       "etfReturn1m": 0.4,
       "etfReturn3m": 10.33
     },
-    "Health Care": {
-      "avgScore": 52.9,
-      "topStock": "GEHC",
-      "stockCount": 59,
-      "etf": "XLV",
-      "etfReturn1m": -2.68,
-      "etfReturn3m": 11.58
-    },
     "Materials": {
       "avgScore": 48.1,
       "topStock": "AVY",
@@ -17197,38 +17229,6 @@
       "etf": "XLB",
       "etfReturn1m": -2.02,
       "etfReturn3m": 2.1
-    },
-    "Communication Services": {
-      "avgScore": 52.3,
-      "topStock": "CHTR",
-      "stockCount": 22,
-      "etf": "XLC",
-      "etfReturn1m": 3.32,
-      "etfReturn3m": -0.79
-    },
-    "Industrials": {
-      "avgScore": 50.6,
-      "topStock": "SWK",
-      "stockCount": 83,
-      "etf": "XLI",
-      "etfReturn1m": -0.09,
-      "etfReturn3m": -1.94
-    },
-    "Information Technology": {
-      "avgScore": 49.9,
-      "topStock": "ACN",
-      "stockCount": 76,
-      "etf": "XLK",
-      "etfReturn1m": -4.76,
-      "etfReturn3m": -14.18
-    },
-    "Energy": {
-      "avgScore": 54.8,
-      "topStock": "APA",
-      "stockCount": 21,
-      "etf": "XLE",
-      "etfReturn1m": 0.98,
-      "etfReturn3m": -2.99
     }
   }
 }
