@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T11:45:33Z",
+  "lastUpdated": "2026-12-11T12:00:36Z",
   "marketStatus": "pre-market",
   "totalStocks": 503,
   "topPick": {
@@ -17142,30 +17142,6 @@
     }
   ],
   "sectors": {
-    "Real Estate": {
-      "avgScore": 47.9,
-      "topStock": "EXR",
-      "stockCount": 30,
-      "etf": "XLRE",
-      "etfReturn1m": -2.74,
-      "etfReturn3m": 1.43
-    },
-    "Energy": {
-      "avgScore": 55.8,
-      "topStock": "EOG",
-      "stockCount": 21,
-      "etf": "XLE",
-      "etfReturn1m": -2.49,
-      "etfReturn3m": -3.68
-    },
-    "Communication Services": {
-      "avgScore": 52.6,
-      "topStock": "APP",
-      "stockCount": 22,
-      "etf": "XLC",
-      "etfReturn1m": 0.86,
-      "etfReturn3m": -4.5
-    },
     "Consumer Staples": {
       "avgScore": null,
       "topStock": "CLX",
@@ -17181,14 +17157,6 @@
       "etf": "XLV",
       "etfReturn1m": -4.93,
       "etfReturn3m": 7.5
-    },
-    "Utilities": {
-      "avgScore": 49.5,
-      "topStock": "ED",
-      "stockCount": 30,
-      "etf": "XLU",
-      "etfReturn1m": -2.15,
-      "etfReturn3m": 3.29
     },
     "Financials": {
       "avgScore": 52.1,
@@ -17213,6 +17181,38 @@
       "etf": "XLI",
       "etfReturn1m": -4.98,
       "etfReturn3m": -4.14
+    },
+    "Energy": {
+      "avgScore": 55.8,
+      "topStock": "EOG",
+      "stockCount": 21,
+      "etf": "XLE",
+      "etfReturn1m": -2.49,
+      "etfReturn3m": -3.68
+    },
+    "Real Estate": {
+      "avgScore": 47.9,
+      "topStock": "EXR",
+      "stockCount": 30,
+      "etf": "XLRE",
+      "etfReturn1m": -2.74,
+      "etfReturn3m": 1.43
+    },
+    "Utilities": {
+      "avgScore": 49.5,
+      "topStock": "ED",
+      "stockCount": 30,
+      "etf": "XLU",
+      "etfReturn1m": -2.15,
+      "etfReturn3m": 3.29
+    },
+    "Communication Services": {
+      "avgScore": 52.6,
+      "topStock": "APP",
+      "stockCount": 22,
+      "etf": "XLC",
+      "etfReturn1m": 0.86,
+      "etfReturn3m": -4.5
     },
     "Materials": {
       "avgScore": 49.0,
