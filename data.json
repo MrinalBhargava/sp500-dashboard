@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T12:15:32Z",
+  "lastUpdated": "2026-12-11T12:30:34Z",
   "marketStatus": "pre-market",
   "totalStocks": 503,
   "topPick": {
@@ -17142,14 +17142,6 @@
     }
   ],
   "sectors": {
-    "Energy": {
-      "avgScore": 55.8,
-      "topStock": "EOG",
-      "stockCount": 21,
-      "etf": "XLE",
-      "etfReturn1m": -2.49,
-      "etfReturn3m": -3.68
-    },
     "Consumer Staples": {
       "avgScore": null,
       "topStock": "CLX",
@@ -17157,6 +17149,14 @@
       "etf": "XLP",
       "etfReturn1m": -1.68,
       "etfReturn3m": 7.2
+    },
+    "Health Care": {
+      "avgScore": 53.4,
+      "topStock": "GEHC",
+      "stockCount": 59,
+      "etf": "XLV",
+      "etfReturn1m": -4.93,
+      "etfReturn3m": 7.5
     },
     "Financials": {
       "avgScore": 52.1,
@@ -17174,22 +17174,6 @@
       "etfReturn1m": -2.74,
       "etfReturn3m": 1.43
     },
-    "Communication Services": {
-      "avgScore": 52.6,
-      "topStock": "APP",
-      "stockCount": 22,
-      "etf": "XLC",
-      "etfReturn1m": 0.86,
-      "etfReturn3m": -4.5
-    },
-    "Materials": {
-      "avgScore": 49.0,
-      "topStock": "AVY",
-      "stockCount": 24,
-      "etf": "XLB",
-      "etfReturn1m": -6.17,
-      "etfReturn3m": -1.01
-    },
     "Industrials": {
       "avgScore": 51.4,
       "topStock": "ALLE",
@@ -17198,13 +17182,13 @@
       "etfReturn1m": -4.98,
       "etfReturn3m": -4.14
     },
-    "Utilities": {
-      "avgScore": 49.5,
-      "topStock": "ED",
-      "stockCount": 30,
-      "etf": "XLU",
-      "etfReturn1m": -2.15,
-      "etfReturn3m": 3.29
+    "Energy": {
+      "avgScore": 55.8,
+      "topStock": "EOG",
+      "stockCount": 21,
+      "etf": "XLE",
+      "etfReturn1m": -2.49,
+      "etfReturn3m": -3.68
     },
     "Consumer Discretionary": {
       "avgScore": 51.0,
@@ -17214,13 +17198,21 @@
       "etfReturn1m": -5.48,
       "etfReturn3m": 1.56
     },
-    "Health Care": {
-      "avgScore": 53.4,
-      "topStock": "GEHC",
-      "stockCount": 59,
-      "etf": "XLV",
-      "etfReturn1m": -4.93,
-      "etfReturn3m": 7.5
+    "Materials": {
+      "avgScore": 49.0,
+      "topStock": "AVY",
+      "stockCount": 24,
+      "etf": "XLB",
+      "etfReturn1m": -6.17,
+      "etfReturn3m": -1.01
+    },
+    "Communication Services": {
+      "avgScore": 52.6,
+      "topStock": "APP",
+      "stockCount": 22,
+      "etf": "XLC",
+      "etfReturn1m": 0.86,
+      "etfReturn3m": -4.5
     },
     "Information Technology": {
       "avgScore": 50.1,
@@ -17229,6 +17221,14 @@
       "etf": "XLK",
       "etfReturn1m": -11.56,
       "etfReturn3m": -16.23
+    },
+    "Utilities": {
+      "avgScore": 49.5,
+      "topStock": "ED",
+      "stockCount": 30,
+      "etf": "XLU",
+      "etfReturn1m": -2.15,
+      "etfReturn3m": 3.29
     }
   }
 }
