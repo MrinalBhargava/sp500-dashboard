@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T11:54:20Z",
+  "lastUpdated": "2026-12-12T12:09:18Z",
   "marketStatus": "closed",
   "totalStocks": 503,
   "topPick": {
@@ -17142,30 +17142,6 @@
     }
   ],
   "sectors": {
-    "Utilities": {
-      "avgScore": 49.0,
-      "topStock": "ED",
-      "stockCount": 30,
-      "etf": "XLU",
-      "etfReturn1m": -4.57,
-      "etfReturn3m": 1.93
-    },
-    "Industrials": {
-      "avgScore": 50.9,
-      "topStock": "ALLE",
-      "stockCount": 83,
-      "etf": "XLI",
-      "etfReturn1m": -3.49,
-      "etfReturn3m": -2.89
-    },
-    "Consumer Discretionary": {
-      "avgScore": 51.1,
-      "topStock": "HAS",
-      "stockCount": 48,
-      "etf": "XLY",
-      "etfReturn1m": -4.31,
-      "etfReturn3m": 4.19
-    },
     "Health Care": {
       "avgScore": 53.0,
       "topStock": "GEHC",
@@ -17173,6 +17149,14 @@
       "etf": "XLV",
       "etfReturn1m": -4.46,
       "etfReturn3m": 7.45
+    },
+    "Real Estate": {
+      "avgScore": 47.5,
+      "topStock": "SPG",
+      "stockCount": 30,
+      "etf": "XLRE",
+      "etfReturn1m": -1.78,
+      "etfReturn3m": 2.01
     },
     "Communication Services": {
       "avgScore": 53.0,
@@ -17182,6 +17166,14 @@
       "etfReturn1m": 3.18,
       "etfReturn3m": -2.35
     },
+    "Industrials": {
+      "avgScore": 50.9,
+      "topStock": "ALLE",
+      "stockCount": 83,
+      "etf": "XLI",
+      "etfReturn1m": -3.49,
+      "etfReturn3m": -2.89
+    },
     "Consumer Staples": {
       "avgScore": null,
       "topStock": "CLX",
@@ -17190,13 +17182,13 @@
       "etfReturn1m": -1.95,
       "etfReturn3m": 7.33
     },
-    "Materials": {
-      "avgScore": 48.3,
-      "topStock": "AVY",
-      "stockCount": 24,
-      "etf": "XLB",
-      "etfReturn1m": -4.74,
-      "etfReturn3m": -1.26
+    "Utilities": {
+      "avgScore": 49.0,
+      "topStock": "ED",
+      "stockCount": 30,
+      "etf": "XLU",
+      "etfReturn1m": -4.57,
+      "etfReturn3m": 1.93
     },
     "Energy": {
       "avgScore": 54.8,
@@ -17206,13 +17198,21 @@
       "etfReturn1m": -8.57,
       "etfReturn3m": -10.25
     },
-    "Real Estate": {
-      "avgScore": 47.5,
-      "topStock": "SPG",
-      "stockCount": 30,
-      "etf": "XLRE",
-      "etfReturn1m": -1.78,
-      "etfReturn3m": 2.01
+    "Materials": {
+      "avgScore": 48.3,
+      "topStock": "AVY",
+      "stockCount": 24,
+      "etf": "XLB",
+      "etfReturn1m": -4.74,
+      "etfReturn3m": -1.26
+    },
+    "Consumer Discretionary": {
+      "avgScore": 51.1,
+      "topStock": "HAS",
+      "stockCount": 48,
+      "etf": "XLY",
+      "etfReturn1m": -4.31,
+      "etfReturn3m": 4.19
     },
     "Financials": {
       "avgScore": 51.5,
