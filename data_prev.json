@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T08:10:40Z",
+  "lastUpdated": "2026-12-16T08:25:40Z",
   "marketStatus": "pre-market",
   "totalStocks": 503,
   "topPick": {
@@ -17142,11 +17142,35 @@
     }
   ],
   "sectors": {
+    "Information Technology": {
+      "avgScore": null,
+      "topStock": "ACN",
+      "stockCount": 76,
+      "etf": "XLK",
+      "etfReturn1m": null,
+      "etfReturn3m": null
+    },
     "Health Care": {
       "avgScore": null,
       "topStock": "ABT",
       "stockCount": 59,
       "etf": "XLV",
+      "etfReturn1m": null,
+      "etfReturn3m": null
+    },
+    "Consumer Discretionary": {
+      "avgScore": null,
+      "topStock": "ABNB",
+      "stockCount": 48,
+      "etf": "XLY",
+      "etfReturn1m": null,
+      "etfReturn3m": null
+    },
+    "Consumer Staples": {
+      "avgScore": null,
+      "topStock": "MO",
+      "stockCount": 33,
+      "etf": "XLP",
       "etfReturn1m": null,
       "etfReturn3m": null
     },
@@ -17166,19 +17190,19 @@
       "etfReturn1m": null,
       "etfReturn3m": null
     },
-    "Consumer Discretionary": {
+    "Communication Services": {
       "avgScore": null,
-      "topStock": "ABNB",
-      "stockCount": 48,
-      "etf": "XLY",
+      "topStock": "GOOGL",
+      "stockCount": 22,
+      "etf": "XLC",
       "etfReturn1m": null,
       "etfReturn3m": null
     },
-    "Information Technology": {
+    "Financials": {
       "avgScore": null,
-      "topStock": "ACN",
-      "stockCount": 76,
-      "etf": "XLK",
+      "topStock": "AFL",
+      "stockCount": 77,
+      "etf": "XLF",
       "etfReturn1m": null,
       "etfReturn3m": null
     },
@@ -17190,30 +17214,6 @@
       "etfReturn1m": null,
       "etfReturn3m": null
     },
-    "Real Estate": {
-      "avgScore": null,
-      "topStock": "ARE",
-      "stockCount": 30,
-      "etf": "XLRE",
-      "etfReturn1m": null,
-      "etfReturn3m": null
-    },
-    "Communication Services": {
-      "avgScore": null,
-      "topStock": "GOOGL",
-      "stockCount": 22,
-      "etf": "XLC",
-      "etfReturn1m": null,
-      "etfReturn3m": null
-    },
-    "Consumer Staples": {
-      "avgScore": null,
-      "topStock": "MO",
-      "stockCount": 33,
-      "etf": "XLP",
-      "etfReturn1m": null,
-      "etfReturn3m": null
-    },
     "Energy": {
       "avgScore": null,
       "topStock": "APA",
@@ -17222,11 +17222,11 @@
       "etfReturn1m": null,
       "etfReturn3m": null
     },
-    "Financials": {
+    "Real Estate": {
       "avgScore": null,
-      "topStock": "AFL",
-      "stockCount": 77,
-      "etf": "XLF",
+      "topStock": "ARE",
+      "stockCount": 30,
+      "etf": "XLRE",
       "etfReturn1m": null,
       "etfReturn3m": null
     }
