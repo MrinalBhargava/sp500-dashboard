@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T02:01:52Z",
+  "lastUpdated": "2026-12-19T02:16:52Z",
   "marketStatus": "after-hours",
   "totalStocks": 503,
   "topPick": {
@@ -17142,19 +17142,19 @@
     }
   ],
   "sectors": {
-    "Information Technology": {
+    "Materials": {
       "avgScore": null,
-      "topStock": "ACN",
-      "stockCount": 76,
-      "etf": "XLK",
+      "topStock": "APD",
+      "stockCount": 24,
+      "etf": "XLB",
       "etfReturn1m": null,
       "etfReturn3m": null
     },
-    "Industrials": {
+    "Utilities": {
       "avgScore": null,
-      "topStock": "MMM",
-      "stockCount": 83,
-      "etf": "XLI",
+      "topStock": "LNT",
+      "stockCount": 30,
+      "etf": "XLU",
       "etfReturn1m": null,
       "etfReturn3m": null
     },
@@ -17166,14 +17166,6 @@
       "etfReturn1m": null,
       "etfReturn3m": null
     },
-    "Materials": {
-      "avgScore": null,
-      "topStock": "APD",
-      "stockCount": 24,
-      "etf": "XLB",
-      "etfReturn1m": null,
-      "etfReturn3m": null
-    },
     "Consumer Discretionary": {
       "avgScore": null,
       "topStock": "ABNB",
@@ -17182,19 +17174,11 @@
       "etfReturn1m": null,
       "etfReturn3m": null
     },
-    "Financials": {
+    "Industrials": {
       "avgScore": null,
-      "topStock": "AFL",
-      "stockCount": 77,
-      "etf": "XLF",
-      "etfReturn1m": null,
-      "etfReturn3m": null
-    },
-    "Health Care": {
-      "avgScore": null,
-      "topStock": "ABT",
-      "stockCount": 59,
-      "etf": "XLV",
+      "topStock": "MMM",
+      "stockCount": 83,
+      "etf": "XLI",
       "etfReturn1m": null,
       "etfReturn3m": null
     },
@@ -17214,11 +17198,11 @@
       "etfReturn1m": null,
       "etfReturn3m": null
     },
-    "Utilities": {
+    "Financials": {
       "avgScore": null,
-      "topStock": "LNT",
-      "stockCount": 30,
-      "etf": "XLU",
+      "topStock": "AFL",
+      "stockCount": 77,
+      "etf": "XLF",
       "etfReturn1m": null,
       "etfReturn3m": null
     },
@@ -17227,6 +17211,22 @@
       "topStock": "MO",
       "stockCount": 33,
       "etf": "XLP",
+      "etfReturn1m": null,
+      "etfReturn3m": null
+    },
+    "Health Care": {
+      "avgScore": null,
+      "topStock": "ABT",
+      "stockCount": 59,
+      "etf": "XLV",
+      "etfReturn1m": null,
+      "etfReturn3m": null
+    },
+    "Information Technology": {
+      "avgScore": null,
+      "topStock": "ACN",
+      "stockCount": 76,
+      "etf": "XLK",
       "etfReturn1m": null,
       "etfReturn3m": null
     }
