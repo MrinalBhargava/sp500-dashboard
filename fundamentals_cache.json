@@ -1,4 +1,37 @@
 {
+  "ABBV": {
+    "pe": 50.71,
+    "eps_growth": null,
+    "rev_growth": 0.103,
+    "fcf_yield": 0.0342,
+    "roe": null,
+    "debt_equity": null,
+    "market_cap": 517239865344,
+    "name": "AbbVie Inc.",
+    "sector": "Healthcare"
+  },
+  "ACN": {
+    "pe": 16.03,
+    "eps_growth": 0.148,
+    "rev_growth": 0.037,
+    "fcf_yield": 0.0713,
+    "roe": 0.2672,
+    "debt_equity": 0.4305,
+    "market_cap": 133150834688,
+    "name": "Accenture plc",
+    "sector": "Technology"
+  },
+  "MMM": {
+    "pe": 27.91,
+    "eps_growth": 0.697,
+    "rev_growth": 0.01,
+    "fcf_yield": 0.0659,
+    "roe": 0.7297,
+    "debt_equity": 3.035,
+    "market_cap": 96623263744,
+    "name": "3M Company",
+    "sector": "Industrials"
+  },
   "AMD": {
     "pe": 102.8,
     "eps_growth": 0.938,
@@ -10,36 +43,36 @@
     "name": "Advanced Micro Devices, Inc.",
     "sector": "Technology"
   },
-  "ABBV": {
-    "pe": 50.72,
-    "eps_growth": null,
-    "rev_growth": 0.103,
-    "fcf_yield": 0.0342,
-    "roe": null,
-    "debt_equity": null,
-    "market_cap": 517310578688,
-    "name": "AbbVie Inc.",
+  "AOS": {
+    "pe": 17.46,
+    "eps_growth": -0.011,
+    "rev_growth": -0.002,
+    "fcf_yield": 0.052,
+    "roe": 0.2697,
+    "debt_equity": 0.3922,
+    "market_cap": 8280036864,
+    "name": "A.O. Smith Corporation",
+    "sector": "Industrials"
+  },
+  "ABT": {
+    "pe": 40.31,
+    "eps_growth": -0.436,
+    "rev_growth": 0.145,
+    "fcf_yield": 0.0324,
+    "roe": 0.0914,
+    "debt_equity": 0.609,
+    "market_cap": 187101659136,
+    "name": "Abbott Laboratories",
     "sector": "Healthcare"
   },
-  "ACN": {
-    "pe": 15.96,
-    "eps_growth": 0.148,
-    "rev_growth": 0.037,
-    "fcf_yield": 0.0717,
-    "roe": 0.2672,
-    "debt_equity": 0.4305,
-    "market_cap": 132537458688,
-    "name": "Accenture plc",
-    "sector": "Technology"
-  },
   "AFL": {
-    "pe": 17.01,
+    "pe": 16.98,
     "eps_growth": -0.802,
     "rev_growth": -0.31,
-    "fcf_yield": 0.0659,
+    "fcf_yield": 0.066,
     "roe": 0.1216,
     "debt_equity": 0.5423,
-    "market_cap": 57620488192,
+    "market_cap": 57522802688,
     "name": "AFLAC Incorporated",
     "sector": "Financial Services"
   },
@@ -54,93 +87,27 @@
     "name": "Adobe Inc.",
     "sector": "Technology"
   },
-  "ABT": {
-    "pe": 40.3,
-    "eps_growth": -0.436,
-    "rev_growth": 0.145,
-    "fcf_yield": 0.0324,
-    "roe": 0.0914,
-    "debt_equity": 0.609,
-    "market_cap": 187058356224,
-    "name": "Abbott Laboratories",
-    "sector": "Healthcare"
-  },
-  "AOS": {
-    "pe": 17.49,
-    "eps_growth": -0.011,
-    "rev_growth": -0.002,
-    "fcf_yield": 0.0519,
-    "roe": 0.2697,
-    "debt_equity": 0.3922,
-    "market_cap": 8295484928,
-    "name": "A.O. Smith Corporation",
-    "sector": "Industrials"
-  },
-  "MMM": {
-    "pe": 27.92,
-    "eps_growth": 0.697,
-    "rev_growth": 0.01,
-    "fcf_yield": 0.0659,
-    "roe": 0.7297,
-    "debt_equity": 3.035,
-    "market_cap": 96672358400,
-    "name": "3M Company",
-    "sector": "Industrials"
-  },
-  "APD": {
-    "pe": 124.0,
-    "eps_growth": null,
-    "rev_growth": 0.123,
-    "fcf_yield": -0.0044,
-    "roe": 0.0319,
-    "debt_equity": 1.0766,
-    "market_cap": 65995423744,
-    "name": "Air Products and Chemicals, Inc",
-    "sector": "Basic Materials"
-  },
-  "ALGN": {
-    "pe": 21.46,
-    "eps_growth": 1.436,
-    "rev_growth": 0.019,
-    "fcf_yield": 0.0553,
-    "roe": 0.119,
-    "debt_equity": 0.034,
-    "market_cap": 10377808896,
-    "name": "Align Technology, Inc.",
-    "sector": "Healthcare"
-  },
-  "AKAM": {
-    "pe": 46.14,
-    "eps_growth": -0.206,
-    "rev_growth": 0.064,
-    "fcf_yield": 0.0111,
-    "roe": 0.0785,
-    "debt_equity": 1.8351,
-    "market_cap": 17104136192,
-    "name": "Akamai Technologies, Inc.",
-    "sector": "Technology"
-  },
-  "ALB": {
-    "pe": 19.97,
-    "eps_growth": null,
-    "rev_growth": 0.188,
-    "fcf_yield": 0.1272,
-    "roe": 0.0705,
-    "debt_equity": 0.1847,
-    "market_cap": 9826679808,
-    "name": "Albemarle Corporation",
-    "sector": "Basic Materials"
-  },
   "A": {
-    "pe": 35.96,
+    "pe": 35.99,
     "eps_growth": 0.048,
     "rev_growth": 0.096,
     "fcf_yield": 0.0219,
     "roe": 0.2003,
     "debt_equity": 0.4938,
-    "market_cap": 52199919616,
+    "market_cap": 52240789504,
     "name": "Agilent Technologies, Inc.",
     "sector": "Healthcare"
+  },
+  "APD": {
+    "pe": 123.92,
+    "eps_growth": null,
+    "rev_growth": 0.123,
+    "fcf_yield": -0.0044,
+    "roe": 0.0319,
+    "debt_equity": 1.0766,
+    "market_cap": 65953112064,
+    "name": "Air Products and Chemicals, Inc",
+    "sector": "Basic Materials"
   },
   "ABNB": {
     "pe": 34.77,
@@ -153,16 +120,27 @@
     "name": "Airbnb, Inc.",
     "sector": "Consumer Cyclical"
   },
-  "ALLE": {
-    "pe": 23.0,
-    "eps_growth": 0.188,
-    "rev_growth": 0.096,
-    "fcf_yield": 0.0377,
-    "roe": 0.3356,
-    "debt_equity": 1.0239,
-    "market_cap": 15400466432,
-    "name": "Allegion plc",
-    "sector": "Industrials"
+  "ALGN": {
+    "pe": 21.46,
+    "eps_growth": 1.436,
+    "rev_growth": 0.019,
+    "fcf_yield": 0.0553,
+    "roe": 0.119,
+    "debt_equity": 0.034,
+    "market_cap": 10377808896,
+    "name": "Align Technology, Inc.",
+    "sector": "Healthcare"
+  },
+  "ALB": {
+    "pe": 19.83,
+    "eps_growth": null,
+    "rev_growth": 0.188,
+    "fcf_yield": 0.1281,
+    "roe": 0.0705,
+    "debt_equity": 0.1847,
+    "market_cap": 9760593920,
+    "name": "Albemarle Corporation",
+    "sector": "Basic Materials"
   },
   "LNT": {
     "pe": 19.86,
@@ -175,8 +153,52 @@
     "name": "Alliant Energy Corporation",
     "sector": "Utilities"
   },
+  "ALLE": {
+    "pe": 23.02,
+    "eps_growth": 0.188,
+    "rev_growth": 0.096,
+    "fcf_yield": 0.0377,
+    "roe": 0.3356,
+    "debt_equity": 1.0239,
+    "market_cap": 15410584576,
+    "name": "Allegion plc",
+    "sector": "Industrials"
+  },
+  "AKAM": {
+    "pe": 46.14,
+    "eps_growth": -0.206,
+    "rev_growth": 0.064,
+    "fcf_yield": 0.0111,
+    "roe": 0.0785,
+    "debt_equity": 1.8351,
+    "market_cap": 17104136192,
+    "name": "Akamai Technologies, Inc.",
+    "sector": "Technology"
+  },
+  "ALL": {
+    "pe": 6.03,
+    "eps_growth": -0.424,
+    "rev_growth": 0.005,
+    "fcf_yield": 0.1353,
+    "roe": 0.3893,
+    "debt_equity": 0.2321,
+    "market_cap": 65393479680,
+    "name": "Allstate Corporation (The)",
+    "sector": "Financial Services"
+  },
+  "GOOGL": {
+    "pe": 15.3,
+    "eps_growth": -0.262,
+    "rev_growth": 0.247,
+    "fcf_yield": -0.0003,
+    "roe": 0.4429,
+    "debt_equity": 0.2219,
+    "market_cap": 3601035427840,
+    "name": "Alphabet Inc.",
+    "sector": "Communication Services"
+  },
   "GOOG": {
-    "pe": 14.92,
+    "pe": 15.1,
     "eps_growth": -0.262,
     "rev_growth": 0.247,
     "fcf_yield": -0.0003,
@@ -187,40 +209,18 @@
     "sector": "Communication Services"
   },
   "MO": {
-    "pe": 15.97,
+    "pe": 15.96,
     "eps_growth": 0.067,
     "rev_growth": 0.036,
     "fcf_yield": 0.0548,
     "roe": null,
     "debt_equity": null,
-    "market_cap": 128849821696,
+    "market_cap": 128783286272,
     "name": "Altria Group, Inc.",
     "sector": "Consumer Defensive"
   },
-  "ALL": {
-    "pe": 6.03,
-    "eps_growth": -0.424,
-    "rev_growth": 0.005,
-    "fcf_yield": 0.1353,
-    "roe": 0.3893,
-    "debt_equity": 0.2321,
-    "market_cap": 65373683712,
-    "name": "Allstate Corporation (The)",
-    "sector": "Financial Services"
-  },
-  "GOOGL": {
-    "pe": 15.15,
-    "eps_growth": -0.262,
-    "rev_growth": 0.247,
-    "fcf_yield": -0.0003,
-    "roe": 0.4429,
-    "debt_equity": 0.2219,
-    "market_cap": 3601035427840,
-    "name": "Alphabet Inc.",
-    "sector": "Communication Services"
-  },
   "AMZN": {
-    "pe": 22.2,
+    "pe": 22.17,
     "eps_growth": -0.031,
     "rev_growth": 0.121,
     "fcf_yield": -0.0117,
@@ -248,7 +248,7 @@
     "fcf_yield": -0.0838,
     "roe": 0.1177,
     "debt_equity": 1.5704,
-    "market_cap": 30386966528,
+    "market_cap": 30388353024,
     "name": "Ameren Corporation",
     "sector": "Utilities"
   },
@@ -264,26 +264,15 @@
     "sector": "Utilities"
   },
   "AXP": {
-    "pe": 17.27,
+    "pe": 17.28,
     "eps_growth": 0.309,
     "rev_growth": 0.113,
     "fcf_yield": null,
     "roe": 0.3593,
     "debt_equity": 1.6757,
-    "market_cap": 205548191744,
+    "market_cap": 205631471616,
     "name": "American Express Company",
     "sector": "Financial Services"
-  },
-  "AMT": {
-    "pe": 28.71,
-    "eps_growth": -0.099,
-    "rev_growth": 0.025,
-    "fcf_yield": 0.0319,
-    "roe": 0.3296,
-    "debt_equity": 4.6381,
-    "market_cap": 94547476480,
-    "name": "American Tower Corporation (REI",
-    "sector": "Real Estate"
   },
   "AIG": {
     "pe": 12.53,
@@ -292,64 +281,42 @@
     "fcf_yield": 0.188,
     "roe": 0.0823,
     "debt_equity": 0.2676,
-    "market_cap": 40140132352,
+    "market_cap": 40142721024,
     "name": "American International Group, I",
     "sector": "Financial Services"
   },
+  "AMT": {
+    "pe": 28.77,
+    "eps_growth": -0.099,
+    "rev_growth": 0.025,
+    "fcf_yield": 0.0318,
+    "roe": 0.3296,
+    "debt_equity": 4.6381,
+    "market_cap": 94742249472,
+    "name": "American Tower Corporation (REI",
+    "sector": "Real Estate"
+  },
   "AWK": {
-    "pe": 26.56,
+    "pe": 26.61,
     "eps_growth": null,
     "rev_growth": 0.041,
     "fcf_yield": -0.0533,
     "roe": 0.0995,
     "debt_equity": 1.3768,
-    "market_cap": 30570526720,
+    "market_cap": 30620303360,
     "name": "American Water Works Company, I",
     "sector": "Utilities"
   },
-  "AME": {
-    "pe": 34.07,
-    "eps_growth": 0.156,
-    "rev_growth": 0.173,
-    "fcf_yield": 0.0273,
-    "roe": 0.1468,
-    "debt_equity": 0.5956,
-    "market_cap": 55399788544,
-    "name": "AMETEK, Inc.",
-    "sector": "Industrials"
-  },
-  "AMGN": {
-    "pe": 27.62,
-    "eps_growth": 0.194,
-    "rev_growth": 0.085,
-    "fcf_yield": 0.0286,
-    "roe": 0.7835,
-    "debt_equity": 3.763,
-    "market_cap": 257711865856,
-    "name": "Amgen Inc.",
-    "sector": "Healthcare"
-  },
   "AMP": {
-    "pe": 10.82,
+    "pe": 10.84,
     "eps_growth": 0.32,
     "rev_growth": 0.061,
-    "fcf_yield": 0.0756,
+    "fcf_yield": 0.0755,
     "roe": 0.7198,
     "debt_equity": 0.7648,
-    "market_cap": 42049789952,
+    "market_cap": 42102312960,
     "name": "Ameriprise Financial, Inc.",
     "sector": "Financial Services"
-  },
-  "APH": {
-    "pe": 34.15,
-    "eps_growth": 0.612,
-    "rev_growth": 0.651,
-    "fcf_yield": 0.0222,
-    "roe": 0.4008,
-    "debt_equity": 1.0347,
-    "market_cap": 193935785984,
-    "name": "Amphenol Corporation",
-    "sector": "Technology"
   },
   "ADI": {
     "pe": 35.19,
@@ -362,49 +329,38 @@
     "name": "Analog Devices, Inc.",
     "sector": "Technology"
   },
-  "APA": {
-    "pe": 6.81,
-    "eps_growth": 2.509,
-    "rev_growth": 0.315,
-    "fcf_yield": 0.15,
-    "roe": 0.3332,
-    "debt_equity": 0.4223,
-    "market_cap": 14071533568,
-    "name": "APA Corporation",
-    "sector": "Energy"
+  "AME": {
+    "pe": 34.06,
+    "eps_growth": 0.156,
+    "rev_growth": 0.173,
+    "fcf_yield": 0.0273,
+    "roe": 0.1468,
+    "debt_equity": 0.5956,
+    "market_cap": 55368830976,
+    "name": "AMETEK, Inc.",
+    "sector": "Industrials"
   },
-  "APO": {
-    "pe": null,
-    "eps_growth": null,
-    "rev_growth": -0.523,
-    "fcf_yield": null,
-    "roe": 0.0189,
-    "debt_equity": 1.242,
-    "market_cap": 68885766144,
-    "name": "Apollo Global Management, Inc. ",
-    "sector": "Financial Services"
-  },
-  "AAPL": {
-    "pe": 38.49,
-    "eps_growth": 0.141,
-    "rev_growth": 0.117,
-    "fcf_yield": 0.021,
-    "roe": 1.4226,
-    "debt_equity": 0.8429,
-    "market_cap": 5023339642880,
-    "name": "Apple Inc.",
+  "APH": {
+    "pe": 34.12,
+    "eps_growth": 0.612,
+    "rev_growth": 0.651,
+    "fcf_yield": 0.0222,
+    "roe": 0.4008,
+    "debt_equity": 1.0347,
+    "market_cap": 193762934784,
+    "name": "Amphenol Corporation",
     "sector": "Technology"
   },
-  "APP": {
-    "pe": 34.05,
-    "eps_growth": 0.755,
-    "rev_growth": 0.555,
-    "fcf_yield": 0.0222,
-    "roe": 2.1009,
-    "debt_equity": 1.0659,
-    "market_cap": 167533002752,
-    "name": "Applovin Corporation",
-    "sector": "Communication Services"
+  "AMGN": {
+    "pe": 27.62,
+    "eps_growth": 0.194,
+    "rev_growth": 0.085,
+    "fcf_yield": 0.0286,
+    "roe": 0.7835,
+    "debt_equity": 3.763,
+    "market_cap": 257711865856,
+    "name": "Amgen Inc.",
+    "sector": "Healthcare"
   },
   "AON": {
     "pe": 18.0,
@@ -417,8 +373,30 @@
     "name": "Aon plc",
     "sector": "Financial Services"
   },
+  "APA": {
+    "pe": 6.81,
+    "eps_growth": 2.509,
+    "rev_growth": 0.315,
+    "fcf_yield": 0.15,
+    "roe": 0.3332,
+    "debt_equity": 0.4223,
+    "market_cap": 14071533568,
+    "name": "APA Corporation",
+    "sector": "Energy"
+  },
+  "AAPL": {
+    "pe": 38.49,
+    "eps_growth": 0.141,
+    "rev_growth": 0.117,
+    "fcf_yield": 0.021,
+    "roe": 1.4226,
+    "debt_equity": 0.8429,
+    "market_cap": 5023339642880,
+    "name": "Apple Inc.",
+    "sector": "Technology"
+  },
   "AMAT": {
-    "pe": 23.74,
+    "pe": 23.58,
     "eps_growth": 0.433,
     "rev_growth": 0.531,
     "fcf_yield": 0.0102,
@@ -428,27 +406,38 @@
     "name": "Applied Materials, Inc.",
     "sector": "Technology"
   },
+  "APO": {
+    "pe": null,
+    "eps_growth": null,
+    "rev_growth": -0.523,
+    "fcf_yield": null,
+    "roe": 0.0189,
+    "debt_equity": 1.242,
+    "market_cap": 68909383680,
+    "name": "Apollo Global Management, Inc. ",
+    "sector": "Financial Services"
+  },
+  "APP": {
+    "pe": 34.05,
+    "eps_growth": 0.755,
+    "rev_growth": 0.555,
+    "fcf_yield": 0.0222,
+    "roe": 2.1009,
+    "debt_equity": 1.0659,
+    "market_cap": 167533002752,
+    "name": "Applovin Corporation",
+    "sector": "Communication Services"
+  },
   "APTV": {
-    "pe": 10.51,
+    "pe": 10.5,
     "eps_growth": null,
     "rev_growth": 0.023,
-    "fcf_yield": 0.2037,
+    "fcf_yield": 0.204,
     "roe": 0.127,
     "debt_equity": 0.648,
-    "market_cap": 7619468288,
+    "market_cap": 7607322624,
     "name": "Aptiv PLC",
     "sector": "Consumer Cyclical"
-  },
-  "ADM": {
-    "pe": 12.12,
-    "eps_growth": null,
-    "rev_growth": 0.096,
-    "fcf_yield": -0.0382,
-    "roe": 0.1064,
-    "debt_equity": 0.4166,
-    "market_cap": 29535545344,
-    "name": "Archer-Daniels-Midland Company",
-    "sector": "Consumer Defensive"
   },
   "ACGL": {
     "pe": 8.45,
@@ -461,60 +450,82 @@
     "name": "Arch Capital Group Ltd.",
     "sector": "Financial Services"
   },
+  "ADM": {
+    "pe": 12.09,
+    "eps_growth": null,
+    "rev_growth": 0.096,
+    "fcf_yield": -0.0383,
+    "roe": 0.1064,
+    "debt_equity": 0.4166,
+    "market_cap": 29454639104,
+    "name": "Archer-Daniels-Midland Company",
+    "sector": "Consumer Defensive"
+  },
   "ARES": {
-    "pe": 108.8,
+    "pe": 108.45,
     "eps_growth": -0.819,
     "rev_growth": -0.187,
     "fcf_yield": null,
     "roe": 0.1106,
     "debt_equity": 1.6717,
-    "market_cap": 44063870976,
+    "market_cap": 43921125376,
     "name": "Ares Management Corporation",
     "sector": "Financial Services"
   },
   "AJG": {
-    "pe": 43.71,
+    "pe": 43.77,
     "eps_growth": 0.49,
     "rev_growth": 0.209,
     "fcf_yield": 0.0376,
     "roe": 0.0721,
     "debt_equity": 0.5604,
-    "market_cap": 73414180864,
+    "market_cap": 73506496512,
     "name": "Arthur J. Gallagher & Co.",
     "sector": "Financial Services"
   },
   "ANET": {
-    "pe": 62.84,
+    "pe": 62.88,
     "eps_growth": 0.821,
     "rev_growth": 0.585,
     "fcf_yield": 0.0101,
     "roe": 0.3352,
     "debt_equity": null,
-    "market_cap": 296116256768,
+    "market_cap": 296318369792,
     "name": "Arista Networks, Inc.",
     "sector": "Technology"
   },
+  "T": {
+    "pe": 13.07,
+    "eps_growth": -0.904,
+    "rev_growth": 0.053,
+    "fcf_yield": 0.0727,
+    "roe": 0.1161,
+    "debt_equity": 1.4477,
+    "market_cap": 164639424512,
+    "name": "AT&T Inc.",
+    "sector": "Communication Services"
+  },
   "AIZ": {
-    "pe": 14.4,
+    "pe": 14.41,
     "eps_growth": 0.062,
     "rev_growth": 0.092,
-    "fcf_yield": 0.1691,
+    "fcf_yield": 0.169,
     "roe": 0.1827,
     "debt_equity": 0.3686,
-    "market_cap": 14977165312,
+    "market_cap": 14985507840,
     "name": "Assurant, Inc.",
     "sector": "Financial Services"
   },
-  "T": {
-    "pe": 13.08,
-    "eps_growth": -0.904,
-    "rev_growth": 0.053,
-    "fcf_yield": 0.0726,
-    "roe": 0.1161,
-    "debt_equity": 1.4477,
-    "market_cap": 164774133760,
-    "name": "AT&T Inc.",
-    "sector": "Communication Services"
+  "ADSK": {
+    "pe": 24.38,
+    "eps_growth": 0.675,
+    "rev_growth": 0.166,
+    "fcf_yield": 0.0699,
+    "roe": 0.5548,
+    "debt_equity": 1.2315,
+    "market_cap": 45483360256,
+    "name": "Autodesk, Inc.",
+    "sector": "Technology"
   },
   "ATO": {
     "pe": 19.66,
@@ -523,7 +534,7 @@
     "fcf_yield": -0.0791,
     "roe": 0.0984,
     "debt_equity": 0.7052,
-    "market_cap": 28408162304,
+    "market_cap": 28416673792,
     "name": "Atmos Energy Corporation",
     "sector": "Utilities"
   },
@@ -538,37 +549,26 @@
     "name": "Automatic Data Processing, Inc.",
     "sector": "Technology"
   },
-  "AZO": {
-    "pe": 19.18,
-    "eps_growth": 0.208,
-    "rev_growth": 0.072,
-    "fcf_yield": 0.025,
-    "roe": null,
-    "debt_equity": null,
-    "market_cap": 48484741120,
-    "name": "AutoZone, Inc.",
-    "sector": "Consumer Cyclical"
-  },
-  "ADSK": {
-    "pe": 24.38,
-    "eps_growth": 0.675,
-    "rev_growth": 0.166,
-    "fcf_yield": 0.0699,
-    "roe": 0.5548,
-    "debt_equity": 1.2315,
-    "market_cap": 45483360256,
-    "name": "Autodesk, Inc.",
-    "sector": "Technology"
-  },
   "AVY": {
-    "pe": 19.04,
+    "pe": 19.05,
     "eps_growth": 0.051,
     "rev_growth": 0.052,
     "fcf_yield": 0.0732,
     "roe": 0.308,
     "debt_equity": 1.5155,
-    "market_cap": 13283217408,
+    "market_cap": 13293033472,
     "name": "Avery Dennison Corporation",
+    "sector": "Consumer Cyclical"
+  },
+  "AZO": {
+    "pe": 19.21,
+    "eps_growth": 0.208,
+    "rev_growth": 0.072,
+    "fcf_yield": 0.025,
+    "roe": null,
+    "debt_equity": null,
+    "market_cap": 48549580800,
+    "name": "AutoZone, Inc.",
     "sector": "Consumer Cyclical"
   },
   "AXON": {
@@ -582,17 +582,6 @@
     "name": "Axon Enterprise, Inc.",
     "sector": "Industrials"
   },
-  "BALL": {
-    "pe": 32.88,
-    "eps_growth": null,
-    "rev_growth": 0.239,
-    "fcf_yield": 0.0156,
-    "roe": 0.0949,
-    "debt_equity": 1.3308,
-    "market_cap": 16859081728,
-    "name": "Ball Corporation",
-    "sector": "Consumer Cyclical"
-  },
   "BKR": {
     "pe": 16.27,
     "eps_growth": -0.328,
@@ -604,49 +593,71 @@
     "name": "Baker Hughes Company",
     "sector": "Energy"
   },
-  "BAC": {
-    "pe": 11.4,
-    "eps_growth": -0.125,
-    "rev_growth": 0.034,
-    "fcf_yield": null,
-    "roe": 0.1073,
-    "debt_equity": null,
-    "market_cap": 327104397312,
-    "name": "Bank of America Corporation",
+  "BALL": {
+    "pe": 32.88,
+    "eps_growth": null,
+    "rev_growth": 0.239,
+    "fcf_yield": 0.0156,
+    "roe": 0.0949,
+    "debt_equity": 1.3308,
+    "market_cap": 16861685760,
+    "name": "Ball Corporation",
+    "sector": "Consumer Cyclical"
+  },
+  "BRK-B": {
+    "pe": 16.45,
+    "eps_growth": -0.276,
+    "rev_growth": 0.112,
+    "fcf_yield": 0.042,
+    "roe": 0.1057,
+    "debt_equity": 0.1713,
+    "market_cap": 1248877477888,
+    "name": "Berkshire Hathaway Inc. New",
     "sector": "Financial Services"
   },
   "BAX": {
     "pe": null,
     "eps_growth": null,
     "rev_growth": 0.05,
-    "fcf_yield": 0.089,
+    "fcf_yield": 0.0894,
     "roe": -0.0904,
     "debt_equity": 1.3601,
-    "market_cap": 13743354880,
+    "market_cap": 13673512960,
     "name": "Baxter International Inc.",
     "sector": "Healthcare"
   },
   "BDX": {
-    "pe": 41.97,
+    "pe": 41.98,
     "eps_growth": 0.486,
     "rev_growth": 0.054,
     "fcf_yield": 0.0769,
     "roe": 0.0566,
     "debt_equity": 0.684,
-    "market_cap": 57685118976,
+    "market_cap": 57691910144,
     "name": "Becton, Dickinson and Company",
     "sector": "Healthcare"
   },
-  "BRK-B": {
-    "pe": 16.44,
-    "eps_growth": -0.276,
-    "rev_growth": 0.112,
-    "fcf_yield": 0.042,
-    "roe": 0.1057,
-    "debt_equity": 0.1713,
-    "market_cap": 1248067977216,
-    "name": "Berkshire Hathaway Inc. New",
+  "BAC": {
+    "pe": 11.41,
+    "eps_growth": -0.125,
+    "rev_growth": 0.034,
+    "fcf_yield": null,
+    "roe": 0.1073,
+    "debt_equity": null,
+    "market_cap": 327414939648,
+    "name": "Bank of America Corporation",
     "sector": "Financial Services"
+  },
+  "BBY": {
+    "pe": 13.22,
+    "eps_growth": 1.515,
+    "rev_growth": 0.058,
+    "fcf_yield": 0.0935,
+    "roe": 0.5048,
+    "debt_equity": 1.273,
+    "market_cap": 19333492736,
+    "name": "Best Buy Co., Inc.",
+    "sector": "Consumer Cyclical"
   },
   "BIIB": {
     "pe": 131.79,
@@ -659,28 +670,6 @@
     "name": "Biogen Inc.",
     "sector": "Healthcare"
   },
-  "BLK": {
-    "pe": 26.03,
-    "eps_growth": 0.254,
-    "rev_growth": 0.191,
-    "fcf_yield": 0.0479,
-    "roe": 0.1161,
-    "debt_equity": 0.2211,
-    "market_cap": 176527589376,
-    "name": "BlackRock, Inc.",
-    "sector": "Financial Services"
-  },
-  "BBY": {
-    "pe": 13.17,
-    "eps_growth": 1.515,
-    "rev_growth": 0.058,
-    "fcf_yield": 0.0938,
-    "roe": 0.5048,
-    "debt_equity": 1.273,
-    "market_cap": 19271933952,
-    "name": "Best Buy Co., Inc.",
-    "sector": "Consumer Cyclical"
-  },
   "BX": {
     "pe": 25.76,
     "eps_growth": 0.037,
@@ -688,51 +677,62 @@
     "fcf_yield": null,
     "roe": 0.3238,
     "debt_equity": 0.7371,
-    "market_cap": 142742945792,
+    "market_cap": 142779973632,
     "name": "Blackstone Inc.",
     "sector": "Financial Services"
   },
+  "BLK": {
+    "pe": 26.0,
+    "eps_growth": 0.254,
+    "rev_growth": 0.191,
+    "fcf_yield": 0.0479,
+    "roe": 0.1161,
+    "debt_equity": 0.2211,
+    "market_cap": 176356179968,
+    "name": "BlackRock, Inc.",
+    "sector": "Financial Services"
+  },
   "XYZ": {
-    "pe": 97.67,
+    "pe": 97.83,
     "eps_growth": 0.238,
     "rev_growth": 0.099,
-    "fcf_yield": 0.0187,
+    "fcf_yield": 0.0186,
     "roe": 0.0202,
     "debt_equity": 0.3295,
-    "market_cap": 44873670656,
+    "market_cap": 44946206720,
     "name": "Block, Inc.",
     "sector": "Technology"
   },
-  "BE": {
-    "pe": 132.09,
-    "eps_growth": null,
-    "rev_growth": 1.381,
-    "fcf_yield": -0.0,
-    "roe": 0.3961,
-    "debt_equity": 1.4195,
-    "market_cap": 63264620544,
-    "name": "Bloom Energy Corporation",
-    "sector": "Industrials"
-  },
   "BNY": {
-    "pe": 15.67,
+    "pe": 15.73,
     "eps_growth": 0.245,
     "rev_growth": 0.115,
     "fcf_yield": null,
     "roe": 0.1487,
     "debt_equity": null,
-    "market_cap": 95632334848,
+    "market_cap": 95578497024,
     "name": "The Bank of New York Mellon Cor",
     "sector": "Financial Services"
   },
+  "BE": {
+    "pe": 131.12,
+    "eps_growth": null,
+    "rev_growth": 1.381,
+    "fcf_yield": -0.0,
+    "roe": 0.3961,
+    "debt_equity": 1.4195,
+    "market_cap": 62803394560,
+    "name": "Bloom Energy Corporation",
+    "sector": "Industrials"
+  },
   "BA": {
-    "pe": 16.7,
+    "pe": 16.74,
     "eps_growth": null,
     "rev_growth": 0.039,
-    "fcf_yield": 0.0368,
+    "fcf_yield": 0.0367,
     "roe": null,
     "debt_equity": 7.3853,
-    "market_cap": 128265945088,
+    "market_cap": 128551223296,
     "name": "Boeing Company (The)",
     "sector": "Industrials"
   },
@@ -747,27 +747,71 @@
     "name": "Booking Holdings Inc. Common St",
     "sector": "Consumer Cyclical"
   },
+  "BR": {
+    "pe": 21.96,
+    "eps_growth": -0.407,
+    "rev_growth": 0.05,
+    "fcf_yield": 0.0601,
+    "roe": 0.4015,
+    "debt_equity": 1.3913,
+    "market_cap": 22428966912,
+    "name": "Broadridge Financial Solutions,",
+    "sector": "Technology"
+  },
   "BSX": {
-    "pe": 19.71,
+    "pe": 19.69,
     "eps_growth": -0.215,
     "rev_growth": 0.014,
     "fcf_yield": 0.0365,
     "roe": 0.1412,
     "debt_equity": 0.462,
-    "market_cap": 68284686336,
+    "market_cap": 68197715968,
     "name": "Boston Scientific Corporation",
     "sector": "Healthcare"
   },
   "BMY": {
-    "pe": 12.52,
+    "pe": 12.53,
     "eps_growth": -0.028,
     "rev_growth": 0.069,
-    "fcf_yield": 0.0552,
+    "fcf_yield": 0.0551,
     "roe": 0.44,
     "debt_equity": 1.9146,
-    "market_cap": 115388653568,
+    "market_cap": 115552174080,
     "name": "Bristol-Myers Squibb Company",
     "sector": "Healthcare"
+  },
+  "BRO": {
+    "pe": 23.56,
+    "eps_growth": -0.01,
+    "rev_growth": 0.097,
+    "fcf_yield": 0.0492,
+    "roe": 0.098,
+    "debt_equity": 0.6424,
+    "market_cap": 24611532800,
+    "name": "Brown & Brown, Inc.",
+    "sector": "Financial Services"
+  },
+  "BF-B": {
+    "pe": 17.79,
+    "eps_growth": 0.021,
+    "rev_growth": -0.02,
+    "fcf_yield": 0.0617,
+    "roe": 0.1736,
+    "debt_equity": 0.6225,
+    "market_cap": 12733483008,
+    "name": "Brown Forman Inc",
+    "sector": "Consumer Defensive"
+  },
+  "BG": {
+    "pe": 15.09,
+    "eps_growth": 0.947,
+    "rev_growth": 0.074,
+    "fcf_yield": -0.1788,
+    "roe": 0.0692,
+    "debt_equity": 1.0474,
+    "market_cap": 16872017920,
+    "name": "Bunge Limited",
+    "sector": "Consumer Defensive"
   },
   "AVGO": {
     "pe": 42.79,
@@ -779,50 +823,6 @@
     "market_cap": 1905840619520,
     "name": "Broadcom Inc.",
     "sector": "Technology"
-  },
-  "BRO": {
-    "pe": 23.54,
-    "eps_growth": -0.01,
-    "rev_growth": 0.097,
-    "fcf_yield": 0.0492,
-    "roe": 0.098,
-    "debt_equity": 0.6424,
-    "market_cap": 24594950144,
-    "name": "Brown & Brown, Inc.",
-    "sector": "Financial Services"
-  },
-  "BR": {
-    "pe": 21.91,
-    "eps_growth": -0.407,
-    "rev_growth": 0.05,
-    "fcf_yield": 0.0602,
-    "roe": 0.4015,
-    "debt_equity": 1.3913,
-    "market_cap": 22380331008,
-    "name": "Broadridge Financial Solutions,",
-    "sector": "Technology"
-  },
-  "BF-B": {
-    "pe": 17.78,
-    "eps_growth": 0.021,
-    "rev_growth": -0.02,
-    "fcf_yield": 0.0618,
-    "roe": 0.1736,
-    "debt_equity": 0.6225,
-    "market_cap": 12724305920,
-    "name": "Brown Forman Inc",
-    "sector": "Consumer Defensive"
-  },
-  "BG": {
-    "pe": 15.12,
-    "eps_growth": 0.947,
-    "rev_growth": 0.074,
-    "fcf_yield": -0.1784,
-    "roe": 0.0692,
-    "debt_equity": 1.0474,
-    "market_cap": 16912367616,
-    "name": "Bunge Limited",
-    "sector": "Consumer Defensive"
   },
   "CHRW": {
     "pe": 26.45,
@@ -836,13 +836,13 @@
     "sector": "Industrials"
   },
   "BXP": {
-    "pe": 19.07,
+    "pe": 19.12,
     "eps_growth": null,
     "rev_growth": 0.053,
-    "fcf_yield": 0.0968,
+    "fcf_yield": 0.0966,
     "roe": 0.0896,
     "debt_equity": 2.2201,
-    "market_cap": 11507744768,
+    "market_cap": 11533937664,
     "name": "BXP, Inc.",
     "sector": "Real Estate"
   },
@@ -864,9 +864,20 @@
     "fcf_yield": 0.0243,
     "roe": 0.2445,
     "debt_equity": 0.919,
-    "market_cap": 10180588544,
+    "market_cap": 10183091200,
     "name": "Camden Property Trust",
     "sector": "Real Estate"
+  },
+  "COF": {
+    "pe": 10.56,
+    "eps_growth": 0.162,
+    "rev_growth": 0.062,
+    "fcf_yield": null,
+    "roe": 0.0939,
+    "debt_equity": null,
+    "market_cap": 103391526912,
+    "name": "Capital One Financial Corporati",
+    "sector": "Financial Services"
   },
   "CAH": {
     "pe": 36.07,
@@ -875,75 +886,42 @@
     "fcf_yield": 0.0779,
     "roe": null,
     "debt_equity": null,
-    "market_cap": 64451301376,
+    "market_cap": 64452456448,
     "name": "Cardinal Health, Inc.",
     "sector": "Healthcare"
-  },
-  "COF": {
-    "pe": 10.55,
-    "eps_growth": 0.162,
-    "rev_growth": 0.062,
-    "fcf_yield": null,
-    "roe": 0.0939,
-    "debt_equity": null,
-    "market_cap": 103292264448,
-    "name": "Capital One Financial Corporati",
-    "sector": "Financial Services"
-  },
-  "CCL": {
-    "pe": 14.38,
-    "eps_growth": -0.394,
-    "rev_growth": 0.021,
-    "fcf_yield": null,
-    "roe": 0.2294,
-    "debt_equity": 1.7668,
-    "market_cap": 40710828032,
-    "name": "Carnival Corporation Ltd.",
-    "sector": "Consumer Cyclical"
-  },
-  "CVNA": {
-    "pe": 38.01,
-    "eps_growth": 0.857,
-    "rev_growth": 0.424,
-    "fcf_yield": 0.0073,
-    "roe": 0.5467,
-    "debt_equity": 1.0078,
-    "market_cap": 89331048448,
-    "name": "Carvana Co.",
-    "sector": "Consumer Cyclical"
   },
   "CARR": {
     "pe": null,
     "eps_growth": null,
     "rev_growth": 0.123,
-    "fcf_yield": 0.0463,
+    "fcf_yield": 0.0466,
     "roe": -0.1344,
     "debt_equity": 1.1396,
-    "market_cap": 41951166464,
+    "market_cap": 41709805568,
     "name": "Carrier Global Corporation",
     "sector": "Industrials"
   },
-  "CAT": {
-    "pe": 23.12,
-    "eps_growth": 0.461,
-    "rev_growth": 0.173,
-    "fcf_yield": 0.0147,
-    "roe": 0.5614,
-    "debt_equity": 2.1041,
-    "market_cap": 269622820864,
-    "name": "Caterpillar, Inc.",
-    "sector": "Industrials"
+  "CCL": {
+    "pe": 14.39,
+    "eps_growth": -0.394,
+    "rev_growth": 0.021,
+    "fcf_yield": null,
+    "roe": 0.2294,
+    "debt_equity": 1.7668,
+    "market_cap": 40730853376,
+    "name": "Carnival Corporation Ltd.",
+    "sector": "Consumer Cyclical"
   },
-  "CBOE": {
-    "pe": 26.5,
-    "eps_growth": 0.432,
-    "rev_growth": 0.19,
-    "fcf_yield": 0.0218,
-    "roe": 0.2739,
-    "debt_equity": 0.2663,
-    "market_cap": 38848405504,
-    "name": "Cboe Global Markets, Inc.",
-    "sector": "Financial Services"
+  "CVNA": {
+    "pe": 37.86,
+    "eps_growth": 0.857,
+    "rev_growth": 0.424,
+    "fcf_yield": 0.0073,
+    "roe": 0.5467,
+    "debt_equity": 1.0078,
+    "market_cap": 88978006016,
+    "name": "Carvana Co.",
+    "sector": "Consumer Cyclical"
   },
   "CASY": {
     "pe": 37.0,
@@ -956,16 +934,38 @@
     "name": "Caseys General Stores, Inc.",
     "sector": "Consumer Cyclical"
   },
+  "CAT": {
+    "pe": 23.11,
+    "eps_growth": 0.461,
+    "rev_growth": 0.173,
+    "fcf_yield": 0.0147,
+    "roe": 0.5614,
+    "debt_equity": 2.1041,
+    "market_cap": 269422313472,
+    "name": "Caterpillar, Inc.",
+    "sector": "Industrials"
+  },
   "CBRE": {
-    "pe": 29.92,
+    "pe": 29.94,
     "eps_growth": 0.256,
     "rev_growth": 0.127,
     "fcf_yield": 0.0316,
     "roe": 0.1618,
     "debt_equity": 1.1273,
-    "market_cap": 40263901184,
+    "market_cap": 40289837056,
     "name": "CBRE Group Inc",
     "sector": "Real Estate"
+  },
+  "CBOE": {
+    "pe": 26.57,
+    "eps_growth": 0.432,
+    "rev_growth": 0.19,
+    "fcf_yield": 0.0218,
+    "roe": 0.2739,
+    "debt_equity": 0.2663,
+    "market_cap": 38953779200,
+    "name": "Cboe Global Markets, Inc.",
+    "sector": "Financial Services"
   },
   "CDW": {
     "pe": 22.02,
@@ -978,17 +978,6 @@
     "name": "CDW Corporation",
     "sector": "Technology"
   },
-  "CNC": {
-    "pe": 22.17,
-    "eps_growth": null,
-    "rev_growth": 0.002,
-    "fcf_yield": 0.0965,
-    "roe": 0.0674,
-    "debt_equity": 0.6967,
-    "market_cap": 31934359552,
-    "name": "Centene Corporation",
-    "sector": "Healthcare"
-  },
   "COR": {
     "pe": 20.24,
     "eps_growth": null,
@@ -996,40 +985,51 @@
     "fcf_yield": 0.0233,
     "roe": 1.2901,
     "debt_equity": 3.6566,
-    "market_cap": 69165924352,
+    "market_cap": 69161164800,
     "name": "Cencora, Inc.",
     "sector": "Healthcare"
   },
+  "CNC": {
+    "pe": 22.11,
+    "eps_growth": null,
+    "rev_growth": 0.002,
+    "fcf_yield": 0.0968,
+    "roe": 0.0674,
+    "debt_equity": 0.6967,
+    "market_cap": 31857625088,
+    "name": "Centene Corporation",
+    "sector": "Healthcare"
+  },
   "CNP": {
-    "pe": 23.45,
+    "pe": 23.47,
     "eps_growth": 0.114,
     "rev_growth": 0.102,
-    "fcf_yield": -0.1843,
+    "fcf_yield": -0.1842,
     "roe": 0.1014,
     "debt_equity": 2.1208,
-    "market_cap": 27052118016,
+    "market_cap": 27072004096,
     "name": "CenterPoint Energy, Inc (Holdin",
     "sector": "Utilities"
   },
   "CF": {
-    "pe": 7.83,
+    "pe": 7.81,
     "eps_growth": 0.311,
     "rev_growth": 0.121,
-    "fcf_yield": 0.0979,
+    "fcf_yield": 0.0982,
     "roe": 0.3085,
     "debt_equity": 0.4108,
-    "market_cap": 16233236480,
+    "market_cap": 16196665344,
     "name": "CF Industries Holdings, Inc.",
     "sector": "Basic Materials"
   },
   "CRL": {
-    "pe": 390.9,
+    "pe": 391.61,
     "eps_growth": null,
     "rev_growth": -0.022,
     "fcf_yield": 0.0257,
     "roe": 0.0127,
     "debt_equity": 0.8708,
-    "market_cap": 17232318464,
+    "market_cap": 17263706112,
     "name": "Charles River Laboratories Inte",
     "sector": "Healthcare"
   },
@@ -1055,82 +1055,93 @@
     "name": "Charter Communications, Inc.",
     "sector": "Communication Services"
   },
-  "CVX": {
-    "pe": 15.11,
-    "eps_growth": 1.78,
-    "rev_growth": 0.348,
-    "fcf_yield": 0.0636,
-    "roe": 0.1385,
-    "debt_equity": 0.1677,
-    "market_cap": 409587646464,
-    "name": "Chevron Corporation",
-    "sector": "Energy"
+  "CB": {
+    "pe": 12.66,
+    "eps_growth": 0.044,
+    "rev_growth": 0.003,
+    "fcf_yield": 0.081,
+    "roe": 0.1425,
+    "debt_equity": 0.3295,
+    "market_cap": 138687119360,
+    "name": "Chubb Limited",
+    "sector": "Financial Services"
   },
   "LNG": {
-    "pe": 22.0,
+    "pe": 22.03,
     "eps_growth": 0.189,
     "rev_growth": 0.399,
     "fcf_yield": 0.028,
     "roe": 0.3968,
     "debt_equity": 2.3129,
-    "market_cap": 64153726976,
+    "market_cap": 64242552832,
     "name": "Cheniere Energy, Inc.",
     "sector": "Energy"
   },
   "CMG": {
-    "pe": 34.86,
+    "pe": 34.74,
     "eps_growth": -0.062,
     "rev_growth": 0.096,
-    "fcf_yield": 0.0251,
+    "fcf_yield": 0.0252,
     "roe": 0.4852,
     "debt_equity": 2.2805,
-    "market_cap": 47189893120,
+    "market_cap": 47019118592,
     "name": "Chipotle Mexican Grill, Inc.",
     "sector": "Consumer Cyclical"
   },
-  "CB": {
-    "pe": 12.64,
-    "eps_growth": 0.044,
-    "rev_growth": 0.003,
-    "fcf_yield": 0.0811,
-    "roe": 0.1425,
-    "debt_equity": 0.3295,
-    "market_cap": 138475061248,
-    "name": "Chubb Limited",
-    "sector": "Financial Services"
+  "CVX": {
+    "pe": 15.1,
+    "eps_growth": 1.78,
+    "rev_growth": 0.348,
+    "fcf_yield": 0.0637,
+    "roe": 0.1385,
+    "debt_equity": 0.1677,
+    "market_cap": 409236406272,
+    "name": "Chevron Corporation",
+    "sector": "Energy"
   },
   "CHD": {
-    "pe": 34.02,
+    "pe": 33.97,
     "eps_growth": 0.187,
     "rev_growth": 0.01,
     "fcf_yield": 0.0297,
     "roe": 0.178,
     "debt_equity": 0.5294,
-    "market_cap": 26180673536,
+    "market_cap": 26140549120,
     "name": "Church & Dwight Company, Inc.",
     "sector": "Consumer Defensive"
   },
-  "CIEN": {
-    "pe": 46.27,
-    "eps_growth": null,
-    "rev_growth": 0.33,
-    "fcf_yield": 0.0092,
-    "roe": 0.2893,
-    "debt_equity": 1.058,
-    "market_cap": 38109081600,
-    "name": "Ciena Corporation",
-    "sector": "Technology"
-  },
   "CI": {
-    "pe": 11.66,
+    "pe": 11.67,
     "eps_growth": -0.216,
     "rev_growth": 0.056,
-    "fcf_yield": 0.1175,
+    "fcf_yield": 0.1174,
     "roe": 0.1565,
     "debt_equity": 0.7123,
-    "market_cap": 69709602816,
+    "market_cap": 69751758848,
     "name": "The Cigna Group",
     "sector": "Healthcare"
+  },
+  "CTAS": {
+    "pe": 43.74,
+    "eps_growth": 0.124,
+    "rev_growth": 0.095,
+    "fcf_yield": 0.0176,
+    "roe": 0.4455,
+    "debt_equity": 0.5915,
+    "market_cap": 90691903488,
+    "name": "Cintas Corporation",
+    "sector": "Industrials"
+  },
+  "CIEN": {
+    "pe": 46.02,
+    "eps_growth": null,
+    "rev_growth": 0.33,
+    "fcf_yield": 0.0093,
+    "roe": 0.2893,
+    "debt_equity": 1.058,
+    "market_cap": 37897162752,
+    "name": "Ciena Corporation",
+    "sector": "Technology"
   },
   "CINF": {
     "pe": 10.6,
@@ -1154,16 +1165,16 @@
     "name": "Cisco Systems, Inc.",
     "sector": "Technology"
   },
-  "CTAS": {
-    "pe": 45.03,
-    "eps_growth": 0.124,
-    "rev_growth": 0.095,
-    "fcf_yield": 0.0176,
-    "roe": 0.4455,
-    "debt_equity": 0.5915,
-    "market_cap": 90691903488,
-    "name": "Cintas Corporation",
-    "sector": "Industrials"
+  "C": {
+    "pe": 10.96,
+    "eps_growth": 0.534,
+    "rev_growth": 0.08,
+    "fcf_yield": null,
+    "roe": 0.0935,
+    "debt_equity": null,
+    "market_cap": 185747046400,
+    "name": "Citigroup, Inc.",
+    "sector": "Financial Services"
   },
   "CFG": {
     "pe": 11.34,
@@ -1172,41 +1183,8 @@
     "fcf_yield": null,
     "roe": 0.089,
     "debt_equity": null,
-    "market_cap": 23437195264,
+    "market_cap": 23441385472,
     "name": "Citizens Financial Group, Inc.",
-    "sector": "Financial Services"
-  },
-  "C": {
-    "pe": 10.95,
-    "eps_growth": 0.534,
-    "rev_growth": 0.08,
-    "fcf_yield": null,
-    "roe": 0.0935,
-    "debt_equity": null,
-    "market_cap": 185573244928,
-    "name": "Citigroup, Inc.",
-    "sector": "Financial Services"
-  },
-  "CLX": {
-    "pe": 19.1,
-    "eps_growth": 1.138,
-    "rev_growth": 0.333,
-    "fcf_yield": 0.0161,
-    "roe": null,
-    "debt_equity": null,
-    "market_cap": 12863429632,
-    "name": "Clorox Company (The)",
-    "sector": "Consumer Defensive"
-  },
-  "CME": {
-    "pe": 25.92,
-    "eps_growth": 0.161,
-    "rev_growth": 0.13,
-    "fcf_yield": 0.0265,
-    "roe": 0.1613,
-    "debt_equity": 0.1451,
-    "market_cap": 115240394752,
-    "name": "CME Group Inc.",
     "sector": "Financial Services"
   },
   "CMS": {
@@ -1220,6 +1198,39 @@
     "name": "CMS Energy Corporation",
     "sector": "Utilities"
   },
+  "CME": {
+    "pe": 25.92,
+    "eps_growth": 0.161,
+    "rev_growth": 0.13,
+    "fcf_yield": 0.0265,
+    "roe": 0.1613,
+    "debt_equity": 0.1451,
+    "market_cap": 115240394752,
+    "name": "CME Group Inc.",
+    "sector": "Financial Services"
+  },
+  "CLX": {
+    "pe": 19.04,
+    "eps_growth": 1.138,
+    "rev_growth": 0.333,
+    "fcf_yield": 0.0162,
+    "roe": null,
+    "debt_equity": null,
+    "market_cap": 12822239232,
+    "name": "Clorox Company (The)",
+    "sector": "Consumer Defensive"
+  },
+  "KO": {
+    "pe": 27.59,
+    "eps_growth": 0.083,
+    "rev_growth": 0.074,
+    "fcf_yield": 0.0107,
+    "roe": 0.4059,
+    "debt_equity": 1.0745,
+    "market_cap": 404679950336,
+    "name": "Coca-Cola Company (The)",
+    "sector": "Consumer Defensive"
+  },
   "CTSH": {
     "pe": 11.07,
     "eps_growth": 1.482,
@@ -1231,38 +1242,16 @@
     "name": "Cognizant Technology Solutions ",
     "sector": "Technology"
   },
-  "KO": {
-    "pe": 27.61,
-    "eps_growth": 0.083,
-    "rev_growth": 0.074,
-    "fcf_yield": 0.0107,
-    "roe": 0.4059,
-    "debt_equity": 1.0745,
-    "market_cap": 405002584064,
-    "name": "Coca-Cola Company (The)",
-    "sector": "Consumer Defensive"
-  },
   "COHR": {
-    "pe": 53.39,
+    "pe": 53.29,
     "eps_growth": 0.601,
     "rev_growth": 0.499,
     "fcf_yield": -0.0332,
     "roe": 0.0927,
     "debt_equity": 0.3728,
-    "market_cap": 50792689664,
+    "market_cap": 50697162752,
     "name": "Coherent Corp.",
     "sector": "Technology"
-  },
-  "CL": {
-    "pe": 37.47,
-    "eps_growth": 0.033,
-    "rev_growth": 0.046,
-    "fcf_yield": 0.0441,
-    "roe": 2.3174,
-    "debt_equity": 12.0563,
-    "market_cap": 76558794752,
-    "name": "Colgate-Palmolive Company",
-    "sector": "Consumer Defensive"
   },
   "COIN": {
     "pe": null,
@@ -1275,16 +1264,16 @@
     "name": "Coinbase Global, Inc.",
     "sector": "Financial Services"
   },
-  "FIX": {
-    "pe": 25.85,
-    "eps_growth": 0.686,
-    "rev_growth": 0.537,
-    "fcf_yield": 0.0508,
-    "roe": 0.5861,
-    "debt_equity": 0.1123,
-    "market_cap": 41870782464,
-    "name": "Comfort Systems USA, Inc.",
-    "sector": "Industrials"
+  "CL": {
+    "pe": 37.47,
+    "eps_growth": 0.033,
+    "rev_growth": 0.046,
+    "fcf_yield": 0.0441,
+    "roe": 2.3174,
+    "debt_equity": 12.0563,
+    "market_cap": 76558794752,
+    "name": "Colgate-Palmolive Company",
+    "sector": "Consumer Defensive"
   },
   "CMCSA": {
     "pe": 8.66,
@@ -1297,6 +1286,39 @@
     "name": "Comcast Corporation",
     "sector": "Communication Services"
   },
+  "FIX": {
+    "pe": 25.73,
+    "eps_growth": 0.686,
+    "rev_growth": 0.537,
+    "fcf_yield": 0.0511,
+    "roe": 0.5861,
+    "debt_equity": 0.1123,
+    "market_cap": 41679757312,
+    "name": "Comfort Systems USA, Inc.",
+    "sector": "Industrials"
+  },
+  "COP": {
+    "pe": 14.05,
+    "eps_growth": 1.419,
+    "rev_growth": 0.293,
+    "fcf_yield": 0.0712,
+    "roe": 0.1766,
+    "debt_equity": 0.3525,
+    "market_cap": 161081344000,
+    "name": "ConocoPhillips",
+    "sector": "Energy"
+  },
+  "ED": {
+    "pe": 18.77,
+    "eps_growth": 0.084,
+    "rev_growth": 0.085,
+    "fcf_yield": -0.0307,
+    "roe": 0.091,
+    "debt_equity": 1.0644,
+    "market_cap": 43833118720,
+    "name": "Consolidated Edison, Inc.",
+    "sector": "Utilities"
+  },
   "STZ": {
     "pe": 12.02,
     "eps_growth": 0.253,
@@ -1304,20 +1326,9 @@
     "fcf_yield": 0.0494,
     "roe": 0.2401,
     "debt_equity": 1.1618,
-    "market_cap": 22654046208,
+    "market_cap": 22657431552,
     "name": "Constellation Brands, Inc.",
     "sector": "Consumer Defensive"
-  },
-  "COP": {
-    "pe": 14.06,
-    "eps_growth": 1.419,
-    "rev_growth": 0.293,
-    "fcf_yield": 0.0711,
-    "roe": 0.1766,
-    "debt_equity": 0.3525,
-    "market_cap": 161223213056,
-    "name": "ConocoPhillips",
-    "sector": "Energy"
   },
   "CEG": {
     "pe": 22.56,
@@ -1330,27 +1341,16 @@
     "name": "Constellation Energy Corporatio",
     "sector": "Utilities"
   },
-  "ED": {
-    "pe": 18.77,
-    "eps_growth": 0.084,
-    "rev_growth": 0.085,
-    "fcf_yield": -0.0307,
-    "roe": 0.091,
-    "debt_equity": 1.0644,
-    "market_cap": 43814559744,
-    "name": "Consolidated Edison, Inc.",
-    "sector": "Utilities"
-  },
-  "COO": {
-    "pe": 18.87,
-    "eps_growth": 0.394,
-    "rev_growth": 0.009,
-    "fcf_yield": 0.0218,
-    "roe": 0.0722,
-    "debt_equity": 0.3703,
-    "market_cap": 11059616768,
-    "name": "The Cooper Companies, Inc.",
-    "sector": "Healthcare"
+  "GLW": {
+    "pe": 43.36,
+    "eps_growth": 0.56,
+    "rev_growth": 0.184,
+    "fcf_yield": 0.0094,
+    "roe": 0.1787,
+    "debt_equity": 0.6419,
+    "market_cap": 92264669184,
+    "name": "Corning Incorporated",
+    "sector": "Technology"
   },
   "CPRT": {
     "pe": 22.91,
@@ -1363,25 +1363,25 @@
     "name": "Copart, Inc.",
     "sector": "Industrials"
   },
-  "GLW": {
-    "pe": 43.39,
-    "eps_growth": 0.56,
-    "rev_growth": 0.184,
-    "fcf_yield": 0.0094,
-    "roe": 0.1787,
-    "debt_equity": 0.6419,
-    "market_cap": 92316352512,
-    "name": "Corning Incorporated",
-    "sector": "Technology"
+  "COO": {
+    "pe": 18.87,
+    "eps_growth": 0.394,
+    "rev_growth": 0.009,
+    "fcf_yield": 0.0218,
+    "roe": 0.0722,
+    "debt_equity": 0.3703,
+    "market_cap": 11059616768,
+    "name": "The Cooper Companies, Inc.",
+    "sector": "Healthcare"
   },
   "CPAY": {
-    "pe": 25.9,
+    "pe": 25.89,
     "eps_growth": 0.448,
     "rev_growth": 0.179,
     "fcf_yield": 0.0662,
     "roe": 0.3221,
     "debt_equity": 3.106,
-    "market_cap": 30142244864,
+    "market_cap": 30121136128,
     "name": "Corpay, Inc.",
     "sector": "Technology"
   },
@@ -1396,6 +1396,17 @@
     "name": "CoStar Group, Inc.",
     "sector": "Real Estate"
   },
+  "CRH": {
+    "pe": 16.67,
+    "eps_growth": -0.158,
+    "rev_growth": 0.03,
+    "fcf_yield": 0.0387,
+    "roe": 0.1391,
+    "debt_equity": 0.8167,
+    "market_cap": 58872918016,
+    "name": "CRH PLC",
+    "sector": "Basic Materials"
+  },
   "COST": {
     "pe": 47.98,
     "eps_growth": 0.258,
@@ -1407,16 +1418,16 @@
     "name": "Costco Wholesale Corporation",
     "sector": "Consumer Defensive"
   },
-  "CRH": {
-    "pe": 16.65,
-    "eps_growth": -0.158,
-    "rev_growth": 0.03,
-    "fcf_yield": 0.0387,
-    "roe": 0.1391,
-    "debt_equity": 0.8167,
-    "market_cap": 58823028736,
-    "name": "CRH PLC",
-    "sector": "Basic Materials"
+  "CCI": {
+    "pe": 36.9,
+    "eps_growth": -0.105,
+    "rev_growth": -0.072,
+    "fcf_yield": 0.0251,
+    "roe": null,
+    "debt_equity": null,
+    "market_cap": 39097466880,
+    "name": "Crown Castle Inc.",
+    "sector": "Real Estate"
   },
   "CRWD": {
     "pe": null,
@@ -1440,48 +1451,37 @@
     "name": "CSX Corporation",
     "sector": "Industrials"
   },
-  "CCI": {
-    "pe": 36.78,
-    "eps_growth": -0.105,
-    "rev_growth": -0.072,
-    "fcf_yield": 0.0252,
-    "roe": null,
-    "debt_equity": null,
-    "market_cap": 38961311744,
-    "name": "Crown Castle Inc.",
-    "sector": "Real Estate"
-  },
-  "CVS": {
-    "pe": 9.32,
-    "eps_growth": null,
-    "rev_growth": 0.054,
-    "fcf_yield": 0.1152,
-    "roe": 0.1436,
-    "debt_equity": 0.9332,
-    "market_cap": 102652215296,
-    "name": "CVS Health Corporation",
-    "sector": "Healthcare"
-  },
   "CMI": {
-    "pe": 19.06,
+    "pe": 19.05,
     "eps_growth": 1.137,
     "rev_growth": 0.135,
-    "fcf_yield": 0.0374,
+    "fcf_yield": 0.0375,
     "roe": 0.2505,
     "debt_equity": 0.566,
-    "market_cap": 62589136896,
+    "market_cap": 62543237120,
     "name": "Cummins Inc.",
     "sector": "Industrials"
   },
   "DHR": {
-    "pe": 39.5,
+    "pe": 39.52,
     "eps_growth": 0.378,
     "rev_growth": 0.083,
     "fcf_yield": 0.0282,
     "roe": 0.0819,
     "debt_equity": 0.518,
-    "market_cap": 168414724096,
+    "market_cap": 168488599552,
     "name": "Danaher Corporation",
+    "sector": "Healthcare"
+  },
+  "CVS": {
+    "pe": 9.34,
+    "eps_growth": null,
+    "rev_growth": 0.054,
+    "fcf_yield": 0.1149,
+    "roe": 0.1436,
+    "debt_equity": 0.9332,
+    "market_cap": 102908108800,
+    "name": "CVS Health Corporation",
     "sector": "Healthcare"
   },
   "DRI": {
@@ -1491,18 +1491,18 @@
     "fcf_yield": 0.0439,
     "roe": 0.5904,
     "debt_equity": 4.3147,
-    "market_cap": 27704815616,
+    "market_cap": 27704250368,
     "name": "Darden Restaurants, Inc.",
     "sector": "Consumer Cyclical"
   },
   "DVA": {
-    "pe": 12.54,
+    "pe": 12.5,
     "eps_growth": 0.667,
     "rev_growth": 0.046,
-    "fcf_yield": 0.0868,
+    "fcf_yield": 0.0871,
     "roe": 0.9679,
     "debt_equity": 11.8957,
-    "market_cap": 10422530048,
+    "market_cap": 10389192704,
     "name": "DaVita Inc.",
     "sector": "Healthcare"
   },
@@ -1518,57 +1518,57 @@
     "sector": "Technology"
   },
   "DECK": {
-    "pe": 9.95,
+    "pe": 9.94,
     "eps_growth": 0.27,
     "rev_growth": 0.035,
     "fcf_yield": 0.08,
     "roe": 0.4427,
     "debt_equity": 0.2324,
-    "market_cap": 10195201024,
+    "market_cap": 10193866752,
     "name": "Deckers Outdoor Corporation",
     "sector": "Consumer Cyclical"
   },
   "DE": {
-    "pe": 35.21,
+    "pe": 35.19,
     "eps_growth": -0.009,
     "rev_growth": -0.023,
     "fcf_yield": 0.0128,
     "roe": 0.1789,
     "debt_equity": 2.2016,
-    "market_cap": 172989284352,
+    "market_cap": 172888178688,
     "name": "Deere & Company",
     "sector": "Industrials"
   },
   "DELL": {
-    "pe": 15.36,
+    "pe": 15.39,
     "eps_growth": 2.868,
     "rev_growth": 1.034,
     "fcf_yield": 0.0223,
     "roe": null,
     "debt_equity": null,
-    "market_cap": 230052200448,
+    "market_cap": 230526074880,
     "name": "Dell Technologies Inc.",
     "sector": "Technology"
   },
   "DAL": {
-    "pe": 16.84,
+    "pe": 16.82,
     "eps_growth": -0.47,
     "rev_growth": 0.211,
-    "fcf_yield": 0.0449,
+    "fcf_yield": 0.045,
     "roe": 0.1591,
     "debt_equity": 0.8855,
-    "market_cap": 55508070400,
+    "market_cap": 55429120000,
     "name": "Delta Air Lines, Inc.",
     "sector": "Industrials"
   },
   "DVN": {
-    "pe": 10.01,
+    "pe": 9.97,
     "eps_growth": -0.193,
     "rev_growth": 0.74,
-    "fcf_yield": 0.0267,
+    "fcf_yield": 0.0268,
     "roe": 0.1255,
     "debt_equity": 0.2666,
-    "market_cap": 49839706112,
+    "market_cap": 49680146432,
     "name": "Devon Energy Corporation",
     "sector": "Energy"
   },
@@ -1583,17 +1583,6 @@
     "name": "DexCom, Inc.",
     "sector": "Healthcare"
   },
-  "DG": {
-    "pe": 17.69,
-    "eps_growth": 0.164,
-    "rev_growth": 0.045,
-    "fcf_yield": 0.0458,
-    "roe": 0.2011,
-    "debt_equity": 1.7039,
-    "market_cap": 30554777600,
-    "name": "Dollar General Corporation",
-    "sector": "Consumer Defensive"
-  },
   "FANG": {
     "pe": 23.55,
     "eps_growth": 0.621,
@@ -1605,30 +1594,19 @@
     "name": "Diamondback Energy, Inc.",
     "sector": "Energy"
   },
-  "D": {
-    "pe": 22.12,
-    "eps_growth": 0.12,
-    "rev_growth": 0.241,
-    "fcf_yield": -0.1326,
-    "roe": 0.0882,
-    "debt_equity": 1.6156,
-    "market_cap": 58944118784,
-    "name": "Dominion Energy, Inc.",
-    "sector": "Utilities"
-  },
   "DLR": {
-    "pe": 73.83,
+    "pe": 73.69,
     "eps_growth": 2.205,
     "rev_growth": 0.207,
-    "fcf_yield": 0.0583,
+    "fcf_yield": 0.0585,
     "roe": 0.0334,
     "debt_equity": 0.6908,
-    "market_cap": 67367628800,
+    "market_cap": 67238653952,
     "name": "Digital Realty Trust, Inc.",
     "sector": "Real Estate"
   },
   "DLTR": {
-    "pe": 17.83,
+    "pe": 17.92,
     "eps_growth": 0.033,
     "rev_growth": 0.069,
     "fcf_yield": 0.0422,
@@ -1638,16 +1616,27 @@
     "name": "Dollar Tree, Inc.",
     "sector": "Consumer Defensive"
   },
-  "DPZ": {
-    "pe": 20.86,
-    "eps_growth": 0.127,
-    "rev_growth": 0.034,
-    "fcf_yield": 0.0454,
-    "roe": null,
-    "debt_equity": null,
-    "market_cap": 12454774784,
-    "name": "Domino's Pizza Inc",
-    "sector": "Consumer Cyclical"
+  "DG": {
+    "pe": 17.64,
+    "eps_growth": 0.164,
+    "rev_growth": 0.045,
+    "fcf_yield": 0.0459,
+    "roe": 0.2011,
+    "debt_equity": 1.7039,
+    "market_cap": 30467420160,
+    "name": "Dollar General Corporation",
+    "sector": "Consumer Defensive"
+  },
+  "DOW": {
+    "pe": null,
+    "eps_growth": null,
+    "rev_growth": 0.13,
+    "fcf_yield": 0.0476,
+    "roe": -0.0324,
+    "debt_equity": 1.0757,
+    "market_cap": 18864361472,
+    "name": "Dow Inc.",
+    "sector": "Basic Materials"
   },
   "DASH": {
     "pe": 73.59,
@@ -1660,38 +1649,49 @@
     "name": "DoorDash, Inc.",
     "sector": "Consumer Cyclical"
   },
+  "DPZ": {
+    "pe": 20.86,
+    "eps_growth": 0.127,
+    "rev_growth": 0.034,
+    "fcf_yield": 0.0454,
+    "roe": null,
+    "debt_equity": null,
+    "market_cap": 12454774784,
+    "name": "Domino's Pizza Inc",
+    "sector": "Consumer Cyclical"
+  },
+  "D": {
+    "pe": 22.11,
+    "eps_growth": 0.12,
+    "rev_growth": 0.241,
+    "fcf_yield": -0.1326,
+    "roe": 0.0882,
+    "debt_equity": 1.6156,
+    "market_cap": 58913337344,
+    "name": "Dominion Energy, Inc.",
+    "sector": "Utilities"
+  },
   "DOV": {
-    "pe": 22.9,
+    "pe": 22.89,
     "eps_growth": 0.129,
     "rev_growth": 0.075,
     "fcf_yield": 0.0331,
     "roe": 0.152,
     "debt_equity": 0.4275,
-    "market_cap": 26102093824,
+    "market_cap": 26094778368,
     "name": "Dover Corporation",
     "sector": "Industrials"
   },
   "DHI": {
-    "pe": 13.04,
+    "pe": 13.01,
     "eps_growth": -0.125,
     "rev_growth": -0.032,
-    "fcf_yield": 0.0664,
+    "fcf_yield": 0.0665,
     "roe": 0.1212,
     "debt_equity": 0.2606,
-    "market_cap": 35248398336,
+    "market_cap": 35148156928,
     "name": "D.R. Horton, Inc.",
     "sector": "Consumer Cyclical"
-  },
-  "DOW": {
-    "pe": null,
-    "eps_growth": null,
-    "rev_growth": 0.13,
-    "fcf_yield": 0.0475,
-    "roe": -0.0324,
-    "debt_equity": 1.0757,
-    "market_cap": 18911414272,
-    "name": "Dow Inc.",
-    "sector": "Basic Materials"
   },
   "DTE": {
     "pe": 20.88,
@@ -1700,45 +1700,45 @@
     "fcf_yield": -0.0942,
     "roe": 0.1102,
     "debt_equity": 2.2715,
-    "market_cap": 28685912064,
+    "market_cap": 28682790912,
     "name": "DTE Energy Company",
     "sector": "Utilities"
   },
-  "DUK": {
-    "pe": 18.89,
-    "eps_growth": 0.1,
-    "rev_growth": 0.066,
-    "fcf_yield": -0.0599,
-    "roe": 0.101,
-    "debt_equity": 1.6298,
-    "market_cap": 100582367232,
-    "name": "Duke Energy Corporation (Holdin",
-    "sector": "Utilities"
-  },
   "DD": {
-    "pe": 52.31,
+    "pe": 52.19,
     "eps_growth": null,
     "rev_growth": 0.041,
-    "fcf_yield": 0.2354,
+    "fcf_yield": 0.2359,
     "roe": 0.0218,
     "debt_equity": 0.2323,
-    "market_cap": 20173408256,
+    "market_cap": 20127684608,
     "name": "DuPont de Nemours, Inc.",
     "sector": "Basic Materials"
   },
+  "DUK": {
+    "pe": 18.91,
+    "eps_growth": 0.1,
+    "rev_growth": 0.066,
+    "fcf_yield": -0.0598,
+    "roe": 0.101,
+    "debt_equity": 1.6298,
+    "market_cap": 100691525632,
+    "name": "Duke Energy Corporation (Holdin",
+    "sector": "Utilities"
+  },
   "ETN": {
-    "pe": 33.53,
+    "pe": 33.49,
     "eps_growth": 0.07,
     "rev_growth": 0.28,
     "fcf_yield": 0.0233,
     "roe": 0.1955,
     "debt_equity": 0.9952,
-    "market_cap": 130384478208,
+    "market_cap": 130256281600,
     "name": "Eaton Corporation, PLC",
     "sector": "Industrials"
   },
   "EBAY": {
-    "pe": 20.92,
+    "pe": 21.52,
     "eps_growth": -0.181,
     "rev_growth": 0.137,
     "fcf_yield": 0.0394,
@@ -1747,17 +1747,6 @@
     "market_cap": 43259060224,
     "name": "eBay Inc.",
     "sector": "Consumer Cyclical"
-  },
-  "ECL": {
-    "pe": 41.76,
-    "eps_growth": -0.049,
-    "rev_growth": 0.127,
-    "fcf_yield": 0.0167,
-    "roe": 0.2077,
-    "debt_equity": 1.3333,
-    "market_cap": 86089588736,
-    "name": "Ecolab Inc.",
-    "sector": "Basic Materials"
   },
   "ECHO": {
     "pe": 3.73,
@@ -1770,91 +1759,102 @@
     "name": "EchoStar Corporation",
     "sector": "Communication Services"
   },
-  "EW": {
-    "pe": 61.64,
-    "eps_growth": 0.067,
-    "rev_growth": 0.105,
-    "fcf_yield": 0.0188,
-    "roe": 0.0933,
-    "debt_equity": 0.0643,
-    "market_cap": 60961497088,
-    "name": "Edwards Lifesciences Corporatio",
-    "sector": "Healthcare"
+  "ECL": {
+    "pe": 41.74,
+    "eps_growth": -0.049,
+    "rev_growth": 0.127,
+    "fcf_yield": 0.0167,
+    "roe": 0.2077,
+    "debt_equity": 1.3333,
+    "market_cap": 86053126144,
+    "name": "Ecolab Inc.",
+    "sector": "Basic Materials"
   },
   "EIX": {
-    "pe": 6.9,
+    "pe": 6.91,
     "eps_growth": -0.134,
     "rev_growth": -0.15,
     "fcf_yield": -0.0071,
     "roe": 0.1876,
     "debt_equity": 2.1957,
-    "market_cap": 24938059776,
+    "market_cap": 24949602304,
     "name": "Edison International",
     "sector": "Utilities"
   },
   "ELV": {
-    "pe": 16.47,
+    "pe": 16.46,
     "eps_growth": 0.179,
     "rev_growth": 0.014,
-    "fcf_yield": 0.0953,
+    "fcf_yield": 0.0954,
     "roe": 0.1148,
     "debt_equity": 0.6866,
-    "market_cap": 83792953344,
+    "market_cap": 83728138240,
     "name": "Elevance Health, Inc.",
     "sector": "Healthcare"
   },
+  "EW": {
+    "pe": 61.7,
+    "eps_growth": 0.067,
+    "rev_growth": 0.105,
+    "fcf_yield": 0.0188,
+    "roe": 0.0933,
+    "debt_equity": 0.0643,
+    "market_cap": 61019000832,
+    "name": "Edwards Lifesciences Corporatio",
+    "sector": "Healthcare"
+  },
   "EMR": {
-    "pe": 34.52,
+    "pe": 34.46,
     "eps_growth": 0.238,
     "rev_growth": 0.071,
     "fcf_yield": 0.0411,
     "roe": 0.1312,
     "debt_equity": 0.62,
-    "market_cap": 90407165952,
+    "market_cap": 90256179200,
     "name": "Emerson Electric Company",
     "sector": "Industrials"
   },
-  "EME": {
-    "pe": 19.85,
-    "eps_growth": 0.376,
-    "rev_growth": 0.288,
-    "fcf_yield": 0.0424,
-    "roe": 0.4055,
-    "debt_equity": 0.1325,
-    "market_cap": 30315753472,
-    "name": "EMCOR Group, Inc.",
-    "sector": "Industrials"
-  },
   "ETR": {
-    "pe": 24.37,
+    "pe": 24.42,
     "eps_growth": 0.294,
     "rev_growth": 0.145,
-    "fcf_yield": -0.1002,
+    "fcf_yield": -0.1,
     "roe": 0.1102,
     "debt_equity": 1.731,
-    "market_cap": 50893369344,
+    "market_cap": 50998493184,
     "name": "Entergy Corporation",
     "sector": "Utilities"
   },
+  "EME": {
+    "pe": 19.78,
+    "eps_growth": 0.376,
+    "rev_growth": 0.288,
+    "fcf_yield": 0.0425,
+    "roe": 0.4055,
+    "debt_equity": 0.1325,
+    "market_cap": 30213523456,
+    "name": "EMCOR Group, Inc.",
+    "sector": "Industrials"
+  },
   "EOG": {
-    "pe": 9.39,
+    "pe": 9.36,
     "eps_growth": 0.974,
     "rev_growth": 0.427,
-    "fcf_yield": 0.0723,
+    "fcf_yield": 0.0726,
     "roe": 0.2583,
     "debt_equity": 0.2496,
-    "market_cap": 76875661312,
+    "market_cap": 76590489600,
     "name": "EOG Resources, Inc.",
     "sector": "Energy"
   },
   "EQT": {
-    "pe": 11.56,
+    "pe": 11.55,
     "eps_growth": -0.17,
     "rev_growth": -0.081,
     "fcf_yield": 0.0784,
     "roe": 0.1049,
     "debt_equity": 0.1913,
-    "market_cap": 30508234752,
+    "market_cap": 30495535104,
     "name": "EQT Corporation",
     "sector": "Energy"
   },
@@ -1870,13 +1870,13 @@
     "sector": "Real Estate"
   },
   "EFX": {
-    "pe": 28.02,
+    "pe": 28.06,
     "eps_growth": 0.388,
     "rev_growth": 0.096,
-    "fcf_yield": 0.0467,
+    "fcf_yield": 0.0466,
     "roe": 0.1544,
     "debt_equity": 1.1284,
-    "market_cap": 20232269824,
+    "market_cap": 20262694912,
     "name": "Equifax, Inc.",
     "sector": "Industrials"
   },
@@ -1892,35 +1892,24 @@
     "sector": "Financial Services"
   },
   "ESS": {
-    "pe": 52.31,
+    "pe": 52.34,
     "eps_growth": -0.405,
     "rev_growth": 0.022,
     "fcf_yield": 0.0564,
     "roe": 0.0651,
     "debt_equity": 1.21,
-    "market_cap": 19455791104,
+    "market_cap": 19465453568,
     "name": "Essex Property Trust, Inc.",
     "sector": "Real Estate"
   },
-  "EG": {
-    "pe": 8.39,
-    "eps_growth": 0.005,
-    "rev_growth": -0.144,
-    "fcf_yield": 0.1088,
-    "roe": 0.1277,
-    "debt_equity": 0.2519,
-    "market_cap": 14903693312,
-    "name": "Everest Group, Ltd.",
-    "sector": "Financial Services"
-  },
   "EL": {
-    "pe": 104.37,
+    "pe": 104.07,
     "eps_growth": 3.923,
     "rev_growth": 0.067,
-    "fcf_yield": 0.0565,
+    "fcf_yield": 0.0567,
     "roe": 0.0928,
     "debt_equity": 2.2784,
-    "market_cap": 37816430592,
+    "market_cap": 37707730944,
     "name": "Estee Lauder Companies, Inc. (T",
     "sector": "Consumer Defensive"
   },
@@ -1936,26 +1925,37 @@
     "sector": "Utilities"
   },
   "P": {
-    "pe": 164.58,
+    "pe": 163.59,
     "eps_growth": 0.813,
     "rev_growth": 0.514,
     "fcf_yield": 0.0001,
     "roe": 0.1929,
     "debt_equity": 0.1494,
-    "market_cap": 47361429504,
+    "market_cap": 47077007360,
     "name": "Everpure, Inc.",
     "sector": "Technology"
   },
   "ES": {
-    "pe": 18.33,
+    "pe": 18.55,
     "eps_growth": -0.071,
     "rev_growth": -0.075,
-    "fcf_yield": -0.0302,
+    "fcf_yield": -0.0301,
     "roe": 0.0876,
     "debt_equity": 1.7604,
-    "market_cap": 26442565632,
+    "market_cap": 26484000768,
     "name": "Eversource Energy (D/B/A)",
     "sector": "Utilities"
+  },
+  "EG": {
+    "pe": 8.41,
+    "eps_growth": 0.005,
+    "rev_growth": -0.144,
+    "fcf_yield": 0.1086,
+    "roe": 0.1277,
+    "debt_equity": 0.2519,
+    "market_cap": 14937587712,
+    "name": "Everest Group, Ltd.",
+    "sector": "Financial Services"
   },
   "EXC": {
     "pe": 17.21,
@@ -1968,17 +1968,6 @@
     "name": "Exelon Corporation",
     "sector": "Utilities"
   },
-  "EXE": {
-    "pe": 7.28,
-    "eps_growth": -0.018,
-    "rev_growth": 0.116,
-    "fcf_yield": 0.0687,
-    "roe": 0.1462,
-    "debt_equity": 0.2395,
-    "market_cap": 19894665216,
-    "name": "Expand Energy Corporation",
-    "sector": "Energy"
-  },
   "EXPE": {
     "pe": 13.83,
     "eps_growth": 0.149,
@@ -1990,37 +1979,15 @@
     "name": "Expedia Group, Inc.",
     "sector": "Consumer Cyclical"
   },
-  "EXPD": {
-    "pe": 25.62,
-    "eps_growth": 0.616,
-    "rev_growth": 0.419,
-    "fcf_yield": 0.0301,
-    "roe": 0.4508,
-    "debt_equity": 0.2457,
-    "market_cap": 26200428544,
-    "name": "Expeditors International of Was",
-    "sector": "Industrials"
-  },
-  "EXR": {
-    "pe": 32.14,
-    "eps_growth": 0.503,
-    "rev_growth": 0.011,
-    "fcf_yield": 0.046,
-    "roe": 0.077,
-    "debt_equity": 1.0298,
-    "market_cap": 34703749120,
-    "name": "Extra Space Storage Inc",
-    "sector": "Real Estate"
-  },
-  "XOM": {
-    "pe": 16.18,
-    "eps_growth": 1.114,
-    "rev_growth": 0.326,
-    "fcf_yield": 0.0434,
-    "roe": 0.1553,
-    "debt_equity": 0.1257,
-    "market_cap": 652838764544,
-    "name": "ExxonMobil Holdings Corporation",
+  "EXE": {
+    "pe": 7.28,
+    "eps_growth": -0.018,
+    "rev_growth": 0.116,
+    "fcf_yield": 0.0687,
+    "roe": 0.1462,
+    "debt_equity": 0.2395,
+    "market_cap": 19894665216,
+    "name": "Expand Energy Corporation",
     "sector": "Energy"
   },
   "FFIV": {
@@ -2034,16 +2001,71 @@
     "name": "F5, Inc.",
     "sector": "Technology"
   },
+  "EXR": {
+    "pe": 32.15,
+    "eps_growth": 0.503,
+    "rev_growth": 0.011,
+    "fcf_yield": 0.046,
+    "roe": 0.077,
+    "debt_equity": 1.0298,
+    "market_cap": 34714656768,
+    "name": "Extra Space Storage Inc",
+    "sector": "Real Estate"
+  },
+  "EXPD": {
+    "pe": 25.62,
+    "eps_growth": 0.616,
+    "rev_growth": 0.419,
+    "fcf_yield": 0.0301,
+    "roe": 0.4508,
+    "debt_equity": 0.2457,
+    "market_cap": 26197846016,
+    "name": "Expeditors International of Was",
+    "sector": "Industrials"
+  },
+  "FDS": {
+    "pe": 19.8,
+    "eps_growth": 0.172,
+    "rev_growth": 0.059,
+    "fcf_yield": 0.0619,
+    "roe": 0.2594,
+    "debt_equity": 0.7413,
+    "market_cap": 10944766976,
+    "name": "FactSet Research Systems Inc.",
+    "sector": "Financial Services"
+  },
+  "XOM": {
+    "pe": 16.19,
+    "eps_growth": 1.114,
+    "rev_growth": 0.326,
+    "fcf_yield": 0.0433,
+    "roe": 0.1553,
+    "debt_equity": 0.1257,
+    "market_cap": 653328318464,
+    "name": "ExxonMobil Holdings Corporation",
+    "sector": "Energy"
+  },
   "FICO": {
-    "pe": 17.16,
+    "pe": 17.13,
     "eps_growth": 0.265,
     "rev_growth": 0.274,
     "fcf_yield": 0.0621,
     "roe": null,
     "debt_equity": null,
-    "market_cap": 13598056448,
+    "market_cap": 13580523520,
     "name": "Fair Isaac Corporation",
     "sector": "Technology"
+  },
+  "FDX": {
+    "pe": 16.79,
+    "eps_growth": -0.689,
+    "rev_growth": 0.119,
+    "fcf_yield": 0.0775,
+    "roe": 0.1485,
+    "debt_equity": 0.9873,
+    "market_cap": 72953102336,
+    "name": "FedEx Corporation",
+    "sector": "Industrials"
   },
   "FAST": {
     "pe": 42.63,
@@ -2056,82 +2078,71 @@
     "name": "Fastenal Company",
     "sector": "Industrials"
   },
-  "FDS": {
-    "pe": 19.73,
-    "eps_growth": 0.172,
-    "rev_growth": 0.059,
-    "fcf_yield": 0.0621,
-    "roe": 0.2594,
-    "debt_equity": 0.7413,
-    "market_cap": 10907396096,
-    "name": "FactSet Research Systems Inc.",
-    "sector": "Financial Services"
-  },
   "FRT": {
-    "pe": 22.09,
+    "pe": 22.08,
     "eps_growth": 0.069,
     "rev_growth": 0.053,
     "fcf_yield": 0.0456,
     "roe": 0.1294,
     "debt_equity": 1.416,
-    "market_cap": 9559223296,
+    "market_cap": 9554895872,
     "name": "Federal Realty Investment Trust",
     "sector": "Real Estate"
   },
-  "FDX": {
-    "pe": 16.8,
-    "eps_growth": -0.689,
-    "rev_growth": 0.119,
-    "fcf_yield": 0.0775,
-    "roe": 0.1485,
-    "debt_equity": 0.9873,
-    "market_cap": 72992915456,
-    "name": "FedEx Corporation",
-    "sector": "Industrials"
-  },
   "FDXF": {
-    "pe": 36.54,
+    "pe": 36.58,
     "eps_growth": -0.497,
     "rev_growth": 0.081,
     "fcf_yield": -0.0274,
     "roe": 0.6909,
     "debt_equity": null,
-    "market_cap": 18687168512,
+    "market_cap": 18651281408,
     "name": "FedEx Freight Holding Company, ",
     "sector": "Industrials"
   },
-  "FERG": {
-    "pe": 22.91,
-    "eps_growth": -0.049,
-    "rev_growth": 0.095,
-    "fcf_yield": null,
-    "roe": null,
-    "debt_equity": 1.2289,
-    "market_cap": 46891044864,
-    "name": "Ferguson Enterprises Inc.",
-    "sector": "Industrials"
-  },
-  "FIS": {
-    "pe": 3.71,
-    "eps_growth": 0.38,
-    "rev_growth": 0.271,
-    "fcf_yield": 0.1793,
-    "roe": 0.2304,
-    "debt_equity": 1.2843,
-    "market_cap": 12920261632,
-    "name": "Fidelity National Information S",
-    "sector": "Technology"
-  },
   "FITB": {
-    "pe": 15.88,
+    "pe": 15.86,
     "eps_growth": -0.011,
     "rev_growth": 0.505,
     "fcf_yield": null,
     "roe": 0.0942,
     "debt_equity": null,
-    "market_cap": 42754732032,
+    "market_cap": 42715336704,
     "name": "Fifth Third Bancorp",
     "sector": "Financial Services"
+  },
+  "FIS": {
+    "pe": 3.71,
+    "eps_growth": 0.38,
+    "rev_growth": 0.271,
+    "fcf_yield": 0.1797,
+    "roe": 0.2304,
+    "debt_equity": 1.2843,
+    "market_cap": 12891911168,
+    "name": "Fidelity National Information S",
+    "sector": "Technology"
+  },
+  "FE": {
+    "pe": 22.13,
+    "eps_growth": 0.263,
+    "rev_growth": 0.099,
+    "fcf_yield": -0.095,
+    "roe": 0.1004,
+    "debt_equity": 2.0727,
+    "market_cap": 26803431424,
+    "name": "FirstEnergy Corp.",
+    "sector": "Utilities"
+  },
+  "FERG": {
+    "pe": 22.88,
+    "eps_growth": -0.049,
+    "rev_growth": 0.095,
+    "fcf_yield": null,
+    "roe": null,
+    "debt_equity": 1.2289,
+    "market_cap": 46841663488,
+    "name": "Ferguson Enterprises Inc.",
+    "sector": "Industrials"
   },
   "FSLR": {
     "pe": 8.66,
@@ -2142,28 +2153,6 @@
     "debt_equity": 0.0299,
     "market_cap": 16098527232,
     "name": "First Solar, Inc.",
-    "sector": "Technology"
-  },
-  "FE": {
-    "pe": 22.01,
-    "eps_growth": 0.263,
-    "rev_growth": 0.099,
-    "fcf_yield": -0.0951,
-    "roe": 0.1004,
-    "debt_equity": 2.0727,
-    "market_cap": 26791727104,
-    "name": "FirstEnergy Corp.",
-    "sector": "Utilities"
-  },
-  "FLEX": {
-    "pe": 30.69,
-    "eps_growth": 0.346,
-    "rev_growth": 0.248,
-    "fcf_yield": 0.0197,
-    "roe": 0.1913,
-    "debt_equity": 1.0303,
-    "market_cap": 31518699520,
-    "name": "Flex Ltd.",
     "sector": "Technology"
   },
   "FISV": {
@@ -2177,14 +2166,25 @@
     "name": "Fiserv, Inc.",
     "sector": "Unknown"
   },
+  "FLEX": {
+    "pe": 30.69,
+    "eps_growth": 0.346,
+    "rev_growth": 0.248,
+    "fcf_yield": 0.0197,
+    "roe": 0.1913,
+    "debt_equity": 1.0303,
+    "market_cap": 31518699520,
+    "name": "Flex Ltd.",
+    "sector": "Technology"
+  },
   "F": {
     "pe": null,
     "eps_growth": -0.167,
     "rev_growth": -0.02,
-    "fcf_yield": -0.1214,
+    "fcf_yield": -0.1217,
     "roe": -0.1843,
     "debt_equity": 4.476,
-    "market_cap": 51033317376,
+    "market_cap": 50913521664,
     "name": "Ford Motor Company",
     "sector": "Consumer Cyclical"
   },
@@ -2199,17 +2199,6 @@
     "name": "Fortinet, Inc.",
     "sector": "Technology"
   },
-  "FTV": {
-    "pe": 30.85,
-    "eps_growth": 2.475,
-    "rev_growth": 0.078,
-    "fcf_yield": 0.0507,
-    "roe": 0.1055,
-    "debt_equity": 0.6044,
-    "market_cap": 19373676544,
-    "name": "Fortive Corporation",
-    "sector": "Technology"
-  },
   "FOXA": {
     "pe": 15.77,
     "eps_growth": 0.667,
@@ -2220,6 +2209,28 @@
     "market_cap": 42098855936,
     "name": "Fox Corporation",
     "sector": "Communication Services"
+  },
+  "BEN": {
+    "pe": 15.93,
+    "eps_growth": 2.421,
+    "rev_growth": 0.039,
+    "fcf_yield": -0.2278,
+    "roe": 0.1042,
+    "debt_equity": 0.2612,
+    "market_cap": 16087374848,
+    "name": "Franklin Templeton, Inc.",
+    "sector": "Financial Services"
+  },
+  "FTV": {
+    "pe": 30.83,
+    "eps_growth": 2.475,
+    "rev_growth": 0.078,
+    "fcf_yield": 0.0508,
+    "roe": 0.1055,
+    "debt_equity": 0.6044,
+    "market_cap": 19361771520,
+    "name": "Fortive Corporation",
+    "sector": "Technology"
   },
   "FOX": {
     "pe": 14.08,
@@ -2233,69 +2244,36 @@
     "sector": "Communication Services"
   },
   "FCX": {
-    "pe": 21.54,
+    "pe": 21.5,
     "eps_growth": 0.761,
     "rev_growth": 0.082,
     "fcf_yield": 0.0254,
     "roe": 0.1572,
     "debt_equity": 0.3081,
-    "market_cap": 73547653120,
+    "market_cap": 73440026624,
     "name": "Freeport-McMoRan, Inc.",
     "sector": "Basic Materials"
   },
-  "BEN": {
-    "pe": 15.97,
-    "eps_growth": 2.421,
-    "rev_growth": 0.039,
-    "fcf_yield": -0.2273,
-    "roe": 0.1042,
-    "debt_equity": 0.2612,
-    "market_cap": 16123249664,
-    "name": "Franklin Templeton, Inc.",
-    "sector": "Financial Services"
-  },
   "GRMN": {
-    "pe": 27.41,
+    "pe": 27.45,
     "eps_growth": 0.346,
     "rev_growth": 0.122,
     "fcf_yield": 0.0151,
     "roe": 0.2238,
     "debt_equity": 0.0235,
-    "market_cap": 54983675904,
+    "market_cap": 55054970880,
     "name": "Garmin Ltd.",
     "sector": "Technology"
   },
-  "IT": {
-    "pe": 12.49,
-    "eps_growth": null,
-    "rev_growth": -0.013,
-    "fcf_yield": 0.0971,
-    "roe": 3.6576,
-    "debt_equity": null,
-    "market_cap": 10997602304,
-    "name": "Gartner, Inc.",
-    "sector": "Technology"
-  },
   "GE": {
-    "pe": 42.14,
+    "pe": 41.16,
     "eps_growth": 0.089,
     "rev_growth": 0.159,
     "fcf_yield": 0.017,
     "roe": 0.5017,
     "debt_equity": 1.1599,
-    "market_cap": 372296024064,
+    "market_cap": 372130709504,
     "name": "GE Aerospace",
-    "sector": "Industrials"
-  },
-  "GEV": {
-    "pe": 21.41,
-    "eps_growth": 1.933,
-    "rev_growth": 0.268,
-    "fcf_yield": 0.1024,
-    "roe": 0.9304,
-    "debt_equity": 0.2989,
-    "market_cap": 215846797312,
-    "name": "GE Vernova Inc.",
     "sector": "Industrials"
   },
   "GEHC": {
@@ -2309,6 +2287,39 @@
     "name": "GE HealthCare Technologies Inc.",
     "sector": "Healthcare"
   },
+  "IT": {
+    "pe": 12.55,
+    "eps_growth": null,
+    "rev_growth": -0.013,
+    "fcf_yield": 0.0966,
+    "roe": 3.6576,
+    "debt_equity": null,
+    "market_cap": 11055006720,
+    "name": "Gartner, Inc.",
+    "sector": "Technology"
+  },
+  "GEV": {
+    "pe": 21.36,
+    "eps_growth": 1.933,
+    "rev_growth": 0.268,
+    "fcf_yield": 0.1026,
+    "roe": 0.9304,
+    "debt_equity": 0.2989,
+    "market_cap": 215378313216,
+    "name": "GE Vernova Inc.",
+    "sector": "Industrials"
+  },
+  "GNRC": {
+    "pe": 46.25,
+    "eps_growth": 0.634,
+    "rev_growth": 0.162,
+    "fcf_yield": 0.0237,
+    "roe": 0.1064,
+    "debt_equity": 0.4719,
+    "market_cap": 14130810880,
+    "name": "Generac Holdlings Inc.",
+    "sector": "Industrials"
+  },
   "GEN": {
     "pe": 16.66,
     "eps_growth": 1.286,
@@ -2320,38 +2331,27 @@
     "name": "Gen Digital Inc.",
     "sector": "Technology"
   },
-  "GNRC": {
-    "pe": 46.42,
-    "eps_growth": 0.634,
-    "rev_growth": 0.162,
-    "fcf_yield": 0.0236,
-    "roe": 0.1064,
-    "debt_equity": 0.4719,
-    "market_cap": 14184785920,
-    "name": "Generac Holdlings Inc.",
-    "sector": "Industrials"
-  },
   "GD": {
-    "pe": 21.9,
+    "pe": 21.95,
     "eps_growth": 0.157,
     "rev_growth": 0.129,
-    "fcf_yield": 0.0443,
+    "fcf_yield": 0.0442,
     "roe": 0.1801,
     "debt_equity": 0.3309,
-    "market_cap": 102790397952,
+    "market_cap": 103041703936,
     "name": "General Dynamics Corporation",
     "sector": "Industrials"
   },
-  "GIS": {
-    "pe": null,
-    "eps_growth": 1.037,
-    "rev_growth": -0.041,
-    "fcf_yield": 0.0487,
-    "roe": -0.052,
-    "debt_equity": 1.5473,
-    "market_cap": 16578919424,
-    "name": "General Mills, Inc.",
-    "sector": "Consumer Defensive"
+  "GPC": {
+    "pe": 459.65,
+    "eps_growth": null,
+    "rev_growth": 0.042,
+    "fcf_yield": 0.0556,
+    "roe": 0.0066,
+    "debt_equity": 1.4647,
+    "market_cap": 16476209152,
+    "name": "Genuine Parts Company",
+    "sector": "Consumer Cyclical"
   },
   "GM": {
     "pe": 20.06,
@@ -2375,69 +2375,69 @@
     "name": "Gilead Sciences, Inc.",
     "sector": "Healthcare"
   },
-  "GPC": {
-    "pe": 460.65,
-    "eps_growth": null,
-    "rev_growth": 0.042,
-    "fcf_yield": 0.0554,
-    "roe": 0.0066,
-    "debt_equity": 1.4647,
-    "market_cap": 16512053248,
-    "name": "Genuine Parts Company",
-    "sector": "Consumer Cyclical"
+  "GIS": {
+    "pe": null,
+    "eps_growth": 1.037,
+    "rev_growth": -0.041,
+    "fcf_yield": 0.0488,
+    "roe": -0.052,
+    "debt_equity": 1.5473,
+    "market_cap": 16544151552,
+    "name": "General Mills, Inc.",
+    "sector": "Consumer Defensive"
+  },
+  "GPN": {
+    "pe": 161.3,
+    "eps_growth": -0.599,
+    "rev_growth": 0.637,
+    "fcf_yield": 0.3124,
+    "roe": 0.0084,
+    "debt_equity": 0.9888,
+    "market_cap": 23904552960,
+    "name": "Global Payments Inc.",
+    "sector": "Industrials"
   },
   "GL": {
     "pe": 9.56,
     "eps_growth": -0.023,
     "rev_growth": 0.055,
-    "fcf_yield": 0.1384,
+    "fcf_yield": 0.1383,
     "roe": 0.1926,
     "debt_equity": 0.5209,
-    "market_cap": 10770531328,
+    "market_cap": 10778829824,
     "name": "Globe Life Inc.",
     "sector": "Financial Services"
   },
-  "GPN": {
-    "pe": 161.39,
-    "eps_growth": -0.599,
-    "rev_growth": 0.637,
-    "fcf_yield": 0.3122,
-    "roe": 0.0084,
-    "debt_equity": 0.9888,
-    "market_cap": 23917783040,
-    "name": "Global Payments Inc.",
-    "sector": "Industrials"
-  },
   "GDDY": {
-    "pe": 14.5,
+    "pe": 14.46,
     "eps_growth": 0.377,
     "rev_growth": 0.06,
-    "fcf_yield": 0.1011,
+    "fcf_yield": 0.1014,
     "roe": null,
     "debt_equity": null,
-    "market_cap": 11998973952,
+    "market_cap": 11968245760,
     "name": "GoDaddy Inc.",
     "sector": "Technology"
   },
   "GS": {
-    "pe": 11.79,
+    "pe": 11.78,
     "eps_growth": 0.388,
     "rev_growth": 0.233,
     "fcf_yield": null,
     "roe": 0.1771,
     "debt_equity": 7.5601,
-    "market_cap": 236484640768,
+    "market_cap": 236282740736,
     "name": "Goldman Sachs Group, Inc. (The)",
     "sector": "Financial Services"
   },
   "HAL": {
-    "pe": 13.06,
+    "pe": 13.03,
     "eps_growth": null,
     "rev_growth": 0.018,
-    "fcf_yield": 0.0635,
+    "fcf_yield": 0.0637,
     "roe": 0.1878,
     "debt_equity": 0.7345,
-    "market_cap": 25702950912,
+    "market_cap": 25649188864,
     "name": "Halliburton Company",
     "sector": "Energy"
   },
@@ -2448,7 +2448,7 @@
     "fcf_yield": 0.2136,
     "roe": 0.2325,
     "debt_equity": 0.2316,
-    "market_cap": 34565853184,
+    "market_cap": 34571202560,
     "name": "The Hartford Insurance Group, I",
     "sector": "Financial Services"
   },
@@ -2463,60 +2463,38 @@
     "name": "Hasbro, Inc.",
     "sector": "Consumer Cyclical"
   },
+  "DOC": {
+    "pe": 38.16,
+    "eps_growth": null,
+    "rev_growth": 0.163,
+    "fcf_yield": 0.1059,
+    "roe": 0.0442,
+    "debt_equity": 0.895,
+    "market_cap": 15239133184,
+    "name": "Healthpeak Properties, Inc.",
+    "sector": "Real Estate"
+  },
   "HCA": {
-    "pe": 17.11,
+    "pe": 17.1,
     "eps_growth": 0.045,
     "rev_growth": 0.036,
     "fcf_yield": 0.0366,
     "roe": null,
     "debt_equity": null,
-    "market_cap": 107786436608,
+    "market_cap": 107677810688,
     "name": "HCA Healthcare, Inc.",
     "sector": "Healthcare"
   },
-  "DOC": {
-    "pe": 37.96,
-    "eps_growth": null,
-    "rev_growth": 0.163,
-    "fcf_yield": 0.1064,
-    "roe": 0.0442,
-    "debt_equity": 0.895,
-    "market_cap": 15159271424,
-    "name": "Healthpeak Properties, Inc.",
-    "sector": "Real Estate"
-  },
   "HSY": {
-    "pe": 19.74,
+    "pe": 19.77,
     "eps_growth": 1.118,
     "rev_growth": 0.03,
     "fcf_yield": 0.0476,
     "roe": 0.38,
     "debt_equity": 1.1137,
-    "market_cap": 35080122368,
+    "market_cap": 35119312896,
     "name": "The Hershey Company",
     "sector": "Consumer Defensive"
-  },
-  "HPE": {
-    "pe": 16.64,
-    "eps_growth": null,
-    "rev_growth": 0.503,
-    "fcf_yield": 0.0558,
-    "roe": 0.1693,
-    "debt_equity": 0.7444,
-    "market_cap": 67084369920,
-    "name": "Hewlett Packard Enterprise Comp",
-    "sector": "Technology"
-  },
-  "HLT": {
-    "pe": 48.22,
-    "eps_growth": 0.331,
-    "rev_growth": 0.058,
-    "fcf_yield": 0.0185,
-    "roe": null,
-    "debt_equity": null,
-    "market_cap": 79496355840,
-    "name": "Hilton Worldwide Holdings Inc.",
-    "sector": "Consumer Cyclical"
   },
   "HSIC": {
     "pe": 23.71,
@@ -2529,71 +2507,38 @@
     "name": "Henry Schein, Inc.",
     "sector": "Healthcare"
   },
-  "HON": {
-    "pe": 11.3,
-    "eps_growth": -0.636,
-    "rev_growth": 0.013,
-    "fcf_yield": 0.0944,
-    "roe": 0.4439,
-    "debt_equity": 0.761,
-    "market_cap": 74414227456,
-    "name": "Honeywell International Inc.",
-    "sector": "Industrials"
+  "HLT": {
+    "pe": 48.22,
+    "eps_growth": 0.331,
+    "rev_growth": 0.058,
+    "fcf_yield": 0.0185,
+    "roe": null,
+    "debt_equity": null,
+    "market_cap": 79496355840,
+    "name": "Hilton Worldwide Holdings Inc.",
+    "sector": "Consumer Cyclical"
+  },
+  "HPE": {
+    "pe": 16.59,
+    "eps_growth": null,
+    "rev_growth": 0.503,
+    "fcf_yield": 0.0559,
+    "roe": 0.1693,
+    "debt_equity": 0.7444,
+    "market_cap": 66887331840,
+    "name": "Hewlett Packard Enterprise Comp",
+    "sector": "Technology"
   },
   "HD": {
-    "pe": 23.34,
+    "pe": 23.33,
     "eps_growth": 0.028,
     "rev_growth": 0.049,
     "fcf_yield": 0.0349,
     "roe": 0.948,
     "debt_equity": 3.4174,
-    "market_cap": 331875680256,
+    "market_cap": 331686084608,
     "name": "Home Depot, Inc. (The)",
     "sector": "Consumer Cyclical"
-  },
-  "HRL": {
-    "pe": 30.27,
-    "eps_growth": null,
-    "rev_growth": -0.026,
-    "fcf_yield": 0.0612,
-    "roe": 0.0639,
-    "debt_equity": 0.3791,
-    "market_cap": 10327881728,
-    "name": "Hormel Foods Corporation",
-    "sector": "Consumer Defensive"
-  },
-  "HST": {
-    "pe": 17.64,
-    "eps_growth": -0.565,
-    "rev_growth": 0.014,
-    "fcf_yield": 0.0819,
-    "roe": 0.1421,
-    "debt_equity": 0.861,
-    "market_cap": 16662345728,
-    "name": "Host Hotels & Resorts, Inc.",
-    "sector": "Real Estate"
-  },
-  "HPQ": {
-    "pe": 12.35,
-    "eps_growth": 0.005,
-    "rev_growth": 0.093,
-    "fcf_yield": 0.0939,
-    "roe": null,
-    "debt_equity": 19.759,
-    "market_cap": 29329287168,
-    "name": "HP Inc.",
-    "sector": "Technology"
-  },
-  "HUBB": {
-    "pe": 26.16,
-    "eps_growth": 0.036,
-    "rev_growth": 0.246,
-    "fcf_yield": 0.0235,
-    "roe": 0.2343,
-    "debt_equity": 1.2887,
-    "market_cap": 23561785344,
-    "name": "Hubbell Inc",
-    "sector": "Industrials"
   },
   "HONA": {
     "pe": 49.86,
@@ -2606,25 +2551,69 @@
     "name": "Honeywell Aerospace Inc.",
     "sector": "Industrials"
   },
+  "HRL": {
+    "pe": 30.21,
+    "eps_growth": null,
+    "rev_growth": -0.026,
+    "fcf_yield": 0.0614,
+    "roe": 0.0639,
+    "debt_equity": 0.3791,
+    "market_cap": 10308619264,
+    "name": "Hormel Foods Corporation",
+    "sector": "Consumer Defensive"
+  },
   "HWM": {
-    "pe": 49.1,
+    "pe": 48.99,
     "eps_growth": 0.495,
     "rev_growth": 0.294,
     "fcf_yield": 0.013,
     "roe": 0.3765,
     "debt_equity": 0.802,
-    "market_cap": 99383304192,
+    "market_cap": 99351494656,
     "name": "Howmet Aerospace Inc.",
     "sector": "Industrials"
   },
+  "HPQ": {
+    "pe": 12.29,
+    "eps_growth": 0.005,
+    "rev_growth": 0.093,
+    "fcf_yield": 0.0944,
+    "roe": null,
+    "debt_equity": 19.759,
+    "market_cap": 29178697728,
+    "name": "HP Inc.",
+    "sector": "Technology"
+  },
+  "HST": {
+    "pe": 17.64,
+    "eps_growth": -0.565,
+    "rev_growth": 0.014,
+    "fcf_yield": 0.0819,
+    "roe": 0.1421,
+    "debt_equity": 0.861,
+    "market_cap": 16662345728,
+    "name": "Host Hotels & Resorts, Inc.",
+    "sector": "Real Estate"
+  },
+  "HUBB": {
+    "pe": 26.09,
+    "eps_growth": 0.036,
+    "rev_growth": 0.246,
+    "fcf_yield": 0.0235,
+    "roe": 0.2343,
+    "debt_equity": 1.2887,
+    "market_cap": 23502082048,
+    "name": "Hubbell Inc",
+    "sector": "Industrials"
+  },
   "HUM": {
-    "pe": 42.56,
+    "pe": 42.45,
     "eps_growth": -0.179,
     "rev_growth": 0.261,
-    "fcf_yield": 0.0628,
+    "fcf_yield": 0.063,
     "roe": 0.0674,
     "debt_equity": 0.7081,
-    "market_cap": 52397441024,
+    "market_cap": 52258123776,
     "name": "Humana Inc.",
     "sector": "Healthcare"
   },
@@ -2639,6 +2628,39 @@
     "name": "Huntington Bancshares Incorpora",
     "sector": "Financial Services"
   },
+  "HON": {
+    "pe": 11.3,
+    "eps_growth": -0.636,
+    "rev_growth": 0.013,
+    "fcf_yield": 0.0944,
+    "roe": 0.4439,
+    "debt_equity": 0.761,
+    "market_cap": 74414227456,
+    "name": "Honeywell International Inc.",
+    "sector": "Industrials"
+  },
+  "IEX": {
+    "pe": 32.14,
+    "eps_growth": 0.147,
+    "rev_growth": 0.083,
+    "fcf_yield": 0.0344,
+    "roe": 0.1335,
+    "debt_equity": 0.443,
+    "market_cap": 16998447104,
+    "name": "IDEX Corporation",
+    "sector": "Industrials"
+  },
+  "IBM": {
+    "pe": 24.28,
+    "eps_growth": 0.25,
+    "rev_growth": 0.047,
+    "fcf_yield": 0.0459,
+    "roe": 0.3477,
+    "debt_equity": 1.8544,
+    "market_cap": 268915228672,
+    "name": "International Business Machines",
+    "sector": "Technology"
+  },
   "HII": {
     "pe": 17.35,
     "eps_growth": 0.489,
@@ -2646,20 +2668,9 @@
     "fcf_yield": 0.0152,
     "roe": 0.1399,
     "debt_equity": 0.5333,
-    "market_cap": 12697026560,
+    "market_cap": 12695843840,
     "name": "Huntington Ingalls Industries, ",
     "sector": "Industrials"
-  },
-  "IBM": {
-    "pe": 24.27,
-    "eps_growth": 0.25,
-    "rev_growth": 0.047,
-    "fcf_yield": 0.046,
-    "roe": 0.3477,
-    "debt_equity": 1.8544,
-    "market_cap": 268863258624,
-    "name": "International Business Machines",
-    "sector": "Technology"
   },
   "IDXX": {
     "pe": 49.34,
@@ -2673,25 +2684,25 @@
     "sector": "Healthcare"
   },
   "ITW": {
-    "pe": 25.1,
+    "pe": 25.08,
     "eps_growth": 0.068,
     "rev_growth": 0.044,
-    "fcf_yield": 0.0288,
+    "fcf_yield": 0.0289,
     "roe": 1.0165,
     "debt_equity": 2.9828,
-    "market_cap": 79975301120,
+    "market_cap": 79891456000,
     "name": "Illinois Tool Works Inc.",
     "sector": "Industrials"
   },
-  "IEX": {
-    "pe": 32.17,
-    "eps_growth": 0.147,
-    "rev_growth": 0.083,
-    "fcf_yield": 0.0344,
-    "roe": 0.1335,
-    "debt_equity": 0.443,
-    "market_cap": 17010933760,
-    "name": "IDEX Corporation",
+  "IR": {
+    "pe": 24.2,
+    "eps_growth": 1.836,
+    "rev_growth": 0.056,
+    "fcf_yield": 0.031,
+    "roe": 0.1341,
+    "debt_equity": 0.4641,
+    "market_cap": 32799129600,
+    "name": "Ingersoll Rand Inc.",
     "sector": "Industrials"
   },
   "ILMN": {
@@ -2716,17 +2727,6 @@
     "name": "Incyte Corporation",
     "sector": "Healthcare"
   },
-  "IR": {
-    "pe": 24.24,
-    "eps_growth": 1.836,
-    "rev_growth": 0.056,
-    "fcf_yield": 0.031,
-    "roe": 0.1341,
-    "debt_equity": 0.4641,
-    "market_cap": 32858652672,
-    "name": "Ingersoll Rand Inc.",
-    "sector": "Industrials"
-  },
   "PODD": {
     "pe": 23.51,
     "eps_growth": 0.637,
@@ -2737,17 +2737,6 @@
     "market_cap": 9982492672,
     "name": "Insulet Corporation",
     "sector": "Healthcare"
-  },
-  "IBKR": {
-    "pe": 31.15,
-    "eps_growth": 0.169,
-    "rev_growth": 0.135,
-    "fcf_yield": null,
-    "roe": 0.2367,
-    "debt_equity": 1.5431,
-    "market_cap": 141197328384,
-    "name": "Interactive Brokers Group, Inc.",
-    "sector": "Financial Services"
   },
   "INTC": {
     "pe": null,
@@ -2760,25 +2749,36 @@
     "name": "Intel Corporation",
     "sector": "Technology"
   },
+  "IBKR": {
+    "pe": 31.15,
+    "eps_growth": 0.169,
+    "rev_growth": 0.135,
+    "fcf_yield": null,
+    "roe": 0.2367,
+    "debt_equity": 1.5431,
+    "market_cap": 141197328384,
+    "name": "Interactive Brokers Group, Inc.",
+    "sector": "Financial Services"
+  },
   "ICE": {
-    "pe": 24.74,
+    "pe": 24.78,
     "eps_growth": 0.176,
     "rev_growth": 0.147,
-    "fcf_yield": 0.003,
+    "fcf_yield": 0.0029,
     "roe": 0.144,
     "debt_equity": 0.8003,
-    "market_cap": 101474721792,
+    "market_cap": 101645172736,
     "name": "Intercontinental Exchange Inc.",
     "sector": "Financial Services"
   },
   "IFF": {
-    "pe": 225.09,
+    "pe": 225.17,
     "eps_growth": null,
     "rev_growth": 0.039,
-    "fcf_yield": -0.1118,
+    "fcf_yield": -0.1117,
     "roe": -0.0736,
     "debt_equity": 0.5138,
-    "market_cap": 19725826048,
+    "market_cap": 19733338112,
     "name": "International Flavors & Fragran",
     "sector": "Basic Materials"
   },
@@ -2786,10 +2786,10 @@
     "pe": null,
     "eps_growth": null,
     "rev_growth": -0.004,
-    "fcf_yield": 0.1434,
+    "fcf_yield": 0.1437,
     "roe": -0.223,
     "debt_equity": 0.7875,
-    "market_cap": 15975460864,
+    "market_cap": 15941036032,
     "name": "International Paper Company",
     "sector": "Consumer Cyclical"
   },
@@ -2804,6 +2804,17 @@
     "name": "Intuit Inc.",
     "sector": "Technology"
   },
+  "IVZ": {
+    "pe": null,
+    "eps_growth": -0.015,
+    "rev_growth": 0.142,
+    "fcf_yield": 0.1061,
+    "roe": -0.0058,
+    "debt_equity": 0.094,
+    "market_cap": 12438668288,
+    "name": "Invesco Ltd",
+    "sector": "Financial Services"
+  },
   "ISRG": {
     "pe": 53.0,
     "eps_growth": -0.236,
@@ -2815,41 +2826,41 @@
     "name": "Intuitive Surgical, Inc.",
     "sector": "Healthcare"
   },
-  "IVZ": {
-    "pe": null,
-    "eps_growth": -0.015,
-    "rev_growth": 0.142,
-    "fcf_yield": 0.1059,
-    "roe": -0.0058,
-    "debt_equity": 0.094,
-    "market_cap": 12458446848,
-    "name": "Invesco Ltd",
-    "sector": "Financial Services"
-  },
-  "IQV": {
-    "pe": 33.59,
-    "eps_growth": 0.088,
-    "rev_growth": 0.08,
-    "fcf_yield": 0.0465,
-    "roe": 0.2139,
-    "debt_equity": 2.4023,
-    "market_cap": 45496336384,
-    "name": "IQVIA Holdings, Inc.",
-    "sector": "Healthcare"
+  "INVH": {
+    "pe": 24.82,
+    "eps_growth": 0.219,
+    "rev_growth": 0.013,
+    "fcf_yield": 0.071,
+    "roe": 0.074,
+    "debt_equity": 0.9941,
+    "market_cap": 16361552896,
+    "name": "Invitation Homes Inc.",
+    "sector": "Real Estate"
   },
   "IRM": {
-    "pe": 75.88,
+    "pe": 75.53,
     "eps_growth": 0.464,
     "rev_growth": 0.135,
     "fcf_yield": -0.0131,
     "roe": null,
     "debt_equity": null,
-    "market_cap": 34577014784,
+    "market_cap": 34417672192,
     "name": "Iron Mountain Incorporated (Del",
     "sector": "Real Estate"
   },
+  "IQV": {
+    "pe": 33.66,
+    "eps_growth": 0.088,
+    "rev_growth": 0.08,
+    "fcf_yield": 0.0464,
+    "roe": 0.2139,
+    "debt_equity": 2.4023,
+    "market_cap": 45595217920,
+    "name": "IQVIA Holdings, Inc.",
+    "sector": "Healthcare"
+  },
   "JBHT": {
-    "pe": 31.42,
+    "pe": 31.64,
     "eps_growth": 0.034,
     "rev_growth": 0.204,
     "fcf_yield": 0.0403,
@@ -2859,27 +2870,16 @@
     "name": "J.B. Hunt Transport Services, I",
     "sector": "Industrials"
   },
-  "INVH": {
-    "pe": 24.76,
-    "eps_growth": 0.219,
-    "rev_growth": 0.013,
-    "fcf_yield": 0.0712,
-    "roe": 0.074,
-    "debt_equity": 0.9941,
-    "market_cap": 16323959808,
-    "name": "Invitation Homes Inc.",
-    "sector": "Real Estate"
-  },
-  "JBL": {
-    "pe": 24.49,
-    "eps_growth": 1.874,
-    "rev_growth": 0.511,
-    "fcf_yield": 0.0476,
-    "roe": 0.9845,
-    "debt_equity": 3.131,
-    "market_cap": 30890037248,
-    "name": "Jabil Inc.",
-    "sector": "Technology"
+  "J": {
+    "pe": 43.92,
+    "eps_growth": 0.518,
+    "rev_growth": 0.494,
+    "fcf_yield": 0.0438,
+    "roe": 0.0875,
+    "debt_equity": 1.2202,
+    "market_cap": 17118162944,
+    "name": "Jacobs Solutions Inc.",
+    "sector": "Industrials"
   },
   "JKHY": {
     "pe": 21.81,
@@ -2892,27 +2892,38 @@
     "name": "Jack Henry & Associates, Inc.",
     "sector": "Technology"
   },
-  "J": {
-    "pe": 43.98,
-    "eps_growth": 0.518,
-    "rev_growth": 0.494,
-    "fcf_yield": 0.0437,
-    "roe": 0.0875,
-    "debt_equity": 1.2202,
-    "market_cap": 17143103488,
-    "name": "Jacobs Solutions Inc.",
-    "sector": "Industrials"
+  "JBL": {
+    "pe": 24.49,
+    "eps_growth": 1.874,
+    "rev_growth": 0.511,
+    "fcf_yield": 0.0476,
+    "roe": 0.9845,
+    "debt_equity": 3.131,
+    "market_cap": 30889009152,
+    "name": "Jabil Inc.",
+    "sector": "Technology"
   },
   "JNJ": {
-    "pe": 39.09,
+    "pe": 39.11,
     "eps_growth": -0.959,
     "rev_growth": 0.059,
     "fcf_yield": 0.0298,
     "roe": 0.2002,
     "debt_equity": 0.5477,
-    "market_cap": 620123127808,
+    "market_cap": 620508348416,
     "name": "Johnson & Johnson",
     "sector": "Healthcare"
+  },
+  "JCI": {
+    "pe": 30.16,
+    "eps_growth": -0.401,
+    "rev_growth": 0.104,
+    "fcf_yield": 0.0322,
+    "roe": 0.2173,
+    "debt_equity": 0.7807,
+    "market_cap": 85450432512,
+    "name": "Johnson Controls International ",
+    "sector": "Industrials"
   },
   "JPM": {
     "pe": 13.07,
@@ -2921,31 +2932,9 @@
     "fcf_yield": null,
     "roe": 0.1801,
     "debt_equity": null,
-    "market_cap": 827753562112,
+    "market_cap": 827222392832,
     "name": "JP Morgan Chase & Co.",
     "sector": "Financial Services"
-  },
-  "KEY": {
-    "pe": 9.98,
-    "eps_growth": 0.244,
-    "rev_growth": 0.115,
-    "fcf_yield": null,
-    "roe": 0.1117,
-    "debt_equity": null,
-    "market_cap": 19181873152,
-    "name": "KeyCorp",
-    "sector": "Financial Services"
-  },
-  "JCI": {
-    "pe": 30.2,
-    "eps_growth": -0.401,
-    "rev_growth": 0.104,
-    "fcf_yield": 0.0321,
-    "roe": 0.2173,
-    "debt_equity": 0.7807,
-    "market_cap": 85567479808,
-    "name": "Johnson Controls International ",
-    "sector": "Industrials"
   },
   "KDP": {
     "pe": 30.1,
@@ -2959,15 +2948,26 @@
     "sector": "Consumer Defensive"
   },
   "KEYS": {
-    "pe": 34.7,
+    "pe": 34.6,
     "eps_growth": 1.121,
     "rev_growth": 0.405,
     "fcf_yield": 0.0245,
     "roe": 0.2359,
     "debt_equity": 0.3966,
-    "market_cap": 52551929856,
+    "market_cap": 52407975936,
     "name": "Keysight Technologies Inc.",
     "sector": "Technology"
+  },
+  "KEY": {
+    "pe": 9.98,
+    "eps_growth": 0.244,
+    "rev_growth": 0.115,
+    "fcf_yield": null,
+    "roe": 0.1117,
+    "debt_equity": null,
+    "market_cap": 19187152896,
+    "name": "KeyCorp",
+    "sector": "Financial Services"
   },
   "KMB": {
     "pe": 19.72,
@@ -2981,37 +2981,37 @@
     "sector": "Consumer Defensive"
   },
   "KIM": {
-    "pe": 23.39,
+    "pe": 23.4,
     "eps_growth": 1.137,
     "rev_growth": 0.019,
     "fcf_yield": 0.0528,
     "roe": 0.072,
     "debt_equity": 0.8324,
-    "market_cap": 16632151040,
+    "market_cap": 16638795776,
     "name": "Kimco Realty Corporation (HC)",
     "sector": "Real Estate"
   },
-  "KMI": {
-    "pe": 21.03,
-    "eps_growth": 0.216,
-    "rev_growth": 0.093,
-    "fcf_yield": 0.0208,
-    "roe": 0.1143,
-    "debt_equity": 1.0174,
-    "market_cap": 75890909184,
-    "name": "Kinder Morgan, Inc.",
-    "sector": "Energy"
-  },
   "KKR": {
-    "pe": 26.78,
+    "pe": 26.76,
     "eps_growth": 0.322,
     "rev_growth": -0.283,
     "fcf_yield": null,
     "roe": 0.0632,
     "debt_equity": 0.7052,
-    "market_cap": 86539583488,
+    "market_cap": 86466134016,
     "name": "KKR & Co. Inc.",
     "sector": "Financial Services"
+  },
+  "KMI": {
+    "pe": 21.02,
+    "eps_growth": 0.216,
+    "rev_growth": 0.093,
+    "fcf_yield": 0.0208,
+    "roe": 0.1143,
+    "debt_equity": 1.0174,
+    "market_cap": 75875983360,
+    "name": "Kinder Morgan, Inc.",
+    "sector": "Energy"
   },
   "KLAC": {
     "pe": 34.82,
@@ -3025,48 +3025,48 @@
     "sector": "Technology"
   },
   "KR": {
-    "pe": 14.05,
+    "pe": 14.03,
     "eps_growth": null,
     "rev_growth": 0.03,
-    "fcf_yield": 0.0583,
+    "fcf_yield": 0.0584,
     "roe": 0.4889,
     "debt_equity": 4.497,
-    "market_cap": 40371351552,
+    "market_cap": 40318889984,
     "name": "Kroger Company (The)",
     "sector": "Consumer Defensive"
   },
-  "LH": {
-    "pe": 31.28,
-    "eps_growth": 0.032,
-    "rev_growth": 0.069,
-    "fcf_yield": 0.0341,
-    "roe": 0.1144,
-    "debt_equity": 0.7725,
-    "market_cap": 30989168640,
-    "name": "Labcorp Holdings Inc.",
-    "sector": "Healthcare"
-  },
-  "KHC": {
-    "pe": null,
-    "eps_growth": -0.117,
-    "rev_growth": -0.02,
-    "fcf_yield": 0.1098,
-    "roe": -0.0895,
-    "debt_equity": 0.4988,
-    "market_cap": 29057083392,
-    "name": "The Kraft Heinz Company",
-    "sector": "Consumer Defensive"
-  },
   "LHX": {
-    "pe": 25.57,
+    "pe": 25.58,
     "eps_growth": 0.333,
     "rev_growth": 0.071,
     "fcf_yield": 0.0671,
     "roe": 0.1003,
     "debt_equity": 0.518,
-    "market_cap": 51126071296,
+    "market_cap": 51158650880,
     "name": "L3Harris Technologies, Inc.",
     "sector": "Industrials"
+  },
+  "KHC": {
+    "pe": null,
+    "eps_growth": -0.117,
+    "rev_growth": -0.02,
+    "fcf_yield": 0.1097,
+    "roe": -0.0895,
+    "debt_equity": 0.4988,
+    "market_cap": 29086676992,
+    "name": "The Kraft Heinz Company",
+    "sector": "Consumer Defensive"
+  },
+  "LH": {
+    "pe": 31.25,
+    "eps_growth": 0.032,
+    "rev_growth": 0.069,
+    "fcf_yield": 0.0341,
+    "roe": 0.1144,
+    "debt_equity": 0.7725,
+    "market_cap": 30959122432,
+    "name": "Labcorp Holdings Inc.",
+    "sector": "Healthcare"
   },
   "LRCX": {
     "pe": 26.68,
@@ -3080,59 +3080,59 @@
     "sector": "Technology"
   },
   "LDOS": {
-    "pe": 12.47,
+    "pe": 12.48,
     "eps_growth": 0.163,
     "rev_growth": 0.036,
     "fcf_yield": 0.0609,
     "roe": 0.2827,
     "debt_equity": 1.2563,
-    "market_cap": 17026190336,
+    "market_cap": 17034120192,
     "name": "Leidos Holdings, Inc.",
     "sector": "Technology"
   },
-  "LVS": {
-    "pe": 15.08,
-    "eps_growth": -0.22,
-    "rev_growth": -0.035,
-    "fcf_yield": 0.0954,
-    "roe": 2.0708,
-    "debt_equity": null,
-    "market_cap": 22099757056,
-    "name": "Las Vegas Sands Corp.",
-    "sector": "Consumer Cyclical"
+  "LII": {
+    "pe": 16.13,
+    "eps_growth": -0.131,
+    "rev_growth": 0.102,
+    "fcf_yield": 0.0301,
+    "roe": 0.6282,
+    "debt_equity": 1.583,
+    "market_cap": 12198042624,
+    "name": "Lennox International, Inc.",
+    "sector": "Industrials"
   },
   "LEN": {
-    "pe": 12.09,
+    "pe": 12.05,
     "eps_growth": -0.969,
     "rev_growth": -0.184,
     "fcf_yield": null,
     "roe": 0.0385,
     "debt_equity": 0.2902,
-    "market_cap": 15073358848,
+    "market_cap": 15025778688,
     "name": "Lennar Corporation",
     "sector": "Consumer Cyclical"
   },
+  "LVS": {
+    "pe": 15.0,
+    "eps_growth": -0.22,
+    "rev_growth": -0.035,
+    "fcf_yield": 0.0958,
+    "roe": 2.0708,
+    "debt_equity": null,
+    "market_cap": 21988642816,
+    "name": "Las Vegas Sands Corp.",
+    "sector": "Consumer Cyclical"
+  },
   "LLY": {
-    "pe": 43.72,
+    "pe": 43.81,
     "eps_growth": 0.163,
     "rev_growth": 0.386,
     "fcf_yield": 0.0078,
     "roe": 0.8602,
     "debt_equity": 1.2292,
-    "market_cap": 1199887089664,
+    "market_cap": 1202336563200,
     "name": "Eli Lilly and Company",
     "sector": "Healthcare"
-  },
-  "LII": {
-    "pe": 16.14,
-    "eps_growth": -0.131,
-    "rev_growth": 0.102,
-    "fcf_yield": 0.03,
-    "roe": 0.6282,
-    "debt_equity": 1.583,
-    "market_cap": 12207963136,
-    "name": "Lennox International, Inc.",
-    "sector": "Industrials"
   },
   "LIN": {
     "pe": 33.75,
@@ -3145,17 +3145,6 @@
     "name": "Linde plc",
     "sector": "Basic Materials"
   },
-  "LYV": {
-    "pe": null,
-    "eps_growth": 1.312,
-    "rev_growth": 0.189,
-    "fcf_yield": 0.0274,
-    "roe": 0.2101,
-    "debt_equity": 5.1,
-    "market_cap": 46618419200,
-    "name": "Live Nation Entertainment, Inc.",
-    "sector": "Communication Services"
-  },
   "LMT": {
     "pe": 22.19,
     "eps_growth": 0.147,
@@ -3163,29 +3152,40 @@
     "fcf_yield": 0.0391,
     "roe": 0.8019,
     "debt_equity": 2.037,
-    "market_cap": 144357097472,
+    "market_cap": 144329392128,
     "name": "Lockheed Martin Corporation",
     "sector": "Industrials"
   },
+  "LYV": {
+    "pe": null,
+    "eps_growth": 1.312,
+    "rev_growth": 0.189,
+    "fcf_yield": 0.0275,
+    "roe": 0.2101,
+    "debt_equity": 5.1,
+    "market_cap": 46550069248,
+    "name": "Live Nation Entertainment, Inc.",
+    "sector": "Communication Services"
+  },
   "LOW": {
-    "pe": 18.33,
+    "pe": 18.41,
     "eps_growth": 0.034,
     "rev_growth": 0.093,
     "fcf_yield": 0.05,
     "roe": null,
     "debt_equity": null,
-    "market_cap": 123099529216,
+    "market_cap": 123093917696,
     "name": "Lowe's Companies, Inc.",
     "sector": "Consumer Cyclical"
   },
   "L": {
-    "pe": 14.67,
+    "pe": 14.71,
     "eps_growth": -0.384,
     "rev_growth": 0.019,
-    "fcf_yield": 0.0932,
+    "fcf_yield": 0.0929,
     "roe": 0.0821,
     "debt_equity": 0.4669,
-    "market_cap": 21450031104,
+    "market_cap": 21508675584,
     "name": "Loews Corporation",
     "sector": "Financial Services"
   },
@@ -3200,17 +3200,6 @@
     "name": "lululemon athletica inc.",
     "sector": "Consumer Cyclical"
   },
-  "LYB": {
-    "pe": 11.45,
-    "eps_growth": null,
-    "rev_growth": 0.1,
-    "fcf_yield": 0.1164,
-    "roe": 0.1218,
-    "debt_equity": 1.2055,
-    "market_cap": 15279673344,
-    "name": "LyondellBasell Industries NV",
-    "sector": "Basic Materials"
-  },
   "LITE": {
     "pe": null,
     "eps_growth": null,
@@ -3222,60 +3211,27 @@
     "name": "Lumentum Holdings Inc.",
     "sector": "Technology"
   },
-  "MTB": {
-    "pe": 10.05,
-    "eps_growth": 0.046,
-    "rev_growth": 0.005,
-    "fcf_yield": null,
-    "roe": 0.106,
-    "debt_equity": null,
-    "market_cap": 27588177920,
-    "name": "M&T Bank Corporation",
-    "sector": "Financial Services"
-  },
-  "MPC": {
-    "pe": 7.28,
-    "eps_growth": 4.896,
-    "rev_growth": 0.609,
-    "fcf_yield": 0.1625,
-    "roe": 0.6046,
-    "debt_equity": 1.1542,
-    "market_cap": 99982057472,
-    "name": "Marathon Petroleum Corporation",
-    "sector": "Energy"
-  },
-  "MLM": {
-    "pe": 42.33,
-    "eps_growth": -0.425,
-    "rev_growth": 0.283,
-    "fcf_yield": 0.0415,
-    "roe": 0.0602,
-    "debt_equity": 0.7502,
-    "market_cap": 40341606400,
-    "name": "Martin Marietta Materials, Inc.",
+  "LYB": {
+    "pe": 11.41,
+    "eps_growth": null,
+    "rev_growth": 0.1,
+    "fcf_yield": 0.1168,
+    "roe": 0.1218,
+    "debt_equity": 1.2055,
+    "market_cap": 15234418688,
+    "name": "LyondellBasell Industries NV",
     "sector": "Basic Materials"
   },
   "MRSH": {
-    "pe": 25.39,
+    "pe": 25.42,
     "eps_growth": 0.119,
     "rev_growth": 0.081,
-    "fcf_yield": 0.0425,
+    "fcf_yield": 0.0424,
     "roe": 0.2724,
     "debt_equity": 1.4978,
-    "market_cap": 101769576448,
+    "market_cap": 101897961472,
     "name": "Marsh",
     "sector": "Financial Services"
-  },
-  "MAS": {
-    "pe": 16.87,
-    "eps_growth": 0.3,
-    "rev_growth": 0.026,
-    "fcf_yield": 0.0544,
-    "roe": null,
-    "debt_equity": null,
-    "market_cap": 14994545664,
-    "name": "Masco Corporation",
-    "sector": "Industrials"
   },
   "MAR": {
     "pe": 40.22,
@@ -3288,27 +3244,60 @@
     "name": "Marriott International",
     "sector": "Consumer Cyclical"
   },
-  "MA": {
-    "pe": 35.77,
-    "eps_growth": 0.217,
-    "rev_growth": 0.14,
-    "fcf_yield": 0.0279,
-    "roe": 2.3137,
-    "debt_equity": 3.5516,
-    "market_cap": 595457605632,
-    "name": "Mastercard Incorporated",
+  "MPC": {
+    "pe": 7.25,
+    "eps_growth": 4.896,
+    "rev_growth": 0.609,
+    "fcf_yield": 0.1629,
+    "roe": 0.6046,
+    "debt_equity": 1.1542,
+    "market_cap": 99693436928,
+    "name": "Marathon Petroleum Corporation",
+    "sector": "Energy"
+  },
+  "MTB": {
+    "pe": 10.04,
+    "eps_growth": 0.046,
+    "rev_growth": 0.005,
+    "fcf_yield": null,
+    "roe": 0.106,
+    "debt_equity": null,
+    "market_cap": 27549452288,
+    "name": "M&T Bank Corporation",
     "sector": "Financial Services"
   },
-  "MKC": {
-    "pe": 8.68,
-    "eps_growth": -0.571,
-    "rev_growth": 0.174,
-    "fcf_yield": 0.0574,
-    "roe": 0.2262,
-    "debt_equity": 0.6614,
-    "market_cap": 12916441088,
-    "name": "McCormick & Company, Incorporat",
-    "sector": "Consumer Defensive"
+  "MLM": {
+    "pe": 42.24,
+    "eps_growth": -0.425,
+    "rev_growth": 0.283,
+    "fcf_yield": 0.0416,
+    "roe": 0.0602,
+    "debt_equity": 0.7502,
+    "market_cap": 40255201280,
+    "name": "Martin Marietta Materials, Inc.",
+    "sector": "Basic Materials"
+  },
+  "MAS": {
+    "pe": 16.84,
+    "eps_growth": 0.3,
+    "rev_growth": 0.026,
+    "fcf_yield": 0.0545,
+    "roe": null,
+    "debt_equity": null,
+    "market_cap": 14962738176,
+    "name": "Masco Corporation",
+    "sector": "Industrials"
+  },
+  "MA": {
+    "pe": 35.87,
+    "eps_growth": 0.217,
+    "rev_growth": 0.14,
+    "fcf_yield": 0.0278,
+    "roe": 2.3137,
+    "debt_equity": 3.5516,
+    "market_cap": 597182513152,
+    "name": "Mastercard Incorporated",
+    "sector": "Financial Services"
   },
   "MRVL": {
     "pe": 100.38,
@@ -3321,70 +3310,59 @@
     "name": "Marvell Technology, Inc.",
     "sector": "Technology"
   },
+  "MKC": {
+    "pe": 8.7,
+    "eps_growth": -0.571,
+    "rev_growth": 0.174,
+    "fcf_yield": 0.0573,
+    "roe": 0.2262,
+    "debt_equity": 0.6614,
+    "market_cap": 12939311104,
+    "name": "McCormick & Company, Incorporat",
+    "sector": "Consumer Defensive"
+  },
   "MCD": {
-    "pe": 22.68,
+    "pe": 22.71,
     "eps_growth": 0.104,
     "rev_growth": 0.011,
     "fcf_yield": 0.028,
     "roe": null,
     "debt_equity": null,
-    "market_cap": 202320265216,
+    "market_cap": 202581393408,
     "name": "McDonald's Corporation",
     "sector": "Consumer Cyclical"
   },
-  "MRK": {
-    "pe": 138.84,
-    "eps_growth": -0.12,
-    "rev_growth": 0.047,
-    "fcf_yield": 0.041,
-    "roe": 0.0506,
-    "debt_equity": 1.1993,
-    "market_cap": 342287056896,
-    "name": "Merck & Company, Inc.",
+  "MCK": {
+    "pe": 28.47,
+    "eps_growth": 0.17,
+    "rev_growth": 0.076,
+    "fcf_yield": 0.0587,
+    "roe": null,
+    "debt_equity": null,
+    "market_cap": 126177968128,
+    "name": "McKesson Corporation",
     "sector": "Healthcare"
   },
   "MDT": {
-    "pe": 18.28,
+    "pe": 18.27,
     "eps_growth": 1.056,
     "rev_growth": 0.045,
     "fcf_yield": 0.0568,
     "roe": 0.1391,
     "debt_equity": 0.5762,
-    "market_cap": 115673612288,
+    "market_cap": 115600031744,
     "name": "Medtronic plc.",
     "sector": "Healthcare"
   },
-  "MCK": {
-    "pe": 28.5,
-    "eps_growth": 0.17,
-    "rev_growth": 0.076,
-    "fcf_yield": 0.0586,
-    "roe": null,
-    "debt_equity": null,
-    "market_cap": 126277255168,
-    "name": "McKesson Corporation",
-    "sector": "Healthcare"
-  },
-  "MET": {
-    "pe": 12.05,
-    "eps_growth": 2.008,
-    "rev_growth": 0.182,
-    "fcf_yield": -0.061,
-    "roe": 0.1992,
-    "debt_equity": 2.2377,
-    "market_cap": 57932935168,
-    "name": "MetLife, Inc.",
-    "sector": "Financial Services"
-  },
-  "MTD": {
-    "pe": 36.43,
-    "eps_growth": 0.163,
-    "rev_growth": 0.063,
-    "fcf_yield": 0.0201,
-    "roe": null,
-    "debt_equity": null,
-    "market_cap": 33700112384,
-    "name": "Mettler-Toledo International, I",
+  "MRK": {
+    "pe": 138.86,
+    "eps_growth": -0.12,
+    "rev_growth": 0.047,
+    "fcf_yield": 0.041,
+    "roe": 0.0506,
+    "debt_equity": 1.1993,
+    "market_cap": 342324019200,
+    "name": "Merck & Company, Inc.",
     "sector": "Healthcare"
   },
   "META": {
@@ -3398,6 +3376,39 @@
     "name": "Meta Platforms, Inc.",
     "sector": "Communication Services"
   },
+  "MGM": {
+    "pe": 12.79,
+    "eps_growth": null,
+    "rev_growth": -0.009,
+    "fcf_yield": 0.1057,
+    "roe": 0.2693,
+    "debt_equity": 8.8033,
+    "market_cap": 8415130112,
+    "name": "MGM Resorts International",
+    "sector": "Consumer Cyclical"
+  },
+  "MET": {
+    "pe": 12.05,
+    "eps_growth": 2.008,
+    "rev_growth": 0.182,
+    "fcf_yield": -0.061,
+    "roe": 0.1992,
+    "debt_equity": 2.2377,
+    "market_cap": 57929793536,
+    "name": "MetLife, Inc.",
+    "sector": "Financial Services"
+  },
+  "MTD": {
+    "pe": 36.39,
+    "eps_growth": 0.163,
+    "rev_growth": 0.063,
+    "fcf_yield": 0.0201,
+    "roe": null,
+    "debt_equity": null,
+    "market_cap": 33664907264,
+    "name": "Mettler-Toledo International, I",
+    "sector": "Healthcare"
+  },
   "MCHP": {
     "pe": 48.77,
     "eps_growth": null,
@@ -3408,17 +3419,6 @@
     "market_cap": 36626251776,
     "name": "Microchip Technology Incorporat",
     "sector": "Technology"
-  },
-  "MGM": {
-    "pe": 12.84,
-    "eps_growth": null,
-    "rev_growth": -0.009,
-    "fcf_yield": 0.1053,
-    "roe": 0.2693,
-    "debt_equity": 8.8033,
-    "market_cap": 8446756352,
-    "name": "MGM Resorts International",
-    "sector": "Consumer Cyclical"
   },
   "MU": {
     "pe": 6.86,
@@ -3443,26 +3443,15 @@
     "sector": "Technology"
   },
   "MAA": {
-    "pe": 37.33,
+    "pe": 37.44,
     "eps_growth": -0.149,
     "rev_growth": 0.01,
-    "fcf_yield": 0.0634,
+    "fcf_yield": 0.0632,
     "roe": 0.0691,
     "debt_equity": 1.0799,
-    "market_cap": 14650744832,
+    "market_cap": 14691773440,
     "name": "Mid-America Apartment Communiti",
     "sector": "Real Estate"
-  },
-  "MRNA": {
-    "pe": null,
-    "eps_growth": null,
-    "rev_growth": 0.292,
-    "fcf_yield": -0.0058,
-    "roe": -0.345,
-    "debt_equity": 0.6185,
-    "market_cap": 101503213568,
-    "name": "Moderna, Inc.",
-    "sector": "Healthcare"
   },
   "MDLZ": {
     "pe": 20.03,
@@ -3486,6 +3475,17 @@
     "name": "Monolithic Power Systems, Inc.",
     "sector": "Technology"
   },
+  "MRNA": {
+    "pe": null,
+    "eps_growth": null,
+    "rev_growth": 0.292,
+    "fcf_yield": -0.0058,
+    "roe": -0.345,
+    "debt_equity": 0.6185,
+    "market_cap": 101503213568,
+    "name": "Moderna, Inc.",
+    "sector": "Healthcare"
+  },
   "MNST": {
     "pe": 40.47,
     "eps_growth": 0.08,
@@ -3498,24 +3498,57 @@
     "sector": "Consumer Defensive"
   },
   "MCO": {
-    "pe": 31.28,
+    "pe": 31.32,
     "eps_growth": 0.178,
     "rev_growth": 0.008,
     "fcf_yield": 0.0303,
     "roe": 0.7674,
     "debt_equity": 2.2327,
-    "market_cap": 83610165248,
+    "market_cap": 83711893504,
     "name": "Moody's Corporation",
     "sector": "Financial Services"
   },
+  "MS": {
+    "pe": 13.34,
+    "eps_growth": 0.082,
+    "rev_growth": 0.108,
+    "fcf_yield": null,
+    "roe": 0.1804,
+    "debt_equity": 4.8976,
+    "market_cap": 263622983680,
+    "name": "Morgan Stanley",
+    "sector": "Financial Services"
+  },
+  "NDAQ": {
+    "pe": 31.45,
+    "eps_growth": 0.315,
+    "rev_growth": 0.126,
+    "fcf_yield": 0.0316,
+    "roe": 0.1733,
+    "debt_equity": 0.7744,
+    "market_cap": 63881760768,
+    "name": "Nasdaq, Inc.",
+    "sector": "Financial Services"
+  },
+  "MSI": {
+    "pe": 45.75,
+    "eps_growth": -0.081,
+    "rev_growth": 0.122,
+    "fcf_yield": 0.0203,
+    "roe": 0.7698,
+    "debt_equity": 3.4559,
+    "market_cap": 94025408512,
+    "name": "Motorola Solutions, Inc.",
+    "sector": "Technology"
+  },
   "MSCI": {
-    "pe": 34.28,
+    "pe": 34.33,
     "eps_growth": 0.144,
     "rev_growth": 0.124,
     "fcf_yield": 0.0254,
     "roe": null,
     "debt_equity": null,
-    "market_cap": 46691647488,
+    "market_cap": 46764572672,
     "name": "MSCI Inc.",
     "sector": "Financial Services"
   },
@@ -3530,39 +3563,6 @@
     "name": "NetApp, Inc.",
     "sector": "Technology"
   },
-  "MSI": {
-    "pe": 45.15,
-    "eps_growth": -0.081,
-    "rev_growth": 0.122,
-    "fcf_yield": 0.0203,
-    "roe": 0.7698,
-    "debt_equity": 3.4559,
-    "market_cap": 93831970816,
-    "name": "Motorola Solutions, Inc.",
-    "sector": "Technology"
-  },
-  "NDAQ": {
-    "pe": 31.45,
-    "eps_growth": 0.315,
-    "rev_growth": 0.126,
-    "fcf_yield": 0.0316,
-    "roe": 0.1733,
-    "debt_equity": 0.7744,
-    "market_cap": 63881760768,
-    "name": "Nasdaq, Inc.",
-    "sector": "Financial Services"
-  },
-  "MS": {
-    "pe": 13.35,
-    "eps_growth": 0.082,
-    "rev_growth": 0.108,
-    "fcf_yield": null,
-    "roe": 0.1804,
-    "debt_equity": 4.8976,
-    "market_cap": 263810531328,
-    "name": "Morgan Stanley",
-    "sector": "Financial Services"
-  },
   "NFLX": {
     "pe": 18.96,
     "eps_growth": 0.475,
@@ -3575,26 +3575,26 @@
     "sector": "Communication Services"
   },
   "NEM": {
-    "pe": 12.6,
+    "pe": 12.61,
     "eps_growth": 0.407,
     "rev_growth": 0.152,
-    "fcf_yield": 0.0811,
+    "fcf_yield": 0.081,
     "roe": 0.2726,
     "debt_equity": 0.1558,
-    "market_cap": 112851189760,
+    "market_cap": 112949911552,
     "name": "Newmont Corporation",
     "sector": "Basic Materials"
   },
-  "NWSA": {
-    "pe": 23.99,
-    "eps_growth": 0.463,
-    "rev_growth": 0.064,
-    "fcf_yield": 0.0524,
-    "roe": 0.0872,
-    "debt_equity": 0.3183,
-    "market_cap": 14391995392,
-    "name": "News Corporation",
-    "sector": "Communication Services"
+  "NEE": {
+    "pe": 15.13,
+    "eps_growth": 0.932,
+    "rev_growth": 0.016,
+    "fcf_yield": -0.1205,
+    "roe": 0.1406,
+    "debt_equity": 1.5325,
+    "market_cap": 176068837376,
+    "name": "NextEra Energy, Inc.",
+    "sector": "Utilities"
   },
   "NWS": {
     "pe": 27.16,
@@ -3608,15 +3608,26 @@
     "sector": "Communication Services"
   },
   "NKE": {
-    "pe": 18.72,
+    "pe": 18.7,
     "eps_growth": -0.311,
     "rev_growth": -0.113,
     "fcf_yield": null,
     "roe": 0.1919,
     "debt_equity": 0.6357,
-    "market_cap": 49497915392,
+    "market_cap": 49445933056,
     "name": "Nike, Inc.",
     "sector": "Consumer Cyclical"
+  },
+  "NWSA": {
+    "pe": 23.99,
+    "eps_growth": 0.463,
+    "rev_growth": 0.064,
+    "fcf_yield": 0.0524,
+    "roe": 0.0872,
+    "debt_equity": 0.3183,
+    "market_cap": 14391995392,
+    "name": "News Corporation",
+    "sector": "Communication Services"
   },
   "NI": {
     "pe": 22.38,
@@ -3625,20 +3636,20 @@
     "fcf_yield": -0.1063,
     "roe": 0.0871,
     "debt_equity": 1.531,
-    "market_cap": 20932739072,
+    "market_cap": 20937537536,
     "name": "NiSource Inc",
     "sector": "Utilities"
   },
-  "NEE": {
-    "pe": 15.13,
-    "eps_growth": 0.932,
-    "rev_growth": 0.016,
-    "fcf_yield": -0.1204,
-    "roe": 0.1406,
-    "debt_equity": 1.5325,
-    "market_cap": 176100294656,
-    "name": "NextEra Energy, Inc.",
-    "sector": "Utilities"
+  "NSC": {
+    "pe": 27.87,
+    "eps_growth": 0.067,
+    "rev_growth": 0.136,
+    "fcf_yield": 0.0217,
+    "roe": 0.1684,
+    "debt_equity": 1.0249,
+    "market_cap": 74673823744,
+    "name": "Norfolk Southern Corporation",
+    "sector": "Industrials"
   },
   "NDSN": {
     "pe": 31.15,
@@ -3651,15 +3662,15 @@
     "name": "Nordson Corporation",
     "sector": "Industrials"
   },
-  "NSC": {
-    "pe": 27.82,
-    "eps_growth": 0.067,
-    "rev_growth": 0.136,
-    "fcf_yield": 0.0217,
-    "roe": 0.1684,
-    "debt_equity": 1.0249,
-    "market_cap": 74557014016,
-    "name": "Norfolk Southern Corporation",
+  "NOC": {
+    "pe": 17.92,
+    "eps_growth": 0.029,
+    "rev_growth": 0.067,
+    "fcf_yield": 0.038,
+    "roe": 0.2607,
+    "debt_equity": 0.9313,
+    "market_cap": 82715631616,
+    "name": "Northrop Grumman Corporation",
     "sector": "Industrials"
   },
   "NTRS": {
@@ -3673,14 +3684,25 @@
     "name": "Northern Trust Corporation",
     "sector": "Financial Services"
   },
+  "NCLH": {
+    "pe": 10.19,
+    "eps_growth": 0.243,
+    "rev_growth": 0.003,
+    "fcf_yield": -0.1235,
+    "roe": 0.3118,
+    "debt_equity": 5.0896,
+    "market_cap": 8473632768,
+    "name": "Norwegian Cruise Line Holdings ",
+    "sector": "Consumer Cyclical"
+  },
   "NRG": {
-    "pe": 19.26,
+    "pe": 19.13,
     "eps_growth": 2.754,
     "rev_growth": 0.24,
-    "fcf_yield": 0.0599,
+    "fcf_yield": 0.0602,
     "roe": 0.3474,
     "debt_equity": 4.3873,
-    "market_cap": 23133822976,
+    "market_cap": 22986827776,
     "name": "NRG Energy, Inc.",
     "sector": "Utilities"
   },
@@ -3695,49 +3717,27 @@
     "name": "NVIDIA Corporation",
     "sector": "Technology"
   },
-  "NCLH": {
-    "pe": 10.21,
-    "eps_growth": 0.243,
-    "rev_growth": 0.003,
-    "fcf_yield": -0.1233,
-    "roe": 0.3118,
-    "debt_equity": 5.0896,
-    "market_cap": 8489707008,
-    "name": "Norwegian Cruise Line Holdings ",
-    "sector": "Consumer Cyclical"
-  },
-  "NOC": {
-    "pe": 17.87,
-    "eps_growth": 0.029,
-    "rev_growth": 0.067,
-    "fcf_yield": 0.0381,
-    "roe": 0.2607,
-    "debt_equity": 0.9313,
-    "market_cap": 82469150720,
-    "name": "Northrop Grumman Corporation",
-    "sector": "Industrials"
-  },
-  "NVR": {
-    "pe": 13.5,
-    "eps_growth": -0.204,
-    "rev_growth": -0.082,
-    "fcf_yield": 0.055,
-    "roe": 0.283,
-    "debt_equity": 0.3217,
-    "market_cap": 12856049664,
-    "name": "NVR, Inc.",
-    "sector": "Consumer Cyclical"
-  },
   "NUE": {
-    "pe": 17.54,
+    "pe": 17.56,
     "eps_growth": 1.205,
     "rev_growth": 0.32,
     "fcf_yield": 0.025,
     "roe": 0.1758,
     "debt_equity": 0.2944,
-    "market_cap": 61942878208,
+    "market_cap": 62030606336,
     "name": "Nucor Corporation",
     "sector": "Basic Materials"
+  },
+  "NVR": {
+    "pe": 13.49,
+    "eps_growth": -0.204,
+    "rev_growth": -0.082,
+    "fcf_yield": 0.055,
+    "roe": 0.283,
+    "debt_equity": 0.3217,
+    "market_cap": 12851147776,
+    "name": "NVR, Inc.",
+    "sector": "Consumer Cyclical"
   },
   "NXPI": {
     "pe": 20.95,
@@ -3761,27 +3761,27 @@
     "name": "O'Reilly Automotive, Inc.",
     "sector": "Consumer Cyclical"
   },
+  "OKTA": {
+    "pe": 125.26,
+    "eps_growth": 1.792,
+    "rev_growth": 0.124,
+    "fcf_yield": 0.0257,
+    "roe": 0.0536,
+    "debt_equity": 0.0072,
+    "market_cap": 40324124672,
+    "name": "Okta, Inc.",
+    "sector": "Technology"
+  },
   "OXY": {
-    "pe": 11.71,
+    "pe": 11.7,
     "eps_growth": 1.494,
     "rev_growth": 0.19,
-    "fcf_yield": 0.0934,
+    "fcf_yield": 0.0935,
     "roe": 0.1318,
     "debt_equity": 0.288,
-    "market_cap": 52584464384,
+    "market_cap": 52534468608,
     "name": "Occidental Petroleum Corporatio",
     "sector": "Energy"
-  },
-  "OMC": {
-    "pe": 92.25,
-    "eps_growth": 0.36,
-    "rev_growth": 0.591,
-    "fcf_yield": 0.1844,
-    "roe": 0.0994,
-    "debt_equity": 1.0725,
-    "market_cap": 24919158784,
-    "name": "Omnicom Group Inc.",
-    "sector": "Communication Services"
   },
   "ODFL": {
     "pe": 30.92,
@@ -3794,6 +3794,17 @@
     "name": "Old Dominion Freight Line, Inc.",
     "sector": "Industrials"
   },
+  "OMC": {
+    "pe": 92.17,
+    "eps_growth": 0.36,
+    "rev_growth": 0.591,
+    "fcf_yield": 0.1845,
+    "roe": 0.0994,
+    "debt_equity": 1.0725,
+    "market_cap": 24897331200,
+    "name": "Omnicom Group Inc.",
+    "sector": "Communication Services"
+  },
   "ON": {
     "pe": 40.82,
     "eps_growth": 0.261,
@@ -3805,49 +3816,38 @@
     "name": "ON Semiconductor Corporation",
     "sector": "Technology"
   },
-  "OKTA": {
-    "pe": 125.26,
-    "eps_growth": 1.792,
-    "rev_growth": 0.124,
-    "fcf_yield": 0.0257,
-    "roe": 0.0536,
-    "debt_equity": 0.0072,
-    "market_cap": 40324124672,
-    "name": "Okta, Inc.",
-    "sector": "Technology"
-  },
-  "OKE": {
-    "pe": 14.75,
-    "eps_growth": 0.43,
-    "rev_growth": 0.443,
-    "fcf_yield": 0.0129,
-    "roe": 0.1502,
-    "debt_equity": 0.8773,
-    "market_cap": 59880185856,
-    "name": "ONEOK, Inc.",
-    "sector": "Energy"
+  "OTIS": {
+    "pe": 17.75,
+    "eps_growth": 0.137,
+    "rev_growth": 0.061,
+    "fcf_yield": 0.051,
+    "roe": null,
+    "debt_equity": null,
+    "market_cap": 27159887872,
+    "name": "Otis Worldwide Corporation",
+    "sector": "Industrials"
   },
   "ORCL": {
-    "pe": 20.46,
+    "pe": 20.48,
     "eps_growth": -0.248,
     "rev_growth": 0.376,
-    "fcf_yield": -0.1431,
+    "fcf_yield": -0.1429,
     "roe": 0.3164,
     "debt_equity": 2.299,
-    "market_cap": 376419713024,
+    "market_cap": 376859230208,
     "name": "Oracle Corporation",
     "sector": "Technology"
   },
-  "OTIS": {
-    "pe": 17.78,
-    "eps_growth": 0.137,
-    "rev_growth": 0.061,
-    "fcf_yield": 0.0509,
-    "roe": null,
-    "debt_equity": null,
-    "market_cap": 27205574656,
-    "name": "Otis Worldwide Corporation",
-    "sector": "Industrials"
+  "OKE": {
+    "pe": 14.74,
+    "eps_growth": 0.43,
+    "rev_growth": 0.443,
+    "fcf_yield": 0.013,
+    "roe": 0.1502,
+    "debt_equity": 0.8773,
+    "market_cap": 59829747712,
+    "name": "ONEOK, Inc.",
+    "sector": "Energy"
   },
   "PCAR": {
     "pe": 20.52,
@@ -3861,35 +3861,35 @@
     "sector": "Industrials"
   },
   "PKG": {
-    "pe": 28.69,
+    "pe": 28.72,
     "eps_growth": 0.167,
     "rev_growth": 0.125,
     "fcf_yield": 0.0295,
     "roe": 0.1521,
     "debt_equity": 0.9171,
-    "market_cap": 20730546176,
+    "market_cap": 20749256704,
     "name": "Packaging Corporation of Americ",
     "sector": "Consumer Cyclical"
   },
-  "PLTR": {
-    "pe": 139.7,
-    "eps_growth": 1.444,
-    "rev_growth": 0.959,
-    "fcf_yield": 0.0053,
-    "roe": 0.4091,
-    "debt_equity": 0.0199,
-    "market_cap": 501561032704,
-    "name": "Palantir Technologies Inc.",
+  "PAYX": {
+    "pe": 22.32,
+    "eps_growth": 0.024,
+    "rev_growth": 0.044,
+    "fcf_yield": 0.0473,
+    "roe": 0.4811,
+    "debt_equity": 1.2652,
+    "market_cap": 40197316608,
+    "name": "Paychex, Inc.",
     "sector": "Technology"
   },
   "PH": {
-    "pe": 32.81,
+    "pe": 32.83,
     "eps_growth": 0.1,
     "rev_growth": 0.179,
     "fcf_yield": 0.0235,
     "roe": 0.2495,
     "debt_equity": 1.0876,
-    "market_cap": 120431058944,
+    "market_cap": 120510701568,
     "name": "Parker-Hannifin Corporation",
     "sector": "Industrials"
   },
@@ -3904,28 +3904,6 @@
     "name": "Palo Alto Networks, Inc.",
     "sector": "Technology"
   },
-  "PAYX": {
-    "pe": 22.32,
-    "eps_growth": 0.024,
-    "rev_growth": 0.044,
-    "fcf_yield": 0.0473,
-    "roe": 0.4811,
-    "debt_equity": 1.2652,
-    "market_cap": 40197316608,
-    "name": "Paychex, Inc.",
-    "sector": "Technology"
-  },
-  "PNR": {
-    "pe": 18.13,
-    "eps_growth": -0.188,
-    "rev_growth": -0.045,
-    "fcf_yield": 0.0489,
-    "roe": 0.156,
-    "debt_equity": 0.4247,
-    "market_cap": 10621826048,
-    "name": "Pentair plc.",
-    "sector": "Industrials"
-  },
   "PYPL": {
     "pe": 10.91,
     "eps_growth": -0.038,
@@ -3936,6 +3914,28 @@
     "market_cap": 47488733184,
     "name": "PayPal Holdings, Inc.",
     "sector": "Financial Services"
+  },
+  "PLTR": {
+    "pe": 139.7,
+    "eps_growth": 1.444,
+    "rev_growth": 0.959,
+    "fcf_yield": 0.0053,
+    "roe": 0.4091,
+    "debt_equity": 0.0199,
+    "market_cap": 501561032704,
+    "name": "Palantir Technologies Inc.",
+    "sector": "Technology"
+  },
+  "PNR": {
+    "pe": 18.14,
+    "eps_growth": -0.188,
+    "rev_growth": -0.045,
+    "fcf_yield": 0.0488,
+    "roe": 0.156,
+    "debt_equity": 0.4247,
+    "market_cap": 10628212736,
+    "name": "Pentair plc.",
+    "sector": "Industrials"
   },
   "PEP": {
     "pe": 17.85,
@@ -3948,69 +3948,69 @@
     "name": "Pepsico, Inc.",
     "sector": "Consumer Defensive"
   },
+  "PCG": {
+    "pe": 11.12,
+    "eps_growth": -0.089,
+    "rev_growth": -0.01,
+    "fcf_yield": -0.1964,
+    "roe": 0.0889,
+    "debt_equity": 1.8802,
+    "market_cap": 33058469888,
+    "name": "Pacific Gas & Electric Co.",
+    "sector": "Utilities"
+  },
   "PFE": {
-    "pe": 38.73,
+    "pe": 38.71,
     "eps_growth": -0.097,
     "rev_growth": -0.004,
     "fcf_yield": 0.0854,
     "roe": 0.0447,
     "debt_equity": 0.7101,
-    "market_cap": 152328601600,
+    "market_cap": 152243093504,
     "name": "Pfizer, Inc.",
     "sector": "Healthcare"
   },
-  "PCG": {
-    "pe": 11.08,
-    "eps_growth": -0.089,
-    "rev_growth": -0.01,
-    "fcf_yield": -0.197,
-    "roe": 0.0889,
-    "debt_equity": 1.8802,
-    "market_cap": 32948127744,
-    "name": "Pacific Gas & Electric Co.",
-    "sector": "Utilities"
-  },
   "PM": {
-    "pe": 27.09,
+    "pe": 27.11,
     "eps_growth": -0.048,
     "rev_growth": 0.055,
     "fcf_yield": 0.0401,
     "roe": null,
     "debt_equity": null,
-    "market_cap": 287104368640,
+    "market_cap": 287369330688,
     "name": "Philip Morris International Inc",
     "sector": "Consumer Defensive"
   },
   "PSX": {
-    "pe": 8.14,
+    "pe": 8.11,
     "eps_growth": null,
     "rev_growth": 0.464,
-    "fcf_yield": 0.0961,
+    "fcf_yield": 0.0965,
     "roe": 0.3984,
     "debt_equity": 0.5219,
-    "market_cap": 99004260352,
+    "market_cap": 98614190080,
     "name": "Phillips 66",
     "sector": "Energy"
   },
   "PNW": {
-    "pe": 18.72,
+    "pe": 18.75,
     "eps_growth": 0.03,
     "rev_growth": 0.083,
-    "fcf_yield": -0.0826,
+    "fcf_yield": -0.0825,
     "roe": 0.0909,
     "debt_equity": 2.2558,
-    "market_cap": 12072852480,
+    "market_cap": 12092243968,
     "name": "Pinnacle West Capital Corporati",
     "sector": "Utilities"
   },
   "PNC": {
-    "pe": 10.82,
+    "pe": 10.81,
     "eps_growth": 0.143,
     "rev_growth": 0.109,
     "fcf_yield": null,
     "roe": 0.131,
     "debt_equity": null,
-    "market_cap": 80603471872,
+    "market_cap": 80545939456,
     "name": "PNC Financial Services Group, I",
     "sector": "Financial Services"
   },
@@ -4021,42 +4021,9 @@
     "fcf_yield": 0.0425,
     "roe": 0.1949,
     "debt_equity": 0.8661,
-    "market_cap": 25834254336,
+    "market_cap": 25840883712,
     "name": "PPG Industries, Inc.",
     "sector": "Basic Materials"
-  },
-  "PPL": {
-    "pe": 19.22,
-    "eps_growth": 0.131,
-    "rev_growth": 0.115,
-    "fcf_yield": -0.0747,
-    "roe": 0.0888,
-    "debt_equity": 1.3769,
-    "market_cap": 25175650304,
-    "name": "PPL Corporation",
-    "sector": "Utilities"
-  },
-  "PG": {
-    "pe": 26.5,
-    "eps_growth": 0.008,
-    "rev_growth": 0.04,
-    "fcf_yield": 0.031,
-    "roe": 0.2961,
-    "debt_equity": 0.7034,
-    "market_cap": 407883448320,
-    "name": "Procter & Gamble Company (The)",
-    "sector": "Consumer Defensive"
-  },
-  "PGR": {
-    "pe": 11.59,
-    "eps_growth": -0.018,
-    "rev_growth": 0.03,
-    "fcf_yield": 0.098,
-    "roe": 0.3324,
-    "debt_equity": 0.2433,
-    "market_cap": 132784758784,
-    "name": "Progressive Corporation (The)",
-    "sector": "Financial Services"
   },
   "PFG": {
     "pe": 11.08,
@@ -4069,27 +4036,71 @@
     "name": "Principal Financial Group Inc",
     "sector": "Financial Services"
   },
+  "PPL": {
+    "pe": 19.23,
+    "eps_growth": 0.131,
+    "rev_growth": 0.115,
+    "fcf_yield": -0.0747,
+    "roe": 0.0888,
+    "debt_equity": 1.3769,
+    "market_cap": 25186942976,
+    "name": "PPL Corporation",
+    "sector": "Utilities"
+  },
+  "PG": {
+    "pe": 26.58,
+    "eps_growth": 0.008,
+    "rev_growth": 0.04,
+    "fcf_yield": 0.0309,
+    "roe": 0.2961,
+    "debt_equity": 0.7034,
+    "market_cap": 409065553920,
+    "name": "Procter & Gamble Company (The)",
+    "sector": "Consumer Defensive"
+  },
+  "PRU": {
+    "pe": 10.14,
+    "eps_growth": -0.012,
+    "rev_growth": -0.192,
+    "fcf_yield": 0.1869,
+    "roe": 0.1185,
+    "debt_equity": 1.759,
+    "market_cap": 38175899648,
+    "name": "Prudential Financial, Inc.",
+    "sector": "Financial Services"
+  },
   "PLD": {
-    "pe": 29.32,
+    "pe": 29.3,
     "eps_growth": 0.052,
     "rev_growth": 0.102,
     "fcf_yield": 0.0439,
     "roe": 0.0771,
     "debt_equity": 0.6213,
-    "market_cap": 129418993664,
+    "market_cap": 129350926336,
     "name": "Prologis, Inc.",
     "sector": "Real Estate"
   },
-  "PRU": {
-    "pe": 10.16,
-    "eps_growth": -0.012,
-    "rev_growth": -0.192,
-    "fcf_yield": 0.1865,
-    "roe": 0.1185,
-    "debt_equity": 1.759,
-    "market_cap": 38268510208,
-    "name": "Prudential Financial, Inc.",
+  "PGR": {
+    "pe": 11.61,
+    "eps_growth": -0.018,
+    "rev_growth": 0.03,
+    "fcf_yield": 0.0978,
+    "roe": 0.3324,
+    "debt_equity": 0.2433,
+    "market_cap": 133044551680,
+    "name": "Progressive Corporation (The)",
     "sector": "Financial Services"
+  },
+  "PEG": {
+    "pe": 21.35,
+    "eps_growth": -0.391,
+    "rev_growth": -0.064,
+    "fcf_yield": -0.0086,
+    "roe": 0.1028,
+    "debt_equity": 1.484,
+    "market_cap": 37677797376,
+    "name": "Public Service Enterprise Group",
+    "sector": "Utilities"
   },
   "PTC": {
     "pe": 22.05,
@@ -4102,36 +4113,14 @@
     "name": "PTC Inc.",
     "sector": "Technology"
   },
-  "PEG": {
-    "pe": 21.09,
-    "eps_growth": -0.391,
-    "rev_growth": -0.064,
-    "fcf_yield": -0.0086,
-    "roe": 0.1028,
-    "debt_equity": 1.484,
-    "market_cap": 37647884288,
-    "name": "Public Service Enterprise Group",
-    "sector": "Utilities"
-  },
-  "Q": {
-    "pe": 40.68,
-    "eps_growth": -0.137,
-    "rev_growth": 0.219,
-    "fcf_yield": 0.0308,
-    "roe": 0.0698,
-    "debt_equity": 0.5746,
-    "market_cap": 22618490880,
-    "name": "Qnity Electronics, Inc.",
-    "sector": "Technology"
-  },
   "PSA": {
-    "pe": 34.51,
+    "pe": 34.4,
     "eps_growth": -0.354,
     "rev_growth": 0.108,
-    "fcf_yield": 0.0484,
+    "fcf_yield": 0.0485,
     "roe": 0.156,
     "debt_equity": 0.8011,
-    "market_cap": 61314547712,
+    "market_cap": 61131440128,
     "name": "Public Storage",
     "sector": "Real Estate"
   },
@@ -4146,6 +4135,17 @@
     "name": "PulteGroup, Inc.",
     "sector": "Consumer Cyclical"
   },
+  "Q": {
+    "pe": 40.48,
+    "eps_growth": -0.137,
+    "rev_growth": 0.219,
+    "fcf_yield": 0.0309,
+    "roe": 0.0698,
+    "debt_equity": 0.5746,
+    "market_cap": 22507698176,
+    "name": "Qnity Electronics, Inc.",
+    "sector": "Technology"
+  },
   "QCOM": {
     "pe": 12.98,
     "eps_growth": null,
@@ -4158,35 +4158,46 @@
     "sector": "Technology"
   },
   "PWR": {
-    "pe": 60.6,
+    "pe": 60.44,
     "eps_growth": 1.031,
     "rev_growth": 0.574,
-    "fcf_yield": 0.0311,
+    "fcf_yield": 0.0312,
     "roe": 0.1802,
     "debt_equity": 0.7072,
-    "market_cap": 100899446784,
+    "market_cap": 100629733376,
     "name": "Quanta Services, Inc.",
     "sector": "Industrials"
   },
+  "RDDT": {
+    "pe": 23.52,
+    "eps_growth": 0.749,
+    "rev_growth": 0.53,
+    "fcf_yield": 0.0365,
+    "roe": 0.3203,
+    "debt_equity": 0.0088,
+    "market_cap": 22257913856,
+    "name": "Reddit, Inc.",
+    "sector": "Communication Services"
+  },
   "DGX": {
-    "pe": 27.09,
+    "pe": 27.01,
     "eps_growth": 0.287,
     "rev_growth": 0.1,
     "fcf_yield": 0.0292,
     "roe": 0.1532,
     "debt_equity": 0.7965,
-    "market_cap": 29918035968,
+    "market_cap": 29838272512,
     "name": "Quest Diagnostics Incorporated",
     "sector": "Healthcare"
   },
   "RL": {
-    "pe": 21.84,
+    "pe": 21.86,
     "eps_growth": 0.467,
     "rev_growth": 0.091,
-    "fcf_yield": 0.0494,
+    "fcf_yield": 0.0493,
     "roe": 0.4036,
     "debt_equity": 1.1,
-    "market_cap": 22482288640,
+    "market_cap": 22507112448,
     "name": "Ralph Lauren Corporation",
     "sector": "Consumer Cyclical"
   },
@@ -4197,75 +4208,20 @@
     "fcf_yield": null,
     "roe": 0.1842,
     "debt_equity": 0.4631,
-    "market_cap": 29588551680,
+    "market_cap": 29601933312,
     "name": "Raymond James Financial, Inc.",
     "sector": "Financial Services"
   },
-  "RDDT": {
-    "pe": 23.58,
-    "eps_growth": 0.749,
-    "rev_growth": 0.53,
-    "fcf_yield": 0.0364,
-    "roe": 0.3203,
-    "debt_equity": 0.0088,
-    "market_cap": 22307153920,
-    "name": "Reddit, Inc.",
-    "sector": "Communication Services"
-  },
-  "REGN": {
-    "pe": 23.2,
-    "eps_growth": 0.355,
-    "rev_growth": 0.363,
-    "fcf_yield": 0.0238,
-    "roe": 0.1495,
-    "debt_equity": 0.0808,
-    "market_cap": 108569559040,
-    "name": "Regeneron Pharmaceuticals, Inc.",
-    "sector": "Healthcare"
-  },
-  "RF": {
-    "pe": 9.63,
-    "eps_growth": 0.164,
-    "rev_growth": 0.052,
-    "fcf_yield": null,
-    "roe": 0.1238,
-    "debt_equity": null,
-    "market_cap": 20839202816,
-    "name": "Regions Financial Corporation",
-    "sector": "Financial Services"
-  },
   "O": {
-    "pe": 41.03,
+    "pe": 41.05,
     "eps_growth": 0.238,
     "rev_growth": 0.102,
     "fcf_yield": 0.0285,
     "roe": 0.0348,
     "debt_equity": 0.7524,
-    "market_cap": 57130131456,
+    "market_cap": 57153974272,
     "name": "Realty Income Corporation",
     "sector": "Real Estate"
-  },
-  "RSG": {
-    "pe": 34.41,
-    "eps_growth": 0.097,
-    "rev_growth": 0.082,
-    "fcf_yield": 0.0255,
-    "roe": 0.1848,
-    "debt_equity": 1.1661,
-    "market_cap": 75684675584,
-    "name": "Republic Services, Inc.",
-    "sector": "Industrials"
-  },
-  "RMD": {
-    "pe": 22.14,
-    "eps_growth": 0.232,
-    "rev_growth": 0.059,
-    "fcf_yield": 0.038,
-    "roe": 0.264,
-    "debt_equity": 0.1027,
-    "market_cap": 34197954560,
-    "name": "ResMed Inc.",
-    "sector": "Healthcare"
   },
   "REG": {
     "pe": 26.37,
@@ -4278,6 +4234,39 @@
     "name": "Regency Centers Corporation",
     "sector": "Real Estate"
   },
+  "REGN": {
+    "pe": 23.2,
+    "eps_growth": 0.355,
+    "rev_growth": 0.363,
+    "fcf_yield": 0.0238,
+    "roe": 0.1495,
+    "debt_equity": 0.0808,
+    "market_cap": 108569559040,
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "sector": "Healthcare"
+  },
+  "RSG": {
+    "pe": 34.41,
+    "eps_growth": 0.097,
+    "rev_growth": 0.082,
+    "fcf_yield": 0.0255,
+    "roe": 0.1848,
+    "debt_equity": 1.1661,
+    "market_cap": 75684675584,
+    "name": "Republic Services, Inc.",
+    "sector": "Industrials"
+  },
+  "RF": {
+    "pe": 9.63,
+    "eps_growth": 0.164,
+    "rev_growth": 0.052,
+    "fcf_yield": null,
+    "roe": 0.1238,
+    "debt_equity": null,
+    "market_cap": 20839202816,
+    "name": "Regions Financial Corporation",
+    "sector": "Financial Services"
+  },
   "RVTY": {
     "pe": 70.15,
     "eps_growth": 0.378,
@@ -4287,6 +4276,17 @@
     "debt_equity": 0.3803,
     "market_cap": 17700325376,
     "name": "Revvity, Inc.",
+    "sector": "Healthcare"
+  },
+  "RMD": {
+    "pe": 22.15,
+    "eps_growth": 0.232,
+    "rev_growth": 0.059,
+    "fcf_yield": 0.038,
+    "roe": 0.264,
+    "debt_equity": 0.1027,
+    "market_cap": 34209208320,
+    "name": "ResMed Inc.",
     "sector": "Healthcare"
   },
   "HOOD": {
@@ -4300,19 +4300,8 @@
     "name": "Robinhood Markets, Inc.",
     "sector": "Financial Services"
   },
-  "RKT": {
-    "pe": null,
-    "eps_growth": null,
-    "rev_growth": 0.937,
-    "fcf_yield": 0.0367,
-    "roe": 0.0786,
-    "debt_equity": 1.2496,
-    "market_cap": 44668489728,
-    "name": "Rocket Companies, Inc.",
-    "sector": "Financial Services"
-  },
   "ROL": {
-    "pe": 35.81,
+    "pe": 35.15,
     "eps_growth": -0.023,
     "rev_growth": 0.062,
     "fcf_yield": 0.03,
@@ -4321,17 +4310,6 @@
     "market_cap": 18486009856,
     "name": "Rollins, Inc.",
     "sector": "Consumer Cyclical"
-  },
-  "ROK": {
-    "pe": 32.37,
-    "eps_growth": 1.52,
-    "rev_growth": 0.007,
-    "fcf_yield": 0.0303,
-    "roe": 0.3873,
-    "debt_equity": 1.0239,
-    "market_cap": 44476407808,
-    "name": "Rockwell Automation, Inc.",
-    "sector": "Industrials"
   },
   "ROIV": {
     "pe": null,
@@ -4344,16 +4322,16 @@
     "name": "Roivant Sciences Ltd.",
     "sector": "Healthcare"
   },
-  "RCL": {
-    "pe": 18.3,
-    "eps_growth": 0.124,
-    "rev_growth": 0.088,
-    "fcf_yield": -0.0006,
-    "roe": 0.4129,
-    "debt_equity": 1.9449,
-    "market_cap": 82715385856,
-    "name": "Royal Caribbean Cruises Ltd.",
-    "sector": "Consumer Cyclical"
+  "RKT": {
+    "pe": null,
+    "eps_growth": null,
+    "rev_growth": 0.937,
+    "fcf_yield": 0.0369,
+    "roe": 0.0786,
+    "debt_equity": 1.2496,
+    "market_cap": 44384702464,
+    "name": "Rocket Companies, Inc.",
+    "sector": "Financial Services"
   },
   "ROP": {
     "pe": 17.89,
@@ -4366,15 +4344,15 @@
     "name": "Roper Technologies, Inc.",
     "sector": "Technology"
   },
-  "RTX": {
-    "pe": 33.5,
-    "eps_growth": 0.34,
-    "rev_growth": 0.111,
-    "fcf_yield": 0.0291,
-    "roe": 0.1285,
-    "debt_equity": 0.5476,
-    "market_cap": 285244751872,
-    "name": "RTX Corporation",
+  "ROK": {
+    "pe": 32.29,
+    "eps_growth": 1.52,
+    "rev_growth": 0.007,
+    "fcf_yield": 0.0303,
+    "roe": 0.3873,
+    "debt_equity": 1.0239,
+    "market_cap": 44378722304,
+    "name": "Rockwell Automation, Inc.",
     "sector": "Industrials"
   },
   "ROST": {
@@ -4388,6 +4366,17 @@
     "name": "Ross Stores, Inc.",
     "sector": "Consumer Cyclical"
   },
+  "RCL": {
+    "pe": 18.31,
+    "eps_growth": 0.124,
+    "rev_growth": 0.088,
+    "fcf_yield": -0.0006,
+    "roe": 0.4129,
+    "debt_equity": 1.9449,
+    "market_cap": 82766200832,
+    "name": "Royal Caribbean Cruises Ltd.",
+    "sector": "Consumer Cyclical"
+  },
   "SPGI": {
     "pe": 28.09,
     "eps_growth": 0.101,
@@ -4398,6 +4387,28 @@
     "market_cap": 136296480768,
     "name": "S&P Global Inc.",
     "sector": "Financial Services"
+  },
+  "RTX": {
+    "pe": 33.5,
+    "eps_growth": 0.34,
+    "rev_growth": 0.111,
+    "fcf_yield": 0.0291,
+    "roe": 0.1285,
+    "debt_equity": 0.5476,
+    "market_cap": 285244751872,
+    "name": "RTX Corporation",
+    "sector": "Industrials"
+  },
+  "CRM": {
+    "pe": 13.96,
+    "eps_growth": 0.128,
+    "rev_growth": 0.134,
+    "fcf_yield": 0.1376,
+    "roe": 0.1903,
+    "debt_equity": 1.0317,
+    "market_cap": 124709314560,
+    "name": "Salesforce, Inc.",
+    "sector": "Technology"
   },
   "SBAC": {
     "pe": 20.8,
@@ -4410,6 +4421,17 @@
     "name": "SBA Communications Corporation",
     "sector": "Real Estate"
   },
+  "STX": {
+    "pe": 31.52,
+    "eps_growth": 2.123,
+    "rev_growth": 0.61,
+    "fcf_yield": 0.0166,
+    "roe": 2.5935,
+    "debt_equity": 0.7738,
+    "market_cap": 137973121024,
+    "name": "Seagate Technology Holdings PLC",
+    "sector": "Technology"
+  },
   "SNDK": {
     "pe": 5.85,
     "eps_growth": null,
@@ -4419,17 +4441,6 @@
     "debt_equity": 0.0111,
     "market_cap": 99557015552,
     "name": "Sandisk Corporation",
-    "sector": "Technology"
-  },
-  "CRM": {
-    "pe": 13.94,
-    "eps_growth": 0.128,
-    "rev_growth": 0.134,
-    "fcf_yield": 0.1378,
-    "roe": 0.1903,
-    "debt_equity": 1.0317,
-    "market_cap": 124510314496,
-    "name": "Salesforce, Inc.",
     "sector": "Technology"
   },
   "SLB": {
@@ -4443,15 +4454,15 @@
     "name": "SLB Limited",
     "sector": "Energy"
   },
-  "STX": {
-    "pe": 31.52,
-    "eps_growth": 2.123,
-    "rev_growth": 0.61,
-    "fcf_yield": 0.0166,
-    "roe": 2.5935,
-    "debt_equity": 0.7738,
-    "market_cap": 137973121024,
-    "name": "Seagate Technology Holdings PLC",
+  "NOW": {
+    "pe": 57.74,
+    "eps_growth": -0.442,
+    "rev_growth": 0.205,
+    "fcf_yield": 0.0691,
+    "roe": 0.1185,
+    "debt_equity": 0.6426,
+    "market_cap": 83303219200,
+    "name": "ServiceNow, Inc.",
     "sector": "Technology"
   },
   "SRE": {
@@ -4464,28 +4475,6 @@
     "market_cap": 51897847808,
     "name": "DBA Sempra",
     "sector": "Utilities"
-  },
-  "NOW": {
-    "pe": 57.67,
-    "eps_growth": -0.442,
-    "rev_growth": 0.205,
-    "fcf_yield": 0.0692,
-    "roe": 0.1185,
-    "debt_equity": 0.6426,
-    "market_cap": 83199426560,
-    "name": "ServiceNow, Inc.",
-    "sector": "Technology"
-  },
-  "SPG": {
-    "pe": 16.0,
-    "eps_growth": -0.171,
-    "rev_growth": 0.133,
-    "fcf_yield": 0.0336,
-    "roe": 1.252,
-    "debt_equity": 5.4011,
-    "market_cap": 84647813120,
-    "name": "Simon Property Group, Inc.",
-    "sector": "Real Estate"
   },
   "SN": {
     "pe": 41.26,
@@ -4509,16 +4498,16 @@
     "name": "Sherwin-Williams Company (The)",
     "sector": "Basic Materials"
   },
-  "SKYD": {
-    "pe": null,
-    "eps_growth": null,
-    "rev_growth": 0.048,
-    "fcf_yield": 0.3676,
-    "roe": -0.0175,
-    "debt_equity": 1.2333,
-    "market_cap": 44237832192,
-    "name": "Skydance Corporation",
-    "sector": "Communication Services"
+  "SPG": {
+    "pe": 16.0,
+    "eps_growth": -0.171,
+    "rev_growth": 0.133,
+    "fcf_yield": 0.0336,
+    "roe": 1.252,
+    "debt_equity": 5.4011,
+    "market_cap": 84647813120,
+    "name": "Simon Property Group, Inc.",
+    "sector": "Real Estate"
   },
   "SWKS": {
     "pe": 68.81,
@@ -4531,6 +4520,28 @@
     "name": "Skyworks Solutions, Inc.",
     "sector": "Technology"
   },
+  "SKYD": {
+    "pe": null,
+    "eps_growth": null,
+    "rev_growth": 0.048,
+    "fcf_yield": 0.3676,
+    "roe": -0.0175,
+    "debt_equity": 1.2333,
+    "market_cap": 44237832192,
+    "name": "Skydance Corporation",
+    "sector": "Communication Services"
+  },
+  "SW": {
+    "pe": 45.55,
+    "eps_growth": -0.106,
+    "rev_growth": 0.02,
+    "fcf_yield": 0.048,
+    "roe": 0.0257,
+    "debt_equity": 0.7799,
+    "market_cap": 20545720320,
+    "name": "Smurfit WestRock plc",
+    "sector": "Consumer Cyclical"
+  },
   "SJM": {
     "pe": 59.06,
     "eps_growth": 0.027,
@@ -4541,17 +4552,6 @@
     "market_cap": 13896187904,
     "name": "The J.M. Smucker Company",
     "sector": "Consumer Defensive"
-  },
-  "SW": {
-    "pe": 45.74,
-    "eps_growth": -0.106,
-    "rev_growth": 0.02,
-    "fcf_yield": 0.0478,
-    "roe": 0.0257,
-    "debt_equity": 0.7799,
-    "market_cap": 20634892288,
-    "name": "Smurfit WestRock plc",
-    "sector": "Consumer Cyclical"
   },
   "SNA": {
     "pe": 18.15,
@@ -4564,17 +4564,6 @@
     "name": "Snap-On Incorporated",
     "sector": "Industrials"
   },
-  "LUV": {
-    "pe": 21.35,
-    "eps_growth": 4.5,
-    "rev_growth": 0.212,
-    "fcf_yield": -0.0286,
-    "roe": 0.1394,
-    "debt_equity": 0.9375,
-    "market_cap": 21429944320,
-    "name": "Southwest Airlines Company",
-    "sector": "Industrials"
-  },
   "SOLV": {
     "pe": 101.38,
     "eps_growth": null,
@@ -4585,17 +4574,6 @@
     "market_cap": 15335211008,
     "name": "Solventum Corporation",
     "sector": "Healthcare"
-  },
-  "SWK": {
-    "pe": 18.3,
-    "eps_growth": 4.388,
-    "rev_growth": -0.007,
-    "fcf_yield": 0.1279,
-    "roe": 0.0944,
-    "debt_equity": 0.5825,
-    "market_cap": 15184859136,
-    "name": "Stanley Black & Decker, Inc.",
-    "sector": "Industrials"
   },
   "SO": {
     "pe": 21.75,
@@ -4630,6 +4608,28 @@
     "name": "State Street Corporation",
     "sector": "Financial Services"
   },
+  "SWK": {
+    "pe": 18.31,
+    "eps_growth": 4.388,
+    "rev_growth": -0.007,
+    "fcf_yield": 0.1278,
+    "roe": 0.0944,
+    "debt_equity": 0.5825,
+    "market_cap": 15192293376,
+    "name": "Stanley Black & Decker, Inc.",
+    "sector": "Industrials"
+  },
+  "LUV": {
+    "pe": 21.29,
+    "eps_growth": 4.5,
+    "rev_growth": 0.212,
+    "fcf_yield": -0.0287,
+    "roe": 0.1394,
+    "debt_equity": 0.9375,
+    "market_cap": 21371144192,
+    "name": "Southwest Airlines Company",
+    "sector": "Industrials"
+  },
   "STLD": {
     "pe": 16.53,
     "eps_growth": 0.92,
@@ -4653,26 +4653,15 @@
     "sector": "Healthcare"
   },
   "SYK": {
-    "pe": 32.71,
+    "pe": 32.68,
     "eps_growth": -0.117,
     "rev_growth": 0.076,
     "fcf_yield": 0.0325,
     "roe": 0.1602,
     "debt_equity": 0.6579,
-    "market_cap": 113929396224,
+    "market_cap": 113819000832,
     "name": "Stryker Corporation",
     "sector": "Healthcare"
-  },
-  "SNPS": {
-    "pe": 103.58,
-    "eps_growth": -0.649,
-    "rev_growth": 0.159,
-    "fcf_yield": 0.0428,
-    "roe": 0.0268,
-    "debt_equity": 0.3536,
-    "market_cap": 81011638272,
-    "name": "Synopsys, Inc.",
-    "sector": "Technology"
   },
   "SMCI": {
     "pe": 5.84,
@@ -4685,16 +4674,16 @@
     "name": "Super Micro Computer, Inc.",
     "sector": "Technology"
   },
-  "SYY": {
-    "pe": 20.88,
-    "eps_growth": 0.101,
-    "rev_growth": 0.028,
-    "fcf_yield": 0.0623,
-    "roe": 0.5874,
-    "debt_equity": 3.8258,
-    "market_cap": 38638329856,
-    "name": "Sysco Holdings Corporation",
-    "sector": "Consumer Defensive"
+  "SNPS": {
+    "pe": 103.58,
+    "eps_growth": -0.649,
+    "rev_growth": 0.159,
+    "fcf_yield": 0.0428,
+    "roe": 0.0268,
+    "debt_equity": 0.3536,
+    "market_cap": 81011638272,
+    "name": "Synopsys, Inc.",
+    "sector": "Technology"
   },
   "SYF": {
     "pe": 6.69,
@@ -4703,7 +4692,7 @@
     "fcf_yield": null,
     "roe": 0.1983,
     "debt_equity": null,
-    "market_cap": 19948595200,
+    "market_cap": 19964166144,
     "name": "Synchrony Financial",
     "sector": "Financial Services"
   },
@@ -4717,6 +4706,17 @@
     "market_cap": 183137632256,
     "name": "T-Mobile US, Inc.",
     "sector": "Communication Services"
+  },
+  "SYY": {
+    "pe": 20.9,
+    "eps_growth": 0.101,
+    "rev_growth": 0.028,
+    "fcf_yield": 0.0622,
+    "roe": 0.5874,
+    "debt_equity": 3.8258,
+    "market_cap": 38682636288,
+    "name": "Sysco Holdings Corporation",
+    "sector": "Consumer Defensive"
   },
   "TROW": {
     "pe": 9.63,
@@ -4740,48 +4740,59 @@
     "name": "Take-Two Interactive Software, ",
     "sector": "Communication Services"
   },
-  "TRGP": {
-    "pe": 28.02,
-    "eps_growth": 0.382,
-    "rev_growth": 0.349,
-    "fcf_yield": 0.0024,
-    "roe": 0.7342,
-    "debt_equity": 5.0105,
-    "market_cap": 67904258048,
-    "name": "Targa Resources, Inc.",
-    "sector": "Energy"
-  },
-  "TGT": {
-    "pe": 14.43,
-    "eps_growth": 0.755,
-    "rev_growth": 0.071,
-    "fcf_yield": 0.034,
-    "roe": 0.2902,
-    "debt_equity": 1.0436,
-    "market_cap": 71856971776,
-    "name": "Target Corporation",
-    "sector": "Consumer Defensive"
-  },
   "TPR": {
-    "pe": 16.71,
+    "pe": 16.69,
     "eps_growth": 0.375,
     "rev_growth": 0.111,
     "fcf_yield": 0.0536,
     "roe": 4.3381,
     "debt_equity": 12.3663,
-    "market_cap": 25543213056,
+    "market_cap": 25521596416,
     "name": "Tapestry, Inc.",
     "sector": "Consumer Cyclical"
   },
+  "TGT": {
+    "pe": 14.36,
+    "eps_growth": 0.755,
+    "rev_growth": 0.071,
+    "fcf_yield": 0.0341,
+    "roe": 0.2902,
+    "debt_equity": 1.0436,
+    "market_cap": 71510622208,
+    "name": "Target Corporation",
+    "sector": "Consumer Defensive"
+  },
+  "TRGP": {
+    "pe": 28.01,
+    "eps_growth": 0.382,
+    "rev_growth": 0.349,
+    "fcf_yield": 0.0024,
+    "roe": 0.7342,
+    "debt_equity": 5.0105,
+    "market_cap": 67882274816,
+    "name": "Targa Resources, Inc.",
+    "sector": "Energy"
+  },
   "TEL": {
-    "pe": 19.86,
+    "pe": 19.91,
     "eps_growth": 0.391,
     "rev_growth": 0.119,
-    "fcf_yield": 0.0356,
+    "fcf_yield": 0.0355,
     "roe": 0.2461,
     "debt_equity": 0.4581,
-    "market_cap": 63038521344,
+    "market_cap": 63176134656,
     "name": "TE Connectivity plc",
+    "sector": "Technology"
+  },
+  "TDY": {
+    "pe": 30.55,
+    "eps_growth": 0.252,
+    "rev_growth": 0.094,
+    "fcf_yield": 0.0311,
+    "roe": 0.0947,
+    "debt_equity": 0.1821,
+    "market_cap": 30717798400,
+    "name": "Teledyne Technologies Incorpora",
     "sector": "Technology"
   },
   "TER": {
@@ -4795,15 +4806,15 @@
     "name": "Teradyne, Inc.",
     "sector": "Technology"
   },
-  "TDY": {
-    "pe": 30.49,
-    "eps_growth": 0.252,
-    "rev_growth": 0.094,
-    "fcf_yield": 0.0311,
-    "roe": 0.0947,
-    "debt_equity": 0.1821,
-    "market_cap": 30654613504,
-    "name": "Teledyne Technologies Incorpora",
+  "TXN": {
+    "pe": 38.09,
+    "eps_growth": 0.77,
+    "rev_growth": 0.277,
+    "fcf_yield": 0.0178,
+    "roe": 0.3972,
+    "debt_equity": 0.7065,
+    "market_cap": 268365201408,
+    "name": "Texas Instruments Incorporated",
     "sector": "Technology"
   },
   "TSLA": {
@@ -4817,71 +4828,71 @@
     "name": "Tesla, Inc.",
     "sector": "Consumer Cyclical"
   },
-  "TXN": {
-    "pe": 38.09,
-    "eps_growth": 0.77,
-    "rev_growth": 0.277,
-    "fcf_yield": 0.0178,
-    "roe": 0.3972,
-    "debt_equity": 0.7065,
-    "market_cap": 268365201408,
-    "name": "Texas Instruments Incorporated",
-    "sector": "Technology"
-  },
-  "TXT": {
-    "pe": 14.84,
-    "eps_growth": 0.191,
-    "rev_growth": 0.041,
-    "fcf_yield": 0.0541,
-    "roe": 0.1248,
-    "debt_equity": 0.5186,
-    "market_cap": 13977193472,
-    "name": "Textron Inc.",
-    "sector": "Industrials"
-  },
-  "TMO": {
-    "pe": 38.32,
-    "eps_growth": 0.087,
-    "rev_growth": 0.091,
-    "fcf_yield": 0.0239,
-    "roe": 0.1338,
-    "debt_equity": 0.7536,
-    "market_cap": 269186400256,
-    "name": "Thermo Fisher Scientific Inc",
-    "sector": "Healthcare"
-  },
   "TPL": {
-    "pe": 32.81,
+    "pe": 32.77,
     "eps_growth": 0.376,
     "rev_growth": 0.346,
     "fcf_yield": 0.0042,
     "roe": 0.3707,
     "debt_equity": 0.0098,
-    "market_cap": 19283939328,
+    "market_cap": 19255662592,
     "name": "Texas Pacific Land Corporation",
     "sector": "Energy"
   },
+  "TXT": {
+    "pe": 14.82,
+    "eps_growth": 0.191,
+    "rev_growth": 0.041,
+    "fcf_yield": 0.0542,
+    "roe": 0.1248,
+    "debt_equity": 0.5186,
+    "market_cap": 13960253440,
+    "name": "Textron Inc.",
+    "sector": "Industrials"
+  },
+  "TMO": {
+    "pe": 38.41,
+    "eps_growth": 0.087,
+    "rev_growth": 0.091,
+    "fcf_yield": 0.0239,
+    "roe": 0.1338,
+    "debt_equity": 0.7536,
+    "market_cap": 269835599872,
+    "name": "Thermo Fisher Scientific Inc",
+    "sector": "Healthcare"
+  },
   "TJX": {
-    "pe": 25.36,
+    "pe": 25.42,
     "eps_growth": 0.086,
     "rev_growth": 0.055,
     "fcf_yield": 0.0294,
     "roe": 0.614,
     "debt_equity": 1.2501,
-    "market_cap": 152353947648,
+    "market_cap": 152720490496,
     "name": "TJX Companies, Inc. (The)",
     "sector": "Consumer Cyclical"
   },
   "TKO": {
-    "pe": 60.7,
+    "pe": 60.71,
     "eps_growth": 1.859,
     "rev_growth": 0.215,
     "fcf_yield": 0.0194,
     "roe": 0.0939,
     "debt_equity": 0.5973,
-    "market_cap": 42812882944,
+    "market_cap": 42821369856,
     "name": "TKO Group Holdings, Inc.",
     "sector": "Communication Services"
+  },
+  "TT": {
+    "pe": 27.84,
+    "eps_growth": 0.254,
+    "rev_growth": 0.177,
+    "fcf_yield": 0.0398,
+    "roe": 0.3694,
+    "debt_equity": 0.4618,
+    "market_cap": 86973685760,
+    "name": "Trane Technologies plc",
+    "sector": "Industrials"
   },
   "TSCO": {
     "pe": 19.64,
@@ -4894,27 +4905,27 @@
     "name": "Tractor Supply Company",
     "sector": "Consumer Cyclical"
   },
-  "TT": {
-    "pe": 27.87,
-    "eps_growth": 0.254,
-    "rev_growth": 0.177,
-    "fcf_yield": 0.0398,
-    "roe": 0.3694,
-    "debt_equity": 0.4618,
-    "market_cap": 87052492800,
-    "name": "Trane Technologies plc",
-    "sector": "Industrials"
-  },
   "TDG": {
-    "pe": 36.57,
+    "pe": 36.56,
     "eps_growth": 0.336,
     "rev_growth": 0.226,
     "fcf_yield": 0.0183,
     "roe": null,
     "debt_equity": null,
-    "market_cap": 70893363200,
+    "market_cap": 70873440256,
     "name": "Transdigm Group Incorporated",
     "sector": "Industrials"
+  },
+  "TRV": {
+    "pe": 10.21,
+    "eps_growth": 0.097,
+    "rev_growth": -0.005,
+    "fcf_yield": 0.2,
+    "roe": 0.275,
+    "debt_equity": 0.3384,
+    "market_cap": 79105196032,
+    "name": "The Travelers Companies, Inc.",
+    "sector": "Financial Services"
   },
   "TRMB": {
     "pe": null,
@@ -4938,17 +4949,6 @@
     "name": "Truist Financial Corporation",
     "sector": "Financial Services"
   },
-  "TRV": {
-    "pe": 10.2,
-    "eps_growth": 0.097,
-    "rev_growth": -0.005,
-    "fcf_yield": 0.2002,
-    "roe": 0.275,
-    "debt_equity": 0.3384,
-    "market_cap": 79029362688,
-    "name": "The Travelers Companies, Inc.",
-    "sector": "Financial Services"
-  },
   "TWLO": {
     "pe": 21.23,
     "eps_growth": 3.348,
@@ -4956,31 +4956,31 @@
     "fcf_yield": 0.0395,
     "roe": 0.1492,
     "debt_equity": 0.1153,
-    "market_cap": 27263363072,
+    "market_cap": 27267231744,
     "name": "Twilio Inc.",
     "sector": "Technology"
   },
-  "TSN": {
-    "pe": 49.61,
-    "eps_growth": null,
-    "rev_growth": 0.052,
-    "fcf_yield": 0.0653,
-    "roe": 0.0263,
-    "debt_equity": 0.4912,
-    "market_cap": 21924616192,
-    "name": "Tyson Foods, Inc.",
-    "sector": "Consumer Defensive"
-  },
   "TYL": {
-    "pe": 51.08,
+    "pe": 51.09,
     "eps_growth": 0.207,
     "rev_growth": 0.087,
     "fcf_yield": 0.0424,
     "roe": 0.1049,
     "debt_equity": 0.5215,
-    "market_cap": 16268206080,
+    "market_cap": 16271585280,
     "name": "Tyler Technologies, Inc.",
     "sector": "Technology"
+  },
+  "TSN": {
+    "pe": 49.75,
+    "eps_growth": null,
+    "rev_growth": 0.052,
+    "fcf_yield": 0.0652,
+    "roe": 0.0263,
+    "debt_equity": 0.4912,
+    "market_cap": 21986764800,
+    "name": "Tyson Foods, Inc.",
+    "sector": "Consumer Defensive"
   },
   "USB": {
     "pe": 10.42,
@@ -4989,31 +4989,20 @@
     "fcf_yield": null,
     "roe": 0.1284,
     "debt_equity": null,
-    "market_cap": 83449872384,
+    "market_cap": 83457662976,
     "name": "U.S. Bancorp",
     "sector": "Financial Services"
   },
   "UBER": {
-    "pe": 36.22,
+    "pe": 36.28,
     "eps_growth": -0.92,
     "rev_growth": 0.096,
-    "fcf_yield": 0.059,
+    "fcf_yield": 0.0589,
     "roe": 0.1233,
     "debt_equity": 0.6124,
-    "market_cap": 125719666688,
+    "market_cap": 125923852288,
     "name": "Uber Technologies, Inc.",
     "sector": "Technology"
-  },
-  "UDR": {
-    "pe": 18.2,
-    "eps_growth": 4.626,
-    "rev_growth": -0.036,
-    "fcf_yield": 0.06,
-    "roe": 0.1846,
-    "debt_equity": 1.5114,
-    "market_cap": 14007736320,
-    "name": "UDR, Inc.",
-    "sector": "Real Estate"
   },
   "ULTA": {
     "pe": 22.32,
@@ -5026,14 +5015,25 @@
     "name": "Ulta Beauty, Inc.",
     "sector": "Consumer Cyclical"
   },
+  "UDR": {
+    "pe": 18.26,
+    "eps_growth": 4.626,
+    "rev_growth": -0.036,
+    "fcf_yield": 0.0598,
+    "roe": 0.1846,
+    "debt_equity": 1.5114,
+    "market_cap": 14051295232,
+    "name": "UDR, Inc.",
+    "sector": "Real Estate"
+  },
   "UNP": {
-    "pe": 22.62,
+    "pe": 22.54,
     "eps_growth": 0.159,
     "rev_growth": 0.153,
     "fcf_yield": 0.0294,
     "roe": 0.3875,
     "debt_equity": 1.413,
-    "market_cap": 172308856832,
+    "market_cap": 172392054784,
     "name": "Union Pacific Corporation",
     "sector": "Industrials"
   },
@@ -5048,37 +5048,59 @@
     "name": "United Airlines Holdings, Inc.",
     "sector": "Industrials"
   },
-  "URI": {
-    "pe": 25.19,
-    "eps_growth": 0.354,
-    "rev_growth": 0.157,
-    "fcf_yield": 0.0299,
-    "roe": 0.3056,
-    "debt_equity": 1.6366,
-    "market_cap": 70667255808,
-    "name": "United Rentals, Inc.",
-    "sector": "Industrials"
-  },
   "UPS": {
-    "pe": 22.03,
+    "pe": 22.01,
     "eps_growth": -0.116,
     "rev_growth": 0.067,
-    "fcf_yield": 0.0638,
+    "fcf_yield": 0.0639,
     "roe": 0.2864,
     "debt_equity": 2.0312,
-    "market_cap": 98114822144,
+    "market_cap": 98029666304,
     "name": "United Parcel Service, Inc.",
     "sector": "Industrials"
   },
+  "URI": {
+    "pe": 25.14,
+    "eps_growth": 0.354,
+    "rev_growth": 0.157,
+    "fcf_yield": 0.03,
+    "roe": 0.3056,
+    "debt_equity": 1.6366,
+    "market_cap": 70542188544,
+    "name": "United Rentals, Inc.",
+    "sector": "Industrials"
+  },
   "UHS": {
-    "pe": 8.15,
+    "pe": 8.17,
     "eps_growth": -0.109,
     "rev_growth": 0.053,
-    "fcf_yield": 0.0654,
+    "fcf_yield": 0.0653,
     "roe": 0.1974,
     "debt_equity": 0.7978,
-    "market_cap": 11386004480,
+    "market_cap": 11418001408,
     "name": "Universal Health Services, Inc.",
+    "sector": "Healthcare"
+  },
+  "VLO": {
+    "pe": 8.31,
+    "eps_growth": null,
+    "rev_growth": 0.465,
+    "fcf_yield": 0.1234,
+    "roe": 0.4687,
+    "debt_equity": 0.3539,
+    "market_cap": 101937831936,
+    "name": "Valero Energy Corporation",
+    "sector": "Energy"
+  },
+  "VEEV": {
+    "pe": 42.34,
+    "eps_growth": 0.3,
+    "rev_growth": 0.175,
+    "fcf_yield": 0.028,
+    "roe": 0.1428,
+    "debt_equity": 0.0182,
+    "market_cap": 44934942720,
+    "name": "Veeva Systems Inc.",
     "sector": "Healthcare"
   },
   "UNH": {
@@ -5088,51 +5110,29 @@
     "fcf_yield": 0.0844,
     "roe": 0.1577,
     "debt_equity": 0.7043,
-    "market_cap": 313939427328,
+    "market_cap": 313921536000,
     "name": "UnitedHealth Group Incorporated",
     "sector": "Healthcare"
   },
-  "VEEV": {
-    "pe": 42.4,
-    "eps_growth": 0.3,
-    "rev_growth": 0.175,
-    "fcf_yield": 0.028,
-    "roe": 0.1428,
-    "debt_equity": 0.0182,
-    "market_cap": 44998807552,
-    "name": "Veeva Systems Inc.",
-    "sector": "Healthcare"
-  },
   "VTR": {
-    "pe": 178.48,
+    "pe": 179.1,
     "eps_growth": -0.091,
     "rev_growth": 0.215,
-    "fcf_yield": 0.0301,
+    "fcf_yield": 0.03,
     "roe": 0.0186,
     "debt_equity": 0.7746,
-    "market_cap": 49079783424,
+    "market_cap": 49249005568,
     "name": "Ventas, Inc.",
     "sector": "Real Estate"
   },
-  "VLO": {
-    "pe": 8.36,
-    "eps_growth": null,
-    "rev_growth": 0.465,
-    "fcf_yield": 0.1227,
-    "roe": 0.4687,
-    "debt_equity": 0.3539,
-    "market_cap": 102481657856,
-    "name": "Valero Energy Corporation",
-    "sector": "Energy"
-  },
   "VLTO": {
-    "pe": 29.29,
+    "pe": 29.27,
     "eps_growth": 0.084,
     "rev_growth": 0.075,
     "fcf_yield": 0.0267,
     "roe": 0.3296,
     "debt_equity": 0.9669,
-    "market_cap": 28632381440,
+    "market_cap": 28605636608,
     "name": "Veralto Corp",
     "sector": "Industrials"
   },
@@ -5158,17 +5158,6 @@
     "name": "Verisk Analytics, Inc.",
     "sector": "Industrials"
   },
-  "VZ": {
-    "pe": 13.04,
-    "eps_growth": 0.068,
-    "rev_growth": 0.015,
-    "fcf_yield": 0.0751,
-    "roe": 0.1579,
-    "debt_equity": 1.8202,
-    "market_cap": 212949467136,
-    "name": "Verizon Communications Inc.",
-    "sector": "Communication Services"
-  },
   "VRTX": {
     "pe": 34.18,
     "eps_growth": -0.39,
@@ -5180,16 +5169,16 @@
     "name": "Vertex Pharmaceuticals Incorpor",
     "sector": "Healthcare"
   },
-  "VRT": {
-    "pe": 34.78,
-    "eps_growth": 0.912,
-    "rev_growth": 0.612,
-    "fcf_yield": 0.0413,
-    "roe": 0.4657,
-    "debt_equity": 0.6101,
-    "market_cap": 71655890944,
-    "name": "Vertiv Holdings, LLC",
-    "sector": "Industrials"
+  "VZ": {
+    "pe": 13.02,
+    "eps_growth": 0.068,
+    "rev_growth": 0.015,
+    "fcf_yield": 0.0752,
+    "roe": 0.1579,
+    "debt_equity": 1.8202,
+    "market_cap": 212576452608,
+    "name": "Verizon Communications Inc.",
+    "sector": "Communication Services"
   },
   "VTRS": {
     "pe": null,
@@ -5202,93 +5191,104 @@
     "name": "Viatris Inc.",
     "sector": "Healthcare"
   },
+  "VRT": {
+    "pe": 34.68,
+    "eps_growth": 0.912,
+    "rev_growth": 0.612,
+    "fcf_yield": 0.0415,
+    "roe": 0.4657,
+    "debt_equity": 0.6101,
+    "market_cap": 71447961600,
+    "name": "Vertiv Holdings, LLC",
+    "sector": "Industrials"
+  },
   "VICI": {
-    "pe": 11.24,
+    "pe": 11.26,
     "eps_growth": -0.563,
     "rev_growth": 0.058,
     "fcf_yield": 0.0142,
     "roe": 0.0828,
     "debt_equity": 0.6055,
-    "market_cap": 26486614016,
+    "market_cap": 26525151232,
     "name": "VICI Properties Inc.",
     "sector": "Real Estate"
   },
-  "V": {
-    "pe": 35.88,
-    "eps_growth": 0.219,
-    "rev_growth": 0.132,
-    "fcf_yield": 0.0252,
-    "roe": 0.6351,
-    "debt_equity": 0.6357,
-    "market_cap": 832763789312,
-    "name": "Visa Inc.",
-    "sector": "Financial Services"
-  },
-  "VST": {
-    "pe": 20.12,
-    "eps_growth": 0.846,
-    "rev_growth": 0.277,
-    "fcf_yield": 0.0179,
-    "roe": 0.4633,
-    "debt_equity": 3.3681,
-    "market_cap": 50529083392,
-    "name": "Vistra Corp.",
-    "sector": "Utilities"
-  },
-  "VMRK": {
-    "pe": null,
-    "eps_growth": null,
-    "rev_growth": 0.551,
-    "fcf_yield": 0.0304,
-    "roe": -0.0039,
-    "debt_equity": 0.476,
-    "market_cap": 53093068800,
-    "name": "Vivmark Residential",
-    "sector": "Real Estate"
-  },
   "VMC": {
-    "pe": 34.0,
+    "pe": 33.87,
     "eps_growth": -0.007,
     "rev_growth": -0.047,
     "fcf_yield": 0.0193,
     "roe": 0.1288,
     "debt_equity": 0.6313,
-    "market_cap": 36873994240,
+    "market_cap": 36737306624,
     "name": "Vulcan Materials Company (Holdi",
     "sector": "Basic Materials"
   },
-  "WRB": {
-    "pe": 15.82,
-    "eps_growth": -0.109,
-    "rev_growth": -0.008,
-    "fcf_yield": 0.0897,
-    "roe": 0.1926,
-    "debt_equity": 0.3222,
-    "market_cap": 27796809728,
-    "name": "W.R. Berkley Corporation",
+  "V": {
+    "pe": 35.94,
+    "eps_growth": 0.219,
+    "rev_growth": 0.132,
+    "fcf_yield": 0.0252,
+    "roe": 0.6351,
+    "debt_equity": 0.6357,
+    "market_cap": 834106097664,
+    "name": "Visa Inc.",
     "sector": "Financial Services"
   },
-  "GWW": {
-    "pe": 31.48,
-    "eps_growth": 1.029,
-    "rev_growth": 0.113,
-    "fcf_yield": 0.0199,
-    "roe": 0.5233,
-    "debt_equity": 0.6475,
-    "market_cap": 67066884096,
-    "name": "W.W. Grainger, Inc.",
-    "sector": "Industrials"
+  "VMRK": {
+    "pe": null,
+    "eps_growth": null,
+    "rev_growth": 0.551,
+    "fcf_yield": 0.0303,
+    "roe": -0.0039,
+    "debt_equity": 0.476,
+    "market_cap": 53244153856,
+    "name": "Vivmark Residential",
+    "sector": "Real Estate"
   },
   "VYLR": {
-    "pe": 337.77,
+    "pe": 338.4,
     "eps_growth": null,
     "rev_growth": -0.061,
     "fcf_yield": 0.0463,
     "roe": 0.035,
     "debt_equity": 0.301,
-    "market_cap": 45079658496,
+    "market_cap": 45163069440,
     "name": "Vylor Inc.",
     "sector": "Financial Services"
+  },
+  "VST": {
+    "pe": 20.1,
+    "eps_growth": 0.846,
+    "rev_growth": 0.277,
+    "fcf_yield": 0.0179,
+    "roe": 0.4633,
+    "debt_equity": 3.3681,
+    "market_cap": 50481569792,
+    "name": "Vistra Corp.",
+    "sector": "Utilities"
+  },
+  "WRB": {
+    "pe": 15.83,
+    "eps_growth": -0.109,
+    "rev_growth": -0.008,
+    "fcf_yield": 0.0896,
+    "roe": 0.1926,
+    "debt_equity": 0.3222,
+    "market_cap": 27811672064,
+    "name": "W.R. Berkley Corporation",
+    "sector": "Financial Services"
+  },
+  "GWW": {
+    "pe": 31.49,
+    "eps_growth": 1.029,
+    "rev_growth": 0.113,
+    "fcf_yield": 0.0198,
+    "roe": 0.5233,
+    "debt_equity": 0.6475,
+    "market_cap": 67092164608,
+    "name": "W.W. Grainger, Inc.",
+    "sector": "Industrials"
   },
   "WMT": {
     "pe": 45.18,
@@ -5302,91 +5302,69 @@
     "sector": "Consumer Defensive"
   },
   "WAB": {
-    "pe": 36.16,
+    "pe": 36.13,
     "eps_growth": 0.337,
     "rev_growth": 0.081,
     "fcf_yield": 0.0254,
     "roe": 0.1224,
     "debt_equity": 0.5961,
-    "market_cap": 48840560640,
+    "market_cap": 48801964032,
     "name": "Westinghouse Air Brake Technolo",
     "sector": "Industrials"
   },
   "DIS": {
-    "pe": 24.16,
+    "pe": 24.2,
     "eps_growth": 1.073,
     "rev_growth": 0.155,
-    "fcf_yield": 0.0321,
+    "fcf_yield": 0.032,
     "roe": 0.0913,
     "debt_equity": 0.4034,
-    "market_cap": 232360345600,
+    "market_cap": 232753217536,
     "name": "Walt Disney Company (The)",
     "sector": "Communication Services"
   },
-  "WM": {
-    "pe": 31.68,
-    "eps_growth": 0.376,
-    "rev_growth": 0.063,
-    "fcf_yield": 0.0258,
-    "roe": 0.3168,
-    "debt_equity": 2.3725,
-    "market_cap": 95981117440,
-    "name": "Waste Management, Inc.",
-    "sector": "Industrials"
-  },
-  "WFC": {
-    "pe": 11.19,
-    "eps_growth": 0.127,
-    "rev_growth": 0.004,
-    "fcf_yield": null,
-    "roe": 0.1291,
-    "debt_equity": null,
-    "market_cap": 239412559872,
-    "name": "Wells Fargo & Company",
-    "sector": "Financial Services"
-  },
-  "WELL": {
-    "pe": 112.92,
-    "eps_growth": 0.303,
-    "rev_growth": 0.384,
-    "fcf_yield": 0.0444,
-    "roe": 0.0392,
-    "debt_equity": 0.4249,
-    "market_cap": 195507027968,
-    "name": "Welltower Inc.",
-    "sector": "Real Estate"
-  },
-  "WST": {
-    "pe": 44.54,
-    "eps_growth": 0.573,
-    "rev_growth": 0.087,
-    "fcf_yield": 0.013,
-    "roe": 0.2123,
-    "debt_equity": 0.1057,
-    "market_cap": 26618875904,
-    "name": "West Pharmaceutical Services, I",
-    "sector": "Healthcare"
-  },
-  "WEC": {
-    "pe": 21.41,
-    "eps_growth": 0.422,
-    "rev_growth": 0.089,
-    "fcf_yield": -0.0508,
-    "roe": 0.1249,
-    "debt_equity": 1.5439,
-    "market_cap": 38742134784,
-    "name": "WEC Energy Group, Inc.",
-    "sector": "Utilities"
-  },
   "WAT": {
-    "pe": 203.17,
+    "pe": 203.4,
     "eps_growth": -0.67,
     "rev_growth": 1.209,
     "fcf_yield": -0.0035,
     "roe": 0.0112,
     "debt_equity": 0.3607,
-    "market_cap": 47725535232,
+    "market_cap": 47778611200,
     "name": "Waters Corporation",
+    "sector": "Healthcare"
+  },
+  "WM": {
+    "pe": 31.7,
+    "eps_growth": 0.376,
+    "rev_growth": 0.063,
+    "fcf_yield": 0.0258,
+    "roe": 0.3168,
+    "debt_equity": 2.3725,
+    "market_cap": 96036782080,
+    "name": "Waste Management, Inc.",
+    "sector": "Industrials"
+  },
+  "WEC": {
+    "pe": 21.43,
+    "eps_growth": 0.422,
+    "rev_growth": 0.089,
+    "fcf_yield": -0.0507,
+    "roe": 0.1249,
+    "debt_equity": 1.5439,
+    "market_cap": 38775033856,
+    "name": "WEC Energy Group, Inc.",
+    "sector": "Utilities"
+  },
+  "WST": {
+    "pe": 44.7,
+    "eps_growth": 0.573,
+    "rev_growth": 0.087,
+    "fcf_yield": 0.0131,
+    "roe": 0.2123,
+    "debt_equity": 0.1057,
+    "market_cap": 26719188992,
+    "name": "West Pharmaceutical Services, I",
     "sector": "Healthcare"
   },
   "WDC": {
@@ -5400,49 +5378,60 @@
     "name": "Western Digital Corporation",
     "sector": "Technology"
   },
+  "WFC": {
+    "pe": 11.2,
+    "eps_growth": 0.127,
+    "rev_growth": 0.004,
+    "fcf_yield": null,
+    "roe": 0.1291,
+    "debt_equity": null,
+    "market_cap": 239667724288,
+    "name": "Wells Fargo & Company",
+    "sector": "Financial Services"
+  },
+  "WELL": {
+    "pe": 113.06,
+    "eps_growth": 0.303,
+    "rev_growth": 0.384,
+    "fcf_yield": 0.0443,
+    "roe": 0.0392,
+    "debt_equity": 0.4249,
+    "market_cap": 195734437888,
+    "name": "Welltower Inc.",
+    "sector": "Real Estate"
+  },
   "WY": {
-    "pe": 30.78,
+    "pe": 30.73,
     "eps_growth": -0.273,
     "rev_growth": 0.084,
-    "fcf_yield": 0.0417,
+    "fcf_yield": 0.0418,
     "roe": 0.0481,
     "debt_equity": 0.5731,
-    "market_cap": 13967469568,
+    "market_cap": 13945860096,
     "name": "Weyerhaeuser Company",
     "sector": "Real Estate"
   },
   "WSM": {
-    "pe": 17.43,
+    "pe": 17.41,
     "eps_growth": 0.214,
     "rev_growth": 0.058,
-    "fcf_yield": 0.0484,
+    "fcf_yield": 0.0485,
     "roe": 0.5717,
     "debt_equity": 0.7006,
-    "market_cap": 20754259968,
+    "market_cap": 20730261504,
     "name": "Williams-Sonoma, Inc.",
     "sector": "Consumer Cyclical"
   },
   "WMB": {
-    "pe": 28.79,
+    "pe": 28.77,
     "eps_growth": 0.059,
     "rev_growth": 0.123,
     "fcf_yield": -0.0305,
     "roe": 0.1831,
     "debt_equity": 1.5788,
-    "market_cap": 93590159360,
+    "market_cap": 93527646208,
     "name": "Williams Companies, Inc. (The)",
     "sector": "Energy"
-  },
-  "WTW": {
-    "pe": 21.85,
-    "eps_growth": 0.044,
-    "rev_growth": 0.075,
-    "fcf_yield": 0.0455,
-    "roe": 0.2018,
-    "debt_equity": 0.9054,
-    "market_cap": 32800391168,
-    "name": "Willis Towers Watson Public Lim",
-    "sector": "Financial Services"
   },
   "WDAY": {
     "pe": 33.81,
@@ -5455,16 +5444,16 @@
     "name": "Workday, Inc.",
     "sector": "Technology"
   },
-  "XEL": {
-    "pe": 18.7,
-    "eps_growth": 0.727,
-    "rev_growth": 0.066,
-    "fcf_yield": -0.1621,
-    "roe": 0.1144,
-    "debt_equity": 1.6765,
-    "market_cap": 51491168256,
-    "name": "Xcel Energy Inc.",
-    "sector": "Utilities"
+  "WTW": {
+    "pe": 21.85,
+    "eps_growth": 0.044,
+    "rev_growth": 0.075,
+    "fcf_yield": 0.0455,
+    "roe": 0.2018,
+    "debt_equity": 0.9054,
+    "market_cap": 32800391168,
+    "name": "Willis Towers Watson Public Lim",
+    "sector": "Financial Services"
   },
   "WYNN": {
     "pe": 22.84,
@@ -5477,27 +5466,38 @@
     "name": "Wynn Resorts, Limited",
     "sector": "Consumer Cyclical"
   },
-  "XYL": {
-    "pe": 21.83,
-    "eps_growth": 0.344,
-    "rev_growth": -0.03,
-    "fcf_yield": 0.0536,
-    "roe": 0.0976,
-    "debt_equity": 0.2879,
-    "market_cap": 22580283392,
-    "name": "Xylem Inc.",
-    "sector": "Industrials"
+  "XEL": {
+    "pe": 18.7,
+    "eps_growth": 0.727,
+    "rev_growth": 0.066,
+    "fcf_yield": -0.1621,
+    "roe": 0.1144,
+    "debt_equity": 1.6765,
+    "market_cap": 51491168256,
+    "name": "Xcel Energy Inc.",
+    "sector": "Utilities"
   },
   "YUM": {
-    "pe": 13.51,
+    "pe": 13.52,
     "eps_growth": 3.199,
     "rev_growth": 0.038,
     "fcf_yield": 0.0295,
     "roe": null,
     "debt_equity": null,
-    "market_cap": 45019168768,
+    "market_cap": 45035266048,
     "name": "Yum! Brands, Inc.",
     "sector": "Consumer Cyclical"
+  },
+  "XYL": {
+    "pe": 21.84,
+    "eps_growth": 0.344,
+    "rev_growth": -0.03,
+    "fcf_yield": 0.0536,
+    "roe": 0.0976,
+    "debt_equity": 0.2879,
+    "market_cap": 22591750144,
+    "name": "Xylem Inc.",
+    "sector": "Industrials"
   },
   "ZBRA": {
     "pe": 26.35,
@@ -5510,26 +5510,26 @@
     "name": "Zebra Technologies Corporation",
     "sector": "Technology"
   },
-  "ZBH": {
-    "pe": 27.42,
-    "eps_growth": -0.138,
-    "rev_growth": 0.031,
-    "fcf_yield": 0.0714,
-    "roe": 0.0603,
-    "debt_equity": 0.6017,
-    "market_cap": 20185821184,
-    "name": "Zimmer Biomet Holdings, Inc.",
-    "sector": "Healthcare"
-  },
   "ZTS": {
-    "pe": 14.28,
+    "pe": 14.35,
     "eps_growth": -0.118,
     "rev_growth": -0.013,
-    "fcf_yield": 0.0602,
+    "fcf_yield": 0.0599,
     "roe": 0.5763,
     "debt_equity": 2.8026,
-    "market_cap": 34106179584,
+    "market_cap": 34272768000,
     "name": "Zoetis Inc.",
+    "sector": "Healthcare"
+  },
+  "ZBH": {
+    "pe": 27.41,
+    "eps_growth": -0.138,
+    "rev_growth": 0.031,
+    "fcf_yield": 0.0715,
+    "roe": 0.0603,
+    "debt_equity": 0.6017,
+    "market_cap": 20180142080,
+    "name": "Zimmer Biomet Holdings, Inc.",
     "sector": "Healthcare"
   }
 }
