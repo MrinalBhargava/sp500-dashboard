@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T02:05:12Z",
+  "lastUpdated": "2026-12-29T02:20:11Z",
   "marketStatus": "after-hours",
   "totalStocks": 503,
   "topPick": {
@@ -17142,59 +17142,11 @@
     }
   ],
   "sectors": {
-    "Energy": {
+    "Health Care": {
       "avgScore": null,
-      "topStock": "APA",
-      "stockCount": 22,
-      "etf": "XLE",
-      "etfReturn1m": null,
-      "etfReturn3m": null
-    },
-    "Consumer Staples": {
-      "avgScore": null,
-      "topStock": "MO",
-      "stockCount": 33,
-      "etf": "XLP",
-      "etfReturn1m": null,
-      "etfReturn3m": null
-    },
-    "Consumer Discretionary": {
-      "avgScore": null,
-      "topStock": "ABNB",
-      "stockCount": 48,
-      "etf": "XLY",
-      "etfReturn1m": null,
-      "etfReturn3m": null
-    },
-    "Utilities": {
-      "avgScore": null,
-      "topStock": "LNT",
-      "stockCount": 30,
-      "etf": "XLU",
-      "etfReturn1m": null,
-      "etfReturn3m": null
-    },
-    "Real Estate": {
-      "avgScore": null,
-      "topStock": "AMT",
-      "stockCount": 29,
-      "etf": "XLRE",
-      "etfReturn1m": null,
-      "etfReturn3m": null
-    },
-    "Financials": {
-      "avgScore": null,
-      "topStock": "AFL",
-      "stockCount": 77,
-      "etf": "XLF",
-      "etfReturn1m": null,
-      "etfReturn3m": null
-    },
-    "Materials": {
-      "avgScore": null,
-      "topStock": "APD",
-      "stockCount": 23,
-      "etf": "XLB",
+      "topStock": "ABT",
+      "stockCount": 60,
+      "etf": "XLV",
       "etfReturn1m": null,
       "etfReturn3m": null
     },
@@ -17214,19 +17166,67 @@
       "etfReturn1m": null,
       "etfReturn3m": null
     },
+    "Materials": {
+      "avgScore": null,
+      "topStock": "APD",
+      "stockCount": 23,
+      "etf": "XLB",
+      "etfReturn1m": null,
+      "etfReturn3m": null
+    },
+    "Financials": {
+      "avgScore": null,
+      "topStock": "AFL",
+      "stockCount": 77,
+      "etf": "XLF",
+      "etfReturn1m": null,
+      "etfReturn3m": null
+    },
+    "Energy": {
+      "avgScore": null,
+      "topStock": "APA",
+      "stockCount": 22,
+      "etf": "XLE",
+      "etfReturn1m": null,
+      "etfReturn3m": null
+    },
+    "Consumer Staples": {
+      "avgScore": null,
+      "topStock": "MO",
+      "stockCount": 33,
+      "etf": "XLP",
+      "etfReturn1m": null,
+      "etfReturn3m": null
+    },
+    "Real Estate": {
+      "avgScore": null,
+      "topStock": "AMT",
+      "stockCount": 29,
+      "etf": "XLRE",
+      "etfReturn1m": null,
+      "etfReturn3m": null
+    },
+    "Utilities": {
+      "avgScore": null,
+      "topStock": "LNT",
+      "stockCount": 30,
+      "etf": "XLU",
+      "etfReturn1m": null,
+      "etfReturn3m": null
+    },
+    "Consumer Discretionary": {
+      "avgScore": null,
+      "topStock": "ABNB",
+      "stockCount": 48,
+      "etf": "XLY",
+      "etfReturn1m": null,
+      "etfReturn3m": null
+    },
     "Industrials": {
       "avgScore": null,
       "topStock": "MMM",
       "stockCount": 83,
       "etf": "XLI",
-      "etfReturn1m": null,
-      "etfReturn3m": null
-    },
-    "Health Care": {
-      "avgScore": null,
-      "topStock": "ABT",
-      "stockCount": 60,
-      "etf": "XLV",
       "etfReturn1m": null,
       "etfReturn3m": null
     }
