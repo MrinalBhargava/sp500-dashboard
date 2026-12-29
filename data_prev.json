@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T03:50:11Z",
+  "lastUpdated": "2026-12-29T04:05:12Z",
   "marketStatus": "after-hours",
   "totalStocks": 503,
   "topPick": {
@@ -17142,13 +17142,21 @@
     }
   ],
   "sectors": {
-    "Financials": {
-      "avgScore": 50.9,
-      "topStock": "CBOE",
-      "stockCount": 77,
-      "etf": "XLF",
-      "etfReturn1m": -1.68,
-      "etfReturn3m": 4.05
+    "Health Care": {
+      "avgScore": 51.7,
+      "topStock": "REGN",
+      "stockCount": 60,
+      "etf": "XLV",
+      "etfReturn1m": -1.15,
+      "etfReturn3m": 6.65
+    },
+    "Utilities": {
+      "avgScore": 48.0,
+      "topStock": "AWK",
+      "stockCount": 30,
+      "etf": "XLU",
+      "etfReturn1m": 0.59,
+      "etfReturn3m": 10.77
     },
     "Consumer Discretionary": {
       "avgScore": 49.5,
@@ -17166,13 +17174,13 @@
       "etfReturn1m": 2.81,
       "etfReturn3m": 0.64
     },
-    "Information Technology": {
-      "avgScore": 50.0,
-      "topStock": "GEN",
-      "stockCount": 76,
-      "etf": "XLK",
-      "etfReturn1m": 4.65,
-      "etfReturn3m": -13.83
+    "Consumer Staples": {
+      "avgScore": null,
+      "topStock": "CLX",
+      "stockCount": 33,
+      "etf": "XLP",
+      "etfReturn1m": -2.69,
+      "etfReturn3m": 10.19
     },
     "Materials": {
       "avgScore": 47.8,
@@ -17182,22 +17190,6 @@
       "etfReturn1m": -3.58,
       "etfReturn3m": 2.41
     },
-    "Communication Services": {
-      "avgScore": 53.5,
-      "topStock": "FOX",
-      "stockCount": 22,
-      "etf": "XLC",
-      "etfReturn1m": 9.21,
-      "etfReturn3m": 5.3
-    },
-    "Consumer Staples": {
-      "avgScore": null,
-      "topStock": "CLX",
-      "stockCount": 33,
-      "etf": "XLP",
-      "etfReturn1m": -2.69,
-      "etfReturn3m": 10.19
-    },
     "Energy": {
       "avgScore": 56.3,
       "topStock": "COP",
@@ -17206,21 +17198,29 @@
       "etfReturn1m": 1.7,
       "etfReturn3m": 1.91
     },
-    "Health Care": {
-      "avgScore": 51.7,
-      "topStock": "REGN",
-      "stockCount": 60,
-      "etf": "XLV",
-      "etfReturn1m": -1.15,
-      "etfReturn3m": 6.65
+    "Information Technology": {
+      "avgScore": 50.0,
+      "topStock": "GEN",
+      "stockCount": 76,
+      "etf": "XLK",
+      "etfReturn1m": 4.65,
+      "etfReturn3m": -13.83
     },
-    "Utilities": {
-      "avgScore": 48.0,
-      "topStock": "AWK",
-      "stockCount": 30,
-      "etf": "XLU",
-      "etfReturn1m": 0.59,
-      "etfReturn3m": 10.77
+    "Communication Services": {
+      "avgScore": 53.5,
+      "topStock": "FOX",
+      "stockCount": 22,
+      "etf": "XLC",
+      "etfReturn1m": 9.21,
+      "etfReturn3m": 5.3
+    },
+    "Financials": {
+      "avgScore": 50.9,
+      "topStock": "CBOE",
+      "stockCount": 77,
+      "etf": "XLF",
+      "etfReturn1m": -1.68,
+      "etfReturn3m": 4.05
     },
     "Real Estate": {
       "avgScore": 47.9,
