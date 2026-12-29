@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T01:35:11Z",
+  "lastUpdated": "2026-12-29T01:50:11Z",
   "marketStatus": "after-hours",
   "totalStocks": 503,
   "topPick": {
@@ -17142,6 +17142,14 @@
     }
   ],
   "sectors": {
+    "Real Estate": {
+      "avgScore": null,
+      "topStock": "AMT",
+      "stockCount": 29,
+      "etf": "XLRE",
+      "etfReturn1m": null,
+      "etfReturn3m": null
+    },
     "Communication Services": {
       "avgScore": null,
       "topStock": "GOOGL",
@@ -17158,14 +17166,6 @@
       "etfReturn1m": null,
       "etfReturn3m": null
     },
-    "Consumer Staples": {
-      "avgScore": null,
-      "topStock": "MO",
-      "stockCount": 33,
-      "etf": "XLP",
-      "etfReturn1m": null,
-      "etfReturn3m": null
-    },
     "Energy": {
       "avgScore": null,
       "topStock": "APA",
@@ -17174,27 +17174,19 @@
       "etfReturn1m": null,
       "etfReturn3m": null
     },
+    "Financials": {
+      "avgScore": null,
+      "topStock": "AFL",
+      "stockCount": 77,
+      "etf": "XLF",
+      "etfReturn1m": null,
+      "etfReturn3m": null
+    },
     "Materials": {
       "avgScore": null,
       "topStock": "APD",
       "stockCount": 23,
       "etf": "XLB",
-      "etfReturn1m": null,
-      "etfReturn3m": null
-    },
-    "Utilities": {
-      "avgScore": null,
-      "topStock": "LNT",
-      "stockCount": 30,
-      "etf": "XLU",
-      "etfReturn1m": null,
-      "etfReturn3m": null
-    },
-    "Industrials": {
-      "avgScore": null,
-      "topStock": "MMM",
-      "stockCount": 83,
-      "etf": "XLI",
       "etfReturn1m": null,
       "etfReturn3m": null
     },
@@ -17214,19 +17206,27 @@
       "etfReturn1m": null,
       "etfReturn3m": null
     },
-    "Financials": {
+    "Consumer Staples": {
       "avgScore": null,
-      "topStock": "AFL",
-      "stockCount": 77,
-      "etf": "XLF",
+      "topStock": "MO",
+      "stockCount": 33,
+      "etf": "XLP",
       "etfReturn1m": null,
       "etfReturn3m": null
     },
-    "Real Estate": {
+    "Industrials": {
       "avgScore": null,
-      "topStock": "AMT",
-      "stockCount": 29,
-      "etf": "XLRE",
+      "topStock": "MMM",
+      "stockCount": 83,
+      "etf": "XLI",
+      "etfReturn1m": null,
+      "etfReturn3m": null
+    },
+    "Utilities": {
+      "avgScore": null,
+      "topStock": "LNT",
+      "stockCount": 30,
+      "etf": "XLU",
       "etfReturn1m": null,
       "etfReturn3m": null
     }
