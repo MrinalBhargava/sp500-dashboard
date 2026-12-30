@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T21:52:08Z",
+  "lastUpdated": "2026-12-30T21:58:27Z",
   "marketStatus": "after-hours",
   "totalStocks": 503,
   "topPick": {
@@ -1037,7 +1037,7 @@
       "momentumScore": 83.3,
       "sectorScore": 97.4,
       "rank": 30,
-      "prevRank": 32,
+      "prevRank": 30,
       "signals": {
         "rsi": 50.1,
         "macd": "bullish",
@@ -1071,7 +1071,7 @@
       "momentumScore": 52.8,
       "sectorScore": 63.6,
       "rank": 31,
-      "prevRank": 30,
+      "prevRank": 31,
       "signals": {
         "rsi": 42.0,
         "macd": "bullish",
@@ -1105,7 +1105,7 @@
       "momentumScore": 88.2,
       "sectorScore": 100.0,
       "rank": 32,
-      "prevRank": 31,
+      "prevRank": 32,
       "signals": {
         "rsi": 54.6,
         "macd": "bearish",
@@ -2839,7 +2839,7 @@
       "momentumScore": 78.1,
       "sectorScore": 86.2,
       "rank": 83,
-      "prevRank": 87,
+      "prevRank": 83,
       "signals": {
         "rsi": 65.7,
         "macd": "bullish",
@@ -2873,7 +2873,7 @@
       "momentumScore": 80.8,
       "sectorScore": 81.7,
       "rank": 84,
-      "prevRank": 83,
+      "prevRank": 84,
       "signals": {
         "rsi": 48.4,
         "macd": "bullish",
@@ -2907,7 +2907,7 @@
       "momentumScore": 89.7,
       "sectorScore": 100.0,
       "rank": 85,
-      "prevRank": 84,
+      "prevRank": 85,
       "signals": {
         "rsi": 62.5,
         "macd": "bullish",
@@ -2941,7 +2941,7 @@
       "momentumScore": 71.8,
       "sectorScore": 76.3,
       "rank": 86,
-      "prevRank": 85,
+      "prevRank": 86,
       "signals": {
         "rsi": 56.4,
         "macd": "bullish",
@@ -2975,7 +2975,7 @@
       "momentumScore": 79.9,
       "sectorScore": 87.9,
       "rank": 87,
-      "prevRank": 86,
+      "prevRank": 87,
       "signals": {
         "rsi": 41.7,
         "macd": "bearish",
@@ -3553,7 +3553,7 @@
       "momentumScore": 57.8,
       "sectorScore": 59.1,
       "rank": 104,
-      "prevRank": 106,
+      "prevRank": 104,
       "signals": {
         "rsi": 47.8,
         "macd": "bullish",
@@ -3587,7 +3587,7 @@
       "momentumScore": 74.3,
       "sectorScore": 90.9,
       "rank": 105,
-      "prevRank": 104,
+      "prevRank": 105,
       "signals": {
         "rsi": 60.9,
         "macd": "bullish",
@@ -3621,7 +3621,7 @@
       "momentumScore": 76.0,
       "sectorScore": 85.0,
       "rank": 106,
-      "prevRank": 105,
+      "prevRank": 106,
       "signals": {
         "rsi": 37.9,
         "macd": "bearish",
@@ -5661,7 +5661,7 @@
       "momentumScore": 51.8,
       "sectorScore": 61.8,
       "rank": 166,
-      "prevRank": 168,
+      "prevRank": 166,
       "signals": {
         "rsi": 56.6,
         "macd": "bullish",
@@ -5695,7 +5695,7 @@
       "momentumScore": 58.5,
       "sectorScore": 58.4,
       "rank": 167,
-      "prevRank": 166,
+      "prevRank": 167,
       "signals": {
         "rsi": 45.1,
         "macd": "bullish",
@@ -5729,7 +5729,7 @@
       "momentumScore": 68.7,
       "sectorScore": 66.7,
       "rank": 168,
-      "prevRank": 167,
+      "prevRank": 168,
       "signals": {
         "rsi": 28.2,
         "macd": "bearish",
@@ -5763,7 +5763,7 @@
       "momentumScore": 56.9,
       "sectorScore": 65.1,
       "rank": 169,
-      "prevRank": 170,
+      "prevRank": 169,
       "signals": {
         "rsi": 38.6,
         "macd": "bearish",
@@ -5797,7 +5797,7 @@
       "momentumScore": 49.1,
       "sectorScore": 63.6,
       "rank": 170,
-      "prevRank": 169,
+      "prevRank": 170,
       "signals": {
         "rsi": 40.6,
         "macd": "bullish",
@@ -7395,7 +7395,7 @@
       "momentumScore": 53.8,
       "sectorScore": 62.3,
       "rank": 217,
-      "prevRank": 222,
+      "prevRank": 217,
       "signals": {
         "rsi": 38.8,
         "macd": "bullish",
@@ -7429,7 +7429,7 @@
       "momentumScore": 82.6,
       "sectorScore": 53.3,
       "rank": 218,
-      "prevRank": 217,
+      "prevRank": 218,
       "signals": {
         "rsi": 62.4,
         "macd": "bullish",
@@ -7463,7 +7463,7 @@
       "momentumScore": 66.4,
       "sectorScore": 50.0,
       "rank": 219,
-      "prevRank": 218,
+      "prevRank": 219,
       "signals": {
         "rsi": 35.3,
         "macd": "bearish",
@@ -7497,7 +7497,7 @@
       "momentumScore": 50.8,
       "sectorScore": 54.8,
       "rank": 220,
-      "prevRank": 219,
+      "prevRank": 220,
       "signals": {
         "rsi": 53.7,
         "macd": "bullish",
@@ -7531,7 +7531,7 @@
       "momentumScore": 69.0,
       "sectorScore": 56.2,
       "rank": 221,
-      "prevRank": 220,
+      "prevRank": 221,
       "signals": {
         "rsi": 67.7,
         "macd": "bullish",
@@ -7565,7 +7565,7 @@
       "momentumScore": 68.5,
       "sectorScore": 56.7,
       "rank": 222,
-      "prevRank": 221,
+      "prevRank": 222,
       "signals": {
         "rsi": 40.5,
         "macd": "bullish",
@@ -8891,7 +8891,7 @@
       "momentumScore": 55.1,
       "sectorScore": 39.8,
       "rank": 261,
-      "prevRank": 262,
+      "prevRank": 261,
       "signals": {
         "rsi": 52.1,
         "macd": "bullish",
@@ -8925,7 +8925,7 @@
       "momentumScore": 50.4,
       "sectorScore": 54.8,
       "rank": 262,
-      "prevRank": 261,
+      "prevRank": 262,
       "signals": {
         "rsi": 27.8,
         "macd": "bearish",
@@ -9163,7 +9163,7 @@
       "momentumScore": 50.1,
       "sectorScore": 41.4,
       "rank": 269,
-      "prevRank": 272,
+      "prevRank": 269,
       "signals": {
         "rsi": 44.3,
         "macd": "bullish",
@@ -9197,7 +9197,7 @@
       "momentumScore": 51.7,
       "sectorScore": 47.0,
       "rank": 270,
-      "prevRank": 269,
+      "prevRank": 270,
       "signals": {
         "rsi": 39.1,
         "macd": "bullish",
@@ -9231,7 +9231,7 @@
       "momentumScore": 42.5,
       "sectorScore": 55.8,
       "rank": 271,
-      "prevRank": 270,
+      "prevRank": 271,
       "signals": {
         "rsi": 29.8,
         "macd": "bullish",
@@ -9265,7 +9265,7 @@
       "momentumScore": 58.7,
       "sectorScore": 71.4,
       "rank": 272,
-      "prevRank": 271,
+      "prevRank": 272,
       "signals": {
         "rsi": 41.7,
         "macd": "bullish",
@@ -9503,7 +9503,7 @@
       "momentumScore": 29.6,
       "sectorScore": 46.8,
       "rank": 279,
-      "prevRank": 282,
+      "prevRank": 279,
       "signals": {
         "rsi": 40.0,
         "macd": "bullish",
@@ -9537,7 +9537,7 @@
       "momentumScore": 27.1,
       "sectorScore": 51.3,
       "rank": 280,
-      "prevRank": 279,
+      "prevRank": 280,
       "signals": {
         "rsi": 51.3,
         "macd": "bullish",
@@ -9571,7 +9571,7 @@
       "momentumScore": 40.8,
       "sectorScore": 39.4,
       "rank": 281,
-      "prevRank": 280,
+      "prevRank": 281,
       "signals": {
         "rsi": 44.4,
         "macd": "bearish",
@@ -9605,7 +9605,7 @@
       "momentumScore": 60.4,
       "sectorScore": 58.6,
       "rank": 282,
-      "prevRank": 281,
+      "prevRank": 282,
       "signals": {
         "rsi": 61.1,
         "macd": "bullish",
@@ -10999,7 +10999,7 @@
       "momentumScore": 48.3,
       "sectorScore": 68.3,
       "rank": 323,
-      "prevRank": 325,
+      "prevRank": 323,
       "signals": {
         "rsi": 46.4,
         "macd": "bullish",
@@ -11033,7 +11033,7 @@
       "momentumScore": 35.6,
       "sectorScore": 33.3,
       "rank": 324,
-      "prevRank": 323,
+      "prevRank": 324,
       "signals": {
         "rsi": 24.9,
         "macd": "bearish",
@@ -11067,7 +11067,7 @@
       "momentumScore": 35.7,
       "sectorScore": 51.9,
       "rank": 325,
-      "prevRank": 324,
+      "prevRank": 325,
       "signals": {
         "rsi": 39.3,
         "macd": "bullish",
@@ -11645,7 +11645,7 @@
       "momentumScore": 27.4,
       "sectorScore": 21.1,
       "rank": 342,
-      "prevRank": 343,
+      "prevRank": 342,
       "signals": {
         "rsi": 51.7,
         "macd": "bullish",
@@ -11679,7 +11679,7 @@
       "momentumScore": 12.8,
       "sectorScore": 18.8,
       "rank": 343,
-      "prevRank": 342,
+      "prevRank": 343,
       "signals": {
         "rsi": 34.0,
         "macd": "bullish",
@@ -11713,7 +11713,7 @@
       "momentumScore": 57.8,
       "sectorScore": 34.5,
       "rank": 344,
-      "prevRank": 348,
+      "prevRank": 344,
       "signals": {
         "rsi": 70.9,
         "macd": "bullish",
@@ -11747,7 +11747,7 @@
       "momentumScore": 38.9,
       "sectorScore": 49.4,
       "rank": 345,
-      "prevRank": 344,
+      "prevRank": 345,
       "signals": {
         "rsi": 47.1,
         "macd": "bullish",
@@ -11781,7 +11781,7 @@
       "momentumScore": 44.2,
       "sectorScore": 27.3,
       "rank": 346,
-      "prevRank": 345,
+      "prevRank": 346,
       "signals": {
         "rsi": 48.5,
         "macd": "bullish",
@@ -11815,7 +11815,7 @@
       "momentumScore": 43.9,
       "sectorScore": 43.3,
       "rank": 347,
-      "prevRank": 346,
+      "prevRank": 347,
       "signals": {
         "rsi": 32.3,
         "macd": "bullish",
@@ -11849,7 +11849,7 @@
       "momentumScore": 42.3,
       "sectorScore": 37.9,
       "rank": 348,
-      "prevRank": 347,
+      "prevRank": 348,
       "signals": {
         "rsi": 59.1,
         "macd": "bullish",
@@ -12087,7 +12087,7 @@
       "momentumScore": 23.4,
       "sectorScore": 19.5,
       "rank": 355,
-      "prevRank": 357,
+      "prevRank": 355,
       "signals": {
         "rsi": 43.5,
         "macd": "bullish",
@@ -12121,7 +12121,7 @@
       "momentumScore": 34.9,
       "sectorScore": 43.3,
       "rank": 356,
-      "prevRank": 355,
+      "prevRank": 356,
       "signals": {
         "rsi": 34.6,
         "macd": "bullish",
@@ -12155,7 +12155,7 @@
       "momentumScore": 11.2,
       "sectorScore": 43.4,
       "rank": 357,
-      "prevRank": 356,
+      "prevRank": 357,
       "signals": {
         "rsi": 50.3,
         "macd": "bullish",
@@ -15283,7 +15283,7 @@
       "momentumScore": 15.2,
       "sectorScore": 4.3,
       "rank": 449,
-      "prevRank": 450,
+      "prevRank": 449,
       "signals": {
         "rsi": 35.6,
         "macd": "bullish",
@@ -15317,7 +15317,7 @@
       "momentumScore": 15.0,
       "sectorScore": 15.6,
       "rank": 450,
-      "prevRank": 449,
+      "prevRank": 450,
       "signals": {
         "rsi": 42.5,
         "macd": "bullish",
@@ -16609,7 +16609,7 @@
       "momentumScore": 5.4,
       "sectorScore": 6.2,
       "rank": 488,
-      "prevRank": 491,
+      "prevRank": 488,
       "signals": {
         "rsi": 12.8,
         "macd": "bearish",
@@ -16643,7 +16643,7 @@
       "momentumScore": 13.4,
       "sectorScore": 9.1,
       "rank": 489,
-      "prevRank": 488,
+      "prevRank": 489,
       "signals": {
         "rsi": 37.1,
         "macd": "bullish",
@@ -16677,7 +16677,7 @@
       "momentumScore": 10.1,
       "sectorScore": 10.8,
       "rank": 490,
-      "prevRank": 489,
+      "prevRank": 490,
       "signals": {
         "rsi": 35.6,
         "macd": "bullish",
@@ -16711,7 +16711,7 @@
       "momentumScore": 18.9,
       "sectorScore": 10.4,
       "rank": 491,
-      "prevRank": 490,
+      "prevRank": 491,
       "signals": {
         "rsi": 51.9,
         "macd": "bullish",
@@ -17142,21 +17142,21 @@
     }
   ],
   "sectors": {
-    "Energy": {
-      "avgScore": 56.6,
-      "topStock": "COP",
-      "stockCount": 22,
-      "etf": "XLE",
-      "etfReturn1m": -0.0,
-      "etfReturn3m": 0.62
+    "Industrials": {
+      "avgScore": 51.0,
+      "topStock": "LMT",
+      "stockCount": 83,
+      "etf": "XLI",
+      "etfReturn1m": -0.93,
+      "etfReturn3m": -0.12
     },
-    "Communication Services": {
-      "avgScore": 54.7,
-      "topStock": "DIS",
-      "stockCount": 22,
-      "etf": "XLC",
-      "etfReturn1m": 3.59,
-      "etfReturn3m": 4.49
+    "Consumer Staples": {
+      "avgScore": 52.5,
+      "topStock": "CLX",
+      "stockCount": 33,
+      "etf": "XLP",
+      "etfReturn1m": -1.69,
+      "etfReturn3m": 10.78
     },
     "Real Estate": {
       "avgScore": 49.9,
@@ -17165,22 +17165,6 @@
       "etf": "XLRE",
       "etfReturn1m": 2.67,
       "etfReturn3m": 9.93
-    },
-    "Materials": {
-      "avgScore": 49.0,
-      "topStock": "NUE",
-      "stockCount": 23,
-      "etf": "XLB",
-      "etfReturn1m": -4.19,
-      "etfReturn3m": 2.05
-    },
-    "Financials": {
-      "avgScore": 51.5,
-      "topStock": "CBOE",
-      "stockCount": 77,
-      "etf": "XLF",
-      "etfReturn1m": -2.1,
-      "etfReturn3m": 4.09
     },
     "Information Technology": {
       "avgScore": 50.4,
@@ -17198,6 +17182,30 @@
       "etfReturn1m": -2.85,
       "etfReturn3m": 8.4
     },
+    "Energy": {
+      "avgScore": 56.6,
+      "topStock": "COP",
+      "stockCount": 22,
+      "etf": "XLE",
+      "etfReturn1m": -0.0,
+      "etfReturn3m": 0.62
+    },
+    "Communication Services": {
+      "avgScore": 54.7,
+      "topStock": "DIS",
+      "stockCount": 22,
+      "etf": "XLC",
+      "etfReturn1m": 3.59,
+      "etfReturn3m": 4.49
+    },
+    "Materials": {
+      "avgScore": 49.0,
+      "topStock": "NUE",
+      "stockCount": 23,
+      "etf": "XLB",
+      "etfReturn1m": -4.19,
+      "etfReturn3m": 2.05
+    },
     "Utilities": {
       "avgScore": 48.5,
       "topStock": "WEC",
@@ -17206,6 +17214,14 @@
       "etfReturn1m": -1.22,
       "etfReturn3m": 9.26
     },
+    "Financials": {
+      "avgScore": 51.5,
+      "topStock": "CBOE",
+      "stockCount": 77,
+      "etf": "XLF",
+      "etfReturn1m": -2.1,
+      "etfReturn3m": 4.09
+    },
     "Health Care": {
       "avgScore": 53.2,
       "topStock": "REGN",
@@ -17213,22 +17229,6 @@
       "etf": "XLV",
       "etfReturn1m": 0.35,
       "etfReturn3m": 9.16
-    },
-    "Industrials": {
-      "avgScore": 51.0,
-      "topStock": "LMT",
-      "stockCount": 83,
-      "etf": "XLI",
-      "etfReturn1m": -0.93,
-      "etfReturn3m": -0.12
-    },
-    "Consumer Staples": {
-      "avgScore": 52.5,
-      "topStock": "CLX",
-      "stockCount": 33,
-      "etf": "XLP",
-      "etfReturn1m": -1.69,
-      "etfReturn3m": 10.78
     }
   }
 }
